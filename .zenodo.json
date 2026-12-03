@@ -1,0 +1,44 @@
+{
+ "title": "NHL Analytics Open Data (Puck Nightly)",
+ "upload_type": "dataset",
+ "description": "<p>Weekly NHL shots with expected goals, team and player xG, goalie GSAx and playoff odds. Updated weekly from <a href=\"https://pucknightly.com\">pucknightly.com</a>.</p>",
+ "creators": [
+  {
+   "name": "Puck Nightly",
+   "affiliation": "CR OU OÜ"
+  }
+ ],
+ "license": "cc-by-4.0",
+ "access_right": "open",
+ "version": "2026.12.03",
+ "keywords": [
+  "hockey",
+  "sports",
+  "tabular",
+  "nhl",
+  "sports analytics",
+  "open data"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "https://pucknightly.com/data-license",
+   "relation": "isDocumentedBy",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "https://github.com/nightlydata-official/nhl-analytics-open-data",
+   "relation": "isIdenticalTo",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "https://huggingface.co/datasets/nightlydata/nhl-analytics-open-data",
+   "relation": "isIdenticalTo",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "https://www.kaggle.com/datasets/nightlydata/nhl-analytics-open-data",
+   "relation": "isIdenticalTo",
+   "resource_type": "dataset"
+  }
+ ]
+}

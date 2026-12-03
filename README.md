@@ -3,21 +3,21 @@
 
 Weekly NHL shots with expected goals, team and player xG, goalie GSAx and playoff odds. Updated every week from the live data on [pucknightly.com](https://pucknightly.com/data-license?utm_source=github).
 
-Last update: **2026-11-30** · 7 tables · License: **CC BY 4.0**
+Last update: **2026-12-03** · 7 tables · License: **CC BY 4.0**
 
 ## Tables
 
 ### shots
 Every unblocked shot of the season: coordinates (attacking right, net at x=89), shot type, strength, empty net, goal and the Puck Nightly expected-goals value.
 
-- `data/shots.csv` (35772 rows, 16 columns)
+- `data/shots.csv` (37246 rows, 16 columns)
 
 Live JSON: https://pucknightly.com/api/open?part=shots
 
 ### games
 Every finished game: score, ending, shots on goal and expected goals for both teams.
 
-- `data/games.csv` (429 rows, 12 columns)
+- `data/games.csv` (447 rows, 12 columns)
 
 Live JSON: https://pucknightly.com/api/open?part=games
 
@@ -31,7 +31,7 @@ Live JSON: https://pucknightly.com/api/open?part=teams
 ### skaters
 Skater season stats with individual expected goals (ixG) and goals above expected.
 
-- `data/skaters.csv` (796 rows, 18 columns)
+- `data/skaters.csv` (800 rows, 18 columns)
 
 Live JSON: https://pucknightly.com/api/open?part=skaters
 
@@ -52,11 +52,13 @@ Live JSON: https://pucknightly.com/api/open?part=playoff-odds
 ### milestones
 Career milestones players are closest to, with the season pace and games to go.
 
-- `data/milestones.csv` (280 rows, 9 columns)
+- `data/milestones.csv` (276 rows, 9 columns)
 
 Live JSON: https://pucknightly.com/api/open?part=milestones
 
 ## How to cite
+DOI: [10.5281/zenodo.24786156](https://doi.org/10.5281/zenodo.24786156) (Zenodo, always resolves to the latest version)
+
 
 > Source: Puck Nightly, pucknightly.com (CC BY 4.0)
 
