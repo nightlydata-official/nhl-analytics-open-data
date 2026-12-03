@@ -5,6 +5,32 @@ Weekly NHL shots with expected goals, team and player xG, goalie GSAx and playof
 
 Last update: **2026-12-03** · 7 tables · License: **CC BY 4.0**
 
+## Quick start
+
+Python with pandas, reading straight from GitHub:
+
+```python
+import pandas as pd
+base = "https://raw.githubusercontent.com/nightlydata-official/nhl-analytics-open-data/main/data/"
+df = pd.read_csv(base + "shots.csv")
+```
+
+Hugging Face `datasets` (each table is a config):
+
+```python
+from datasets import load_dataset
+ds = load_dataset("nightlydata/nhl-analytics-open-data", "shots")
+```
+
+## Where to get it
+
+- GitHub: https://github.com/nightlydata-official/nhl-analytics-open-data
+- Hugging Face: https://huggingface.co/datasets/nightlydata/nhl-analytics-open-data
+- Kaggle: https://www.kaggle.com/datasets/nightlydata/nhl-analytics-open-data
+- Zenodo (monthly versions with a DOI): https://doi.org/10.5281/zenodo.24786156
+- Live JSON API: https://pucknightly.com/api/open
+- Column types and descriptions: `datapackage.json`
+
 ## Tables
 
 ### shots
@@ -64,6 +90,17 @@ DOI: [10.5281/zenodo.24786156](https://doi.org/10.5281/zenodo.24786156) (Zenodo,
 
 You are free to use, share and adapt the data, including commercially, as long as you credit Puck Nightly with a link to https://pucknightly.com.
 Full terms: https://pucknightly.com/data-license
+
+```bibtex
+@dataset{nhl_analytics_open_data,
+  title     = {NHL Analytics Open Data (Puck Nightly)},
+  author    = {Puck Nightly},
+  year      = {2026},
+  publisher = {Zenodo},
+  url       = {https://pucknightly.com/data-license},
+  doi       = {10.5281/zenodo.24786156}
+}
+```
 
 ## Notes
 

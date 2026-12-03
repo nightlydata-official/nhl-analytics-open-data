@@ -3,7 +3,7 @@
  "title": "NHL Analytics Open Data (Puck Nightly)",
  "description": "Weekly NHL shots with expected goals, team and player xG, goalie GSAx and playoff odds. Updated weekly from https://pucknightly.com.",
  "version": "2026.12.03",
- "created": "2026-12-03T14:48:44.238Z",
+ "created": "2026-12-03T14:58:07.123Z",
  "homepage": "https://pucknightly.com/data-license",
  "licenses": [
   {
