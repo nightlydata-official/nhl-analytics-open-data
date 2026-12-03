@@ -3,7 +3,7 @@
  "title": "NHL Analytics Open Data (Puck Nightly)",
  "description": "Weekly NHL shots with expected goals, team and player xG, goalie GSAx and playoff odds. Updated weekly from https://pucknightly.com.",
  "version": "2026.12.03",
- "created": "2026-12-03T14:21:17.016Z",
+ "created": "2026-12-03T14:48:44.238Z",
  "homepage": "https://pucknightly.com/data-license",
  "licenses": [
   {
@@ -44,66 +44,82 @@
     "fields": [
      {
       "name": "game_id",
+      "description": "Game identifier",
       "type": "integer"
      },
      {
       "name": "event_id",
+      "description": "Event identifier",
       "type": "integer"
      },
      {
       "name": "period",
+      "description": "Period",
       "type": "integer"
      },
      {
       "name": "game_seconds",
+      "description": "Game seconds",
       "type": "integer"
      },
      {
       "name": "team",
+      "description": "Team (abbreviation or name)",
       "type": "string"
      },
      {
       "name": "shooter_id",
+      "description": "Shooter identifier",
       "type": "integer"
      },
      {
       "name": "goalie_id",
+      "description": "Goalie identifier",
       "type": "integer"
      },
      {
       "name": "event",
+      "description": "Event",
       "type": "string"
      },
      {
       "name": "goal",
+      "description": "Goal",
       "type": "boolean"
      },
      {
       "name": "shot_type",
+      "description": "Shot type",
       "type": "string"
      },
      {
       "name": "strength",
+      "description": "Strength",
       "type": "string"
      },
      {
       "name": "empty_net",
+      "description": "Empty net",
       "type": "boolean"
      },
      {
       "name": "x",
+      "description": "X",
       "type": "integer"
      },
      {
       "name": "y",
+      "description": "Y",
       "type": "integer"
      },
      {
       "name": "distance_ft",
+      "description": "Distance feet",
       "type": "number"
      },
      {
       "name": "xg",
+      "description": "Expected goals (xG)",
       "type": "number"
      }
     ]
@@ -120,50 +136,62 @@
     "fields": [
      {
       "name": "game_id",
+      "description": "Game identifier",
       "type": "integer"
      },
      {
       "name": "date",
+      "description": "Date",
       "type": "string"
      },
      {
       "name": "game_type",
+      "description": "Game type",
       "type": "integer"
      },
      {
       "name": "away",
+      "description": "Away team",
       "type": "string"
      },
      {
       "name": "home",
+      "description": "Home team",
       "type": "string"
      },
      {
       "name": "away_score",
+      "description": "Away score",
       "type": "integer"
      },
      {
       "name": "home_score",
+      "description": "Home score",
       "type": "integer"
      },
      {
       "name": "ending",
+      "description": "Ending",
       "type": "string"
      },
      {
       "name": "away_sog",
+      "description": "Away shots on goal",
       "type": "integer"
      },
      {
       "name": "home_sog",
+      "description": "Home shots on goal",
       "type": "integer"
      },
      {
       "name": "away_xg",
+      "description": "Away expected goals (xG)",
       "type": "number"
      },
      {
       "name": "home_xg",
+      "description": "Home expected goals (xG)",
       "type": "number"
      }
     ]
@@ -180,94 +208,117 @@
     "fields": [
      {
       "name": "team",
+      "description": "Team (abbreviation or name)",
       "type": "string"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "conference",
+      "description": "Conference",
       "type": "string"
      },
      {
       "name": "division",
+      "description": "Division",
       "type": "string"
      },
      {
       "name": "gp",
+      "description": "Games played",
       "type": "integer"
      },
      {
       "name": "w",
+      "description": "Wins",
       "type": "integer"
      },
      {
       "name": "l",
+      "description": "Losses",
       "type": "integer"
      },
      {
       "name": "otl",
+      "description": "Overtime losses",
       "type": "integer"
      },
      {
       "name": "pts",
+      "description": "Pts",
       "type": "integer"
      },
      {
       "name": "gf",
+      "description": "Goals for",
       "type": "integer"
      },
      {
       "name": "ga",
+      "description": "Goals against",
       "type": "integer"
      },
      {
       "name": "l10",
+      "description": "Losses 10",
       "type": "string"
      },
      {
       "name": "streak",
+      "description": "Streak",
       "type": "string"
      },
      {
       "name": "xgf",
+      "description": "Xgf",
       "type": "number"
      },
      {
       "name": "xga",
+      "description": "Xga",
       "type": "number"
      },
      {
       "name": "xg_share",
+      "description": "Expected goals (xG) share",
       "type": "number"
      },
      {
       "name": "xgf_5v5",
+      "description": "Xgf 5v 5",
       "type": "number"
      },
      {
       "name": "xga_5v5",
+      "description": "Xga 5v 5",
       "type": "number"
      },
      {
       "name": "cf_5v5",
+      "description": "Shot attempts for (Corsi) 5v 5",
       "type": "integer"
      },
      {
       "name": "ca_5v5",
+      "description": "Shot attempts against (Corsi) 5v 5",
       "type": "integer"
      },
      {
       "name": "shots_for",
+      "description": "Shots for",
       "type": "integer"
      },
      {
       "name": "shots_against",
+      "description": "Shots against",
       "type": "integer"
      },
      {
       "name": "goals_minus_xg",
+      "description": "Goals minus expected goals (xG)",
       "type": "number"
      }
     ]
@@ -284,74 +335,92 @@
     "fields": [
      {
       "name": "player_id",
+      "description": "Player identifier",
       "type": "integer"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "team",
+      "description": "Team (abbreviation or name)",
       "type": "string"
      },
      {
       "name": "position",
+      "description": "Playing position",
       "type": "string"
      },
      {
       "name": "gp",
+      "description": "Games played",
       "type": "integer"
      },
      {
       "name": "goals",
+      "description": "Goals",
       "type": "integer"
      },
      {
       "name": "assists",
+      "description": "Assists",
       "type": "integer"
      },
      {
       "name": "points",
+      "description": "Points",
       "type": "integer"
      },
      {
       "name": "shots",
+      "description": "Shots",
       "type": "integer"
      },
      {
       "name": "ixg",
+      "description": "Individual expected goals",
       "type": "number"
      },
      {
       "name": "goals_minus_ixg",
+      "description": "Goals minus individual expected goals",
       "type": "number"
      },
      {
       "name": "pp_goals",
+      "description": "Power play goals",
       "type": "integer"
      },
      {
       "name": "toi_per_game_sec",
+      "description": "Time on ice per game seconds",
       "type": "integer"
      },
      {
       "name": "hits",
+      "description": "Hits",
       "type": "integer"
      },
      {
       "name": "blocks",
+      "description": "Blocks",
       "type": "integer"
      },
      {
       "name": "pim",
+      "description": "Penalty minutes",
       "type": "integer"
      },
      {
       "name": "plus_minus",
+      "description": "Plus minus",
       "type": "integer"
      },
      {
       "name": "url",
+      "description": "Page with more detail on the source site",
       "type": "string"
      }
     ]
@@ -368,50 +437,62 @@
     "fields": [
      {
       "name": "player_id",
+      "description": "Player identifier",
       "type": "integer"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "team",
+      "description": "Team (abbreviation or name)",
       "type": "string"
      },
      {
       "name": "gp",
+      "description": "Games played",
       "type": "integer"
      },
      {
       "name": "wins",
+      "description": "Wins",
       "type": "integer"
      },
      {
       "name": "shots_against",
+      "description": "Shots against",
       "type": "integer"
      },
      {
       "name": "saves",
+      "description": "Saves",
       "type": "integer"
      },
      {
       "name": "goals_against",
+      "description": "Goals against",
       "type": "integer"
      },
      {
       "name": "save_pct",
+      "description": "Save percentage",
       "type": "number"
      },
      {
       "name": "xga",
+      "description": "Xga",
       "type": "number"
      },
      {
       "name": "gsax",
+      "description": "Goals saved above expected",
       "type": "number"
      },
      {
       "name": "url",
+      "description": "Page with more detail on the source site",
       "type": "string"
      }
     ]
@@ -428,46 +509,57 @@
     "fields": [
      {
       "name": "team",
+      "description": "Team (abbreviation or name)",
       "type": "string"
      },
      {
       "name": "pts",
+      "description": "Pts",
       "type": "integer"
      },
      {
       "name": "gp",
+      "description": "Games played",
       "type": "integer"
      },
      {
       "name": "projected_pts",
+      "description": "Projected pts",
       "type": "number"
      },
      {
       "name": "p10",
+      "description": "10th percentile",
       "type": "integer"
      },
      {
       "name": "p90",
+      "description": "90th percentile",
       "type": "integer"
      },
      {
       "name": "playoff",
+      "description": "Playoff",
       "type": "number"
      },
      {
       "name": "division",
+      "description": "Division",
       "type": "number"
      },
      {
       "name": "presidents",
+      "description": "Presidents",
       "type": "number"
      },
      {
       "name": "strength",
+      "description": "Strength",
       "type": "number"
      },
      {
       "name": "sims",
+      "description": "Simulations",
       "type": "integer"
      }
     ]
@@ -484,38 +576,47 @@
     "fields": [
      {
       "name": "player_id",
+      "description": "Player identifier",
       "type": "integer"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "team",
+      "description": "Team (abbreviation or name)",
       "type": "string"
      },
      {
       "name": "stat",
+      "description": "Stat",
       "type": "string"
      },
      {
       "name": "career",
+      "description": "Career",
       "type": "integer"
      },
      {
       "name": "target",
+      "description": "Target",
       "type": "integer"
      },
      {
       "name": "to_go",
+      "description": "To go",
       "type": "integer"
      },
      {
       "name": "season_pace_per_game",
+      "description": "Season pace per game",
       "type": "number"
      },
      {
       "name": "games_to_go",
+      "description": "Games to go",
       "type": "integer"
      }
     ]
