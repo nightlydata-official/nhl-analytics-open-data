@@ -2,8 +2,8 @@
  "name": "nhl-analytics-open-data",
  "title": "NHL Analytics Open Data (Puck Nightly)",
  "description": "Weekly NHL shots with expected goals, team and player xG, goalie GSAx and playoff odds. Updated weekly from https://pucknightly.com.",
- "version": "2026.12.03",
- "created": "2026-12-03T14:58:07.123Z",
+ "version": "2026.12.07",
+ "created": "2026-12-07T06:04:20.651Z",
  "homepage": "https://pucknightly.com/data-license",
  "licenses": [
   {
@@ -618,6 +618,123 @@
       "name": "games_to_go",
       "description": "Games to go",
       "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "goalie-wall",
+   "path": "data/goalie-wall.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Goalie Wall: save percentage, league save percentage from the same zone and goals saved above expected for every goalie in nine shot-origin zones (depth x glove side / middle / blocker side), this season and the last two seasons. Shot origin only: the NHL feed has no net-entry location.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player_id",
+      "description": "Player identifier",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "description": "Name",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "catches",
+      "description": "Catches",
+      "type": "string"
+     },
+     {
+      "name": "sample",
+      "description": "Sample",
+      "type": "string"
+     },
+     {
+      "name": "zone",
+      "description": "Zone",
+      "type": "string"
+     },
+     {
+      "name": "depth",
+      "description": "Depth",
+      "type": "string"
+     },
+     {
+      "name": "lane_shooter_view",
+      "description": "Lane shooter view",
+      "type": "string"
+     },
+     {
+      "name": "goalie_side",
+      "description": "Goalie side",
+      "type": "string"
+     },
+     {
+      "name": "zone_name",
+      "description": "Zone name",
+      "type": "string"
+     },
+     {
+      "name": "shots_on_goal",
+      "description": "Shots on goal",
+      "type": "integer"
+     },
+     {
+      "name": "goals",
+      "description": "Goals",
+      "type": "integer"
+     },
+     {
+      "name": "save_pct",
+      "description": "Save percentage",
+      "type": "number"
+     },
+     {
+      "name": "league_save_pct",
+      "description": "League save percentage",
+      "type": "number"
+     },
+     {
+      "name": "save_pct_vs_league",
+      "description": "Save percentage vs league",
+      "type": "number"
+     },
+     {
+      "name": "xga",
+      "description": "Xga",
+      "type": "number"
+     },
+     {
+      "name": "gsax",
+      "description": "Goals saved above expected",
+      "type": "number"
+     },
+     {
+      "name": "shot_share",
+      "description": "Shot share",
+      "type": "number"
+     },
+     {
+      "name": "small_sample",
+      "description": "Small sample",
+      "type": "boolean"
+     },
+     {
+      "name": "weak_spot",
+      "description": "Weak spot",
+      "type": "boolean"
+     },
+     {
+      "name": "url",
+      "description": "Page with more detail on the source site",
+      "type": "string"
      }
     ]
    }
