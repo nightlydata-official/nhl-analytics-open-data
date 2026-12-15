@@ -1,0 +1,39 @@
+model,test,outcome,bin_from,bin_to,n,predicted,observed,observed_minus_predicted
+expected goals v1.0,random holdout,shot becomes a goal,0,0.02,5934,0.0116,0.0089,-0.0026
+expected goals v1.0,random holdout,shot becomes a goal,0.02,0.04,6094,0.0299,0.022,-0.0079
+expected goals v1.0,random holdout,shot becomes a goal,0.04,0.06,5416,0.0499,0.0436,-0.0063
+expected goals v1.0,random holdout,shot becomes a goal,0.06,0.08,4256,0.0693,0.0707,0.0014
+expected goals v1.0,random holdout,shot becomes a goal,0.08,0.1,2788,0.0895,0.0972,0.0077
+expected goals v1.0,random holdout,shot becomes a goal,0.1,0.13,2829,0.1136,0.135,0.0214
+expected goals v1.0,random holdout,shot becomes a goal,0.13,0.17,2239,0.148,0.1653,0.0172
+expected goals v1.0,random holdout,shot becomes a goal,0.17,0.22,1449,0.1913,0.1843,-0.007
+expected goals v1.0,random holdout,shot becomes a goal,0.22,0.3,763,0.2484,0.2398,-0.0086
+expected goals v1.0,random holdout,shot becomes a goal,0.3,0.45,122,0.3392,0.3197,-0.0196
+expected goals v1.0,random holdout,shot becomes a goal,0.45,1,167,0.7378,0.6467,-0.0911
+expected goals v1.0,season-forward holdout (tested on 20262027),shot becomes a goal,0,0.02,8073,0.0117,0.0078,-0.0039
+expected goals v1.0,season-forward holdout (tested on 20262027),shot becomes a goal,0.02,0.04,8409,0.0299,0.0241,-0.0058
+expected goals v1.0,season-forward holdout (tested on 20262027),shot becomes a goal,0.04,0.06,7458,0.0498,0.051,0.0012
+expected goals v1.0,season-forward holdout (tested on 20262027),shot becomes a goal,0.06,0.08,5999,0.0693,0.0773,0.008
+expected goals v1.0,season-forward holdout (tested on 20262027),shot becomes a goal,0.08,0.1,4090,0.0894,0.0995,0.0101
+expected goals v1.0,season-forward holdout (tested on 20262027),shot becomes a goal,0.1,0.13,3855,0.1136,0.1383,0.0247
+expected goals v1.0,season-forward holdout (tested on 20262027),shot becomes a goal,0.13,0.17,3004,0.1479,0.1704,0.0225
+expected goals v1.0,season-forward holdout (tested on 20262027),shot becomes a goal,0.17,0.22,1990,0.1919,0.1864,-0.0055
+expected goals v1.0,season-forward holdout (tested on 20262027),shot becomes a goal,0.22,0.3,951,0.2486,0.2145,-0.0341
+expected goals v1.0,season-forward holdout (tested on 20262027),shot becomes a goal,0.3,0.45,132,0.3479,0.4394,0.0915
+expected goals v1.0,season-forward holdout (tested on 20262027),shot becomes a goal,0.45,1,217,0.7388,0.6175,-0.1213
+in-game win probability,"holdout games, one sample per minute",home team wins,0,0.1,2150,0.037,0.049,0.012
+in-game win probability,"holdout games, one sample per minute",home team wins,0.1,0.2,1559,0.153,0.157,0.004
+in-game win probability,"holdout games, one sample per minute",home team wins,0.2,0.3,1672,0.255,0.271,0.016
+in-game win probability,"holdout games, one sample per minute",home team wins,0.3,0.4,2231,0.34,0.346,0.006
+in-game win probability,"holdout games, one sample per minute",home team wins,0.4,0.5,3797,0.471,0.487,0.016
+in-game win probability,"holdout games, one sample per minute",home team wins,0.5,0.6,4434,0.528,0.555,0.027
+in-game win probability,"holdout games, one sample per minute",home team wins,0.6,0.7,1054,0.665,0.645,-0.02
+in-game win probability,"holdout games, one sample per minute",home team wins,0.7,0.8,2056,0.744,0.766,0.022
+in-game win probability,"holdout games, one sample per minute",home team wins,0.8,0.9,1632,0.852,0.869,0.017
+in-game win probability,"holdout games, one sample per minute",home team wins,0.9,1,2455,0.963,0.969,0.006
+pre-game win model log5-1,season 20262027 games played,favourite wins,0.5,0.55,246,0.523,0.5407,0.0177
+pre-game win model log5-1,season 20262027 games played,favourite wins,0.55,0.6,154,0.5739,0.5714,-0.0024
+pre-game win model log5-1,season 20262027 games played,favourite wins,0.6,0.65,96,0.6221,0.6875,0.0654
+pre-game win model log5-1,season 20262027 games played,favourite wins,0.65,0.7,29,0.6744,0.7586,0.0842
+pre-game win model log5-1,season 20262027 games played,favourite wins,0.7,0.75,8,0.7209,0.625,-0.0959
+pre-game win model log5-1,season 20262027 games played,favourite wins,0.75,1,2,0.7572,0.5,-0.2572

@@ -2,8 +2,8 @@
  "name": "nhl-analytics-open-data",
  "title": "NHL Analytics Open Data (Puck Nightly)",
  "description": "Weekly NHL shots with expected goals, team and player xG, goalie GSAx and playoff odds. Updated weekly from https://pucknightly.com.",
- "version": "2026.12.14",
- "created": "2026-12-14T06:02:46.804Z",
+ "version": "2026.12.15",
+ "created": "2026-12-15T19:13:37.369Z",
  "homepage": "https://pucknightly.com/data-license",
  "licenses": [
   {
@@ -34,176 +34,12 @@
  ],
  "resources": [
   {
-   "name": "shots",
-   "path": "data/shots.csv",
-   "format": "csv",
-   "mediatype": "text/csv",
-   "encoding": "utf-8",
-   "description": "Every unblocked shot of the season: coordinates (attacking right, net at x=89), shot type, strength, empty net, goal and the Puck Nightly expected-goals value.",
-   "schema": {
-    "fields": [
-     {
-      "name": "game_id",
-      "description": "Game identifier",
-      "type": "integer"
-     },
-     {
-      "name": "event_id",
-      "description": "Event identifier",
-      "type": "integer"
-     },
-     {
-      "name": "period",
-      "description": "Period",
-      "type": "integer"
-     },
-     {
-      "name": "game_seconds",
-      "description": "Game seconds",
-      "type": "integer"
-     },
-     {
-      "name": "team",
-      "description": "Team (abbreviation or name)",
-      "type": "string"
-     },
-     {
-      "name": "shooter_id",
-      "description": "Shooter identifier",
-      "type": "integer"
-     },
-     {
-      "name": "goalie_id",
-      "description": "Goalie identifier",
-      "type": "integer"
-     },
-     {
-      "name": "event",
-      "description": "Event",
-      "type": "string"
-     },
-     {
-      "name": "goal",
-      "description": "Goal",
-      "type": "boolean"
-     },
-     {
-      "name": "shot_type",
-      "description": "Shot type",
-      "type": "string"
-     },
-     {
-      "name": "strength",
-      "description": "Strength",
-      "type": "string"
-     },
-     {
-      "name": "empty_net",
-      "description": "Empty net",
-      "type": "boolean"
-     },
-     {
-      "name": "x",
-      "description": "X",
-      "type": "integer"
-     },
-     {
-      "name": "y",
-      "description": "Y",
-      "type": "integer"
-     },
-     {
-      "name": "distance_ft",
-      "description": "Distance feet",
-      "type": "number"
-     },
-     {
-      "name": "xg",
-      "description": "Expected goals (xG)",
-      "type": "number"
-     }
-    ]
-   }
-  },
-  {
-   "name": "games",
-   "path": "data/games.csv",
-   "format": "csv",
-   "mediatype": "text/csv",
-   "encoding": "utf-8",
-   "description": "Every finished game: score, ending, shots on goal and expected goals for both teams.",
-   "schema": {
-    "fields": [
-     {
-      "name": "game_id",
-      "description": "Game identifier",
-      "type": "integer"
-     },
-     {
-      "name": "date",
-      "description": "Date",
-      "type": "string"
-     },
-     {
-      "name": "game_type",
-      "description": "Game type",
-      "type": "integer"
-     },
-     {
-      "name": "away",
-      "description": "Away team",
-      "type": "string"
-     },
-     {
-      "name": "home",
-      "description": "Home team",
-      "type": "string"
-     },
-     {
-      "name": "away_score",
-      "description": "Away score",
-      "type": "integer"
-     },
-     {
-      "name": "home_score",
-      "description": "Home score",
-      "type": "integer"
-     },
-     {
-      "name": "ending",
-      "description": "Ending",
-      "type": "string"
-     },
-     {
-      "name": "away_sog",
-      "description": "Away shots on goal",
-      "type": "integer"
-     },
-     {
-      "name": "home_sog",
-      "description": "Home shots on goal",
-      "type": "integer"
-     },
-     {
-      "name": "away_xg",
-      "description": "Away expected goals (xG)",
-      "type": "number"
-     },
-     {
-      "name": "home_xg",
-      "description": "Home expected goals (xG)",
-      "type": "number"
-     }
-    ]
-   }
-  },
-  {
    "name": "teams",
    "path": "data/teams.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "description": "Team season metrics: record, expected goals for and against (all situations and 5-on-5), Corsi at 5-on-5, finishing against expected.",
+   "description": "Team season metrics: record, expected goals for and against (all situations and 5-on-5), slot shots, finishing and goaltending against expected.",
    "schema": {
     "fields": [
      {
@@ -499,12 +335,176 @@
    }
   },
   {
+   "name": "games",
+   "path": "data/games.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every finished game this season: score, ending, shots and expected goals for both teams.",
+   "schema": {
+    "fields": [
+     {
+      "name": "game_id",
+      "description": "Game identifier",
+      "type": "integer"
+     },
+     {
+      "name": "date",
+      "description": "Date",
+      "type": "string"
+     },
+     {
+      "name": "game_type",
+      "description": "Game type",
+      "type": "integer"
+     },
+     {
+      "name": "away",
+      "description": "Away team",
+      "type": "string"
+     },
+     {
+      "name": "home",
+      "description": "Home team",
+      "type": "string"
+     },
+     {
+      "name": "away_score",
+      "description": "Away score",
+      "type": "integer"
+     },
+     {
+      "name": "home_score",
+      "description": "Home score",
+      "type": "integer"
+     },
+     {
+      "name": "ending",
+      "description": "Ending",
+      "type": "string"
+     },
+     {
+      "name": "away_sog",
+      "description": "Away shots on goal",
+      "type": "integer"
+     },
+     {
+      "name": "home_sog",
+      "description": "Home shots on goal",
+      "type": "integer"
+     },
+     {
+      "name": "away_xg",
+      "description": "Away expected goals (xG)",
+      "type": "number"
+     },
+     {
+      "name": "home_xg",
+      "description": "Home expected goals (xG)",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "shots",
+   "path": "data/shots.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every unblocked shot this season: coordinates (attacking right, net at x=89), shot type, strength, empty net, goal and the Puck Nightly expected-goals value.",
+   "schema": {
+    "fields": [
+     {
+      "name": "game_id",
+      "description": "Game identifier",
+      "type": "integer"
+     },
+     {
+      "name": "event_id",
+      "description": "Event identifier",
+      "type": "integer"
+     },
+     {
+      "name": "period",
+      "description": "Period",
+      "type": "integer"
+     },
+     {
+      "name": "game_seconds",
+      "description": "Game seconds",
+      "type": "integer"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "shooter_id",
+      "description": "Shooter identifier",
+      "type": "integer"
+     },
+     {
+      "name": "goalie_id",
+      "description": "Goalie identifier",
+      "type": "integer"
+     },
+     {
+      "name": "event",
+      "description": "Event",
+      "type": "string"
+     },
+     {
+      "name": "goal",
+      "description": "Goal",
+      "type": "boolean"
+     },
+     {
+      "name": "shot_type",
+      "description": "Shot type",
+      "type": "string"
+     },
+     {
+      "name": "strength",
+      "description": "Strength",
+      "type": "string"
+     },
+     {
+      "name": "empty_net",
+      "description": "Empty net",
+      "type": "boolean"
+     },
+     {
+      "name": "x",
+      "description": "X",
+      "type": "integer"
+     },
+     {
+      "name": "y",
+      "description": "Y",
+      "type": "integer"
+     },
+     {
+      "name": "distance_ft",
+      "description": "Distance feet",
+      "type": "number"
+     },
+     {
+      "name": "xg",
+      "description": "Expected goals (xG)",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
    "name": "playoff-odds",
    "path": "data/playoff-odds.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "description": "Playoff odds from 10,000 season simulations: projected points, 10th-90th percentile, playoff, division and Presidents Trophy odds.",
+   "description": "Playoff odds from 10,000 season simulations: projected points, 10th-90th percentile, playoff, division and Presidents' Trophy odds.",
    "schema": {
     "fields": [
      {
@@ -623,12 +623,86 @@
    }
   },
   {
+   "name": "xg-model-metrics-temporal-calibration",
+   "path": "data/xg-model-metrics-temporal-calibration.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "The expected-goals model: logistic regression coefficients and test metrics.",
+   "schema": {
+    "fields": [
+     {
+      "name": "n",
+      "description": "Count",
+      "type": "integer"
+     },
+     {
+      "name": "hi",
+      "description": "High",
+      "type": "number"
+     },
+     {
+      "name": "lo",
+      "description": "Low",
+      "type": "number"
+     },
+     {
+      "name": "pred",
+      "description": "Pred",
+      "type": "number"
+     },
+     {
+      "name": "real",
+      "description": "Real",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "xg-model-metrics-calibration",
+   "path": "data/xg-model-metrics-calibration.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "The expected-goals model: logistic regression coefficients and test metrics.",
+   "schema": {
+    "fields": [
+     {
+      "name": "n",
+      "description": "Count",
+      "type": "integer"
+     },
+     {
+      "name": "hi",
+      "description": "High",
+      "type": "number"
+     },
+     {
+      "name": "lo",
+      "description": "Low",
+      "type": "number"
+     },
+     {
+      "name": "pred",
+      "description": "Pred",
+      "type": "number"
+     },
+     {
+      "name": "real",
+      "description": "Real",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
    "name": "goalie-wall",
    "path": "data/goalie-wall.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "description": "Goalie Wall: save percentage, league save percentage from the same zone and goals saved above expected for every goalie in nine shot-origin zones (depth x glove side / middle / blocker side), this season and the last two seasons. Shot origin only: the NHL feed has no net-entry location.",
+   "description": "Goalie Wall: every goalie's shots on goal, goals, save percentage, league save percentage from the same zone and goals saved above expected in nine shot-origin zones (depth: tight <=20 ft, mid 20-40 ft, long >40 ft; lane from the shooter's view L/C/R, mapped to the goalie's glove or blocker side from his catching hand), this season and the last two seasons. Shot origin only: the NHL feed has no net-entry location. Empty-net and shootout excluded.",
    "schema": {
     "fields": [
      {
@@ -730,6 +804,3649 @@
       "name": "weak_spot",
       "description": "Weak spot",
       "type": "boolean"
+     },
+     {
+      "name": "url",
+      "description": "Page with more detail on the source site",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "players",
+   "path": "data/players.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Player directory: one row per player the site tracks (current and recent NHL players), with player_id (the key used in every other table), name, position, shooting/catching hand, number, current team, birth date and country, height and weight. Plain facts, no photos.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player_id",
+      "description": "Player identifier",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "description": "Name",
+      "type": "string"
+     },
+     {
+      "name": "first_name",
+      "description": "First name",
+      "type": "string"
+     },
+     {
+      "name": "last_name",
+      "description": "Last name",
+      "type": "string"
+     },
+     {
+      "name": "position",
+      "description": "Playing position",
+      "type": "string"
+     },
+     {
+      "name": "shoots_catches",
+      "description": "Shoots catches",
+      "type": "string"
+     },
+     {
+      "name": "number",
+      "description": "Number",
+      "type": "integer"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "birth_date",
+      "description": "Birth date",
+      "type": "string"
+     },
+     {
+      "name": "birth_country",
+      "description": "Birth country",
+      "type": "string"
+     },
+     {
+      "name": "height_in",
+      "description": "Height in",
+      "type": "integer"
+     },
+     {
+      "name": "weight_lb",
+      "description": "Weight lb",
+      "type": "integer"
+     },
+     {
+      "name": "active",
+      "description": "Active",
+      "type": "boolean"
+     },
+     {
+      "name": "url",
+      "description": "Page with more detail on the source site",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "schedule",
+   "path": "data/schedule.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Full schedule of this season: one row per regular-season or playoff game, played or not, with date, UTC start, venue, neutral-site flag, status, final score when played and each team's rest days and back-to-back flag coming into the game.",
+   "schema": {
+    "fields": [
+     {
+      "name": "game_id",
+      "description": "Game identifier",
+      "type": "integer"
+     },
+     {
+      "name": "date",
+      "description": "Date",
+      "type": "string"
+     },
+     {
+      "name": "start_utc",
+      "description": "Start (UTC)",
+      "type": "string"
+     },
+     {
+      "name": "game_type",
+      "description": "Game type",
+      "type": "integer"
+     },
+     {
+      "name": "away",
+      "description": "Away team",
+      "type": "string"
+     },
+     {
+      "name": "home",
+      "description": "Home team",
+      "type": "string"
+     },
+     {
+      "name": "venue",
+      "description": "Venue (ground or arena)",
+      "type": "string"
+     },
+     {
+      "name": "neutral_site",
+      "description": "Neutral site",
+      "type": "boolean"
+     },
+     {
+      "name": "status",
+      "description": "Status",
+      "type": "string"
+     },
+     {
+      "name": "away_score",
+      "description": "Away score",
+      "type": "integer"
+     },
+     {
+      "name": "home_score",
+      "description": "Home score",
+      "type": "integer"
+     },
+     {
+      "name": "ending",
+      "description": "Ending",
+      "type": "string"
+     },
+     {
+      "name": "away_rest_days",
+      "description": "Away rest days",
+      "type": "integer"
+     },
+     {
+      "name": "home_rest_days",
+      "description": "Home rest days",
+      "type": "integer"
+     },
+     {
+      "name": "away_back_to_back",
+      "description": "Away back to back",
+      "type": "boolean"
+     },
+     {
+      "name": "home_back_to_back",
+      "description": "Home back to back",
+      "type": "boolean"
+     }
+    ]
+   }
+  },
+  {
+   "name": "team-games",
+   "path": "data/team-games.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Team game log: one row per team per finished game this season (regular season and playoffs) with result, goals, shots, shot attempts, expected goals for and against (all situations and 5-on-5), power-play goals and xG, hits, faceoffs, giveaways, takeaways, penalties and rest days.",
+   "schema": {
+    "fields": [
+     {
+      "name": "game_id",
+      "description": "Game identifier",
+      "type": "integer"
+     },
+     {
+      "name": "date",
+      "description": "Date",
+      "type": "string"
+     },
+     {
+      "name": "game_type",
+      "description": "Game type",
+      "type": "integer"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "opponent",
+      "description": "Opponent",
+      "type": "string"
+     },
+     {
+      "name": "home",
+      "description": "Home team",
+      "type": "boolean"
+     },
+     {
+      "name": "result",
+      "description": "Result",
+      "type": "string"
+     },
+     {
+      "name": "ending",
+      "description": "Ending",
+      "type": "string"
+     },
+     {
+      "name": "goals_for",
+      "description": "Goals for",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against",
+      "description": "Goals against",
+      "type": "integer"
+     },
+     {
+      "name": "points",
+      "description": "Points",
+      "type": "integer"
+     },
+     {
+      "name": "shots_for",
+      "description": "Shots for",
+      "type": "integer"
+     },
+     {
+      "name": "shots_against",
+      "description": "Shots against",
+      "type": "integer"
+     },
+     {
+      "name": "attempts_for",
+      "description": "Attempts for",
+      "type": "integer"
+     },
+     {
+      "name": "attempts_against",
+      "description": "Attempts against",
+      "type": "integer"
+     },
+     {
+      "name": "xgf",
+      "description": "Xgf",
+      "type": "number"
+     },
+     {
+      "name": "xga",
+      "description": "Xga",
+      "type": "number"
+     },
+     {
+      "name": "xg_share",
+      "description": "Expected goals (xG) share",
+      "type": "number"
+     },
+     {
+      "name": "attempts_for_5v5",
+      "description": "Attempts for 5v 5",
+      "type": "integer"
+     },
+     {
+      "name": "attempts_against_5v5",
+      "description": "Attempts against 5v 5",
+      "type": "integer"
+     },
+     {
+      "name": "xgf_5v5",
+      "description": "Xgf 5v 5",
+      "type": "number"
+     },
+     {
+      "name": "xga_5v5",
+      "description": "Xga 5v 5",
+      "type": "number"
+     },
+     {
+      "name": "goals_for_5v5",
+      "description": "Goals for 5v 5",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against_5v5",
+      "description": "Goals against 5v 5",
+      "type": "integer"
+     },
+     {
+      "name": "pp_goals_for",
+      "description": "Power play goals for",
+      "type": "integer"
+     },
+     {
+      "name": "pp_xg_for",
+      "description": "Power play expected goals (xG) for",
+      "type": "number"
+     },
+     {
+      "name": "pp_goals_against",
+      "description": "Power play goals against",
+      "type": "integer"
+     },
+     {
+      "name": "pp_xg_against",
+      "description": "Power play expected goals (xG) against",
+      "type": "number"
+     },
+     {
+      "name": "hits",
+      "description": "Hits",
+      "type": "integer"
+     },
+     {
+      "name": "hits_against",
+      "description": "Hits against",
+      "type": "integer"
+     },
+     {
+      "name": "faceoff_wins",
+      "description": "Faceoff wins",
+      "type": "integer"
+     },
+     {
+      "name": "faceoff_losses",
+      "description": "Faceoff losses",
+      "type": "integer"
+     },
+     {
+      "name": "faceoff_pct",
+      "description": "Faceoff percentage",
+      "type": "number"
+     },
+     {
+      "name": "giveaways",
+      "description": "Giveaways",
+      "type": "integer"
+     },
+     {
+      "name": "takeaways",
+      "description": "Takeaways",
+      "type": "integer"
+     },
+     {
+      "name": "blocked_shots",
+      "description": "Blocked shots",
+      "type": "integer"
+     },
+     {
+      "name": "penalties",
+      "description": "Penalties",
+      "type": "integer"
+     },
+     {
+      "name": "penalty_minutes",
+      "description": "Penalty minutes",
+      "type": "integer"
+     },
+     {
+      "name": "rest_days",
+      "description": "Rest days",
+      "type": "integer"
+     },
+     {
+      "name": "back_to_back",
+      "description": "Back to back",
+      "type": "boolean"
+     }
+    ]
+   }
+  },
+  {
+   "name": "skater-games",
+   "path": "data/skater-games.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Skater game log: one row per skater per finished game this season (regular season and playoffs) with goals, assists, shots, individual expected goals (ixG) and unblocked attempts, time on ice, shifts, hits, blocks, giveaways, takeaways, penalty minutes and faceoff percentage.",
+   "schema": {
+    "fields": [
+     {
+      "name": "game_id",
+      "description": "Game identifier",
+      "type": "integer"
+     },
+     {
+      "name": "date",
+      "description": "Date",
+      "type": "string"
+     },
+     {
+      "name": "game_type",
+      "description": "Game type",
+      "type": "integer"
+     },
+     {
+      "name": "player_id",
+      "description": "Player identifier",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "description": "Name",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "opponent",
+      "description": "Opponent",
+      "type": "string"
+     },
+     {
+      "name": "home",
+      "description": "Home team",
+      "type": "boolean"
+     },
+     {
+      "name": "position",
+      "description": "Playing position",
+      "type": "string"
+     },
+     {
+      "name": "goals",
+      "description": "Goals",
+      "type": "integer"
+     },
+     {
+      "name": "assists",
+      "description": "Assists",
+      "type": "integer"
+     },
+     {
+      "name": "points",
+      "description": "Points",
+      "type": "integer"
+     },
+     {
+      "name": "shots",
+      "description": "Shots",
+      "type": "integer"
+     },
+     {
+      "name": "unblocked_attempts",
+      "description": "Unblocked attempts",
+      "type": "integer"
+     },
+     {
+      "name": "ixg",
+      "description": "Individual expected goals",
+      "type": "number"
+     },
+     {
+      "name": "plus_minus",
+      "description": "Plus minus",
+      "type": "integer"
+     },
+     {
+      "name": "pim",
+      "description": "Penalty minutes",
+      "type": "integer"
+     },
+     {
+      "name": "hits",
+      "description": "Hits",
+      "type": "integer"
+     },
+     {
+      "name": "blocks",
+      "description": "Blocks",
+      "type": "integer"
+     },
+     {
+      "name": "giveaways",
+      "description": "Giveaways",
+      "type": "integer"
+     },
+     {
+      "name": "takeaways",
+      "description": "Takeaways",
+      "type": "integer"
+     },
+     {
+      "name": "pp_goals",
+      "description": "Power play goals",
+      "type": "integer"
+     },
+     {
+      "name": "shifts",
+      "description": "Shifts",
+      "type": "integer"
+     },
+     {
+      "name": "toi_sec",
+      "description": "Time on ice seconds",
+      "type": "integer"
+     },
+     {
+      "name": "faceoff_pct",
+      "description": "Faceoff percentage",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "goalie-games",
+   "path": "data/goalie-games.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Goalie game log: one row per goalie appearance this season (regular season and playoffs) with start flag, decision, time on ice, shots against, saves, goals against, expected goals against (calibrated to league scoring) and goals saved above expected for that game.",
+   "schema": {
+    "fields": [
+     {
+      "name": "game_id",
+      "description": "Game identifier",
+      "type": "integer"
+     },
+     {
+      "name": "date",
+      "description": "Date",
+      "type": "string"
+     },
+     {
+      "name": "game_type",
+      "description": "Game type",
+      "type": "integer"
+     },
+     {
+      "name": "player_id",
+      "description": "Player identifier",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "description": "Name",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "opponent",
+      "description": "Opponent",
+      "type": "string"
+     },
+     {
+      "name": "home",
+      "description": "Home team",
+      "type": "boolean"
+     },
+     {
+      "name": "started",
+      "description": "Started",
+      "type": "boolean"
+     },
+     {
+      "name": "decision",
+      "description": "Decision",
+      "type": "string"
+     },
+     {
+      "name": "toi_sec",
+      "description": "Time on ice seconds",
+      "type": "integer"
+     },
+     {
+      "name": "shots_against",
+      "description": "Shots against",
+      "type": "integer"
+     },
+     {
+      "name": "saves",
+      "description": "Saves",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against",
+      "description": "Goals against",
+      "type": "integer"
+     },
+     {
+      "name": "save_pct",
+      "description": "Save percentage",
+      "type": "number"
+     },
+     {
+      "name": "unblocked_shots_faced",
+      "description": "Unblocked shots faced",
+      "type": "integer"
+     },
+     {
+      "name": "xga",
+      "description": "Xga",
+      "type": "number"
+     },
+     {
+      "name": "gsax",
+      "description": "Goals saved above expected",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "team-strength-splits",
+   "path": "data/team-strength-splits.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Team results by strength state this regular season: one row per team per state (5v5, 4v4, 3v3, power play, penalty kill, extra attacker, facing an extra attacker) with approximate minutes, shot attempts, shots, goals and expected goals for and against, and xG per 60 minutes.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "state",
+      "description": "State",
+      "type": "string"
+     },
+     {
+      "name": "minutes_approx",
+      "description": "Minutes approx",
+      "type": "number"
+     },
+     {
+      "name": "attempts_for",
+      "description": "Attempts for",
+      "type": "integer"
+     },
+     {
+      "name": "shots_for",
+      "description": "Shots for",
+      "type": "integer"
+     },
+     {
+      "name": "goals_for",
+      "description": "Goals for",
+      "type": "integer"
+     },
+     {
+      "name": "xgf",
+      "description": "Xgf",
+      "type": "number"
+     },
+     {
+      "name": "attempts_against",
+      "description": "Attempts against",
+      "type": "integer"
+     },
+     {
+      "name": "shots_against",
+      "description": "Shots against",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against",
+      "description": "Goals against",
+      "type": "integer"
+     },
+     {
+      "name": "xga",
+      "description": "Xga",
+      "type": "number"
+     },
+     {
+      "name": "xg_share",
+      "description": "Expected goals (xG) share",
+      "type": "number"
+     },
+     {
+      "name": "xgf_per_60",
+      "description": "Xgf per 60",
+      "type": "number"
+     },
+     {
+      "name": "xga_per_60",
+      "description": "Xga per 60",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "team-score-states",
+   "path": "data/team-score-states.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Score effects: one row per team per score state (trailing by 2+, trailing by 1, tied, leading by 1, leading by 2+) with 5-on-5 shot attempts, shots, goals and expected goals for and against this regular season, plus attempt share and xG share.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "score_state",
+      "description": "Score state",
+      "type": "string"
+     },
+     {
+      "name": "attempts_for_5v5",
+      "description": "Attempts for 5v 5",
+      "type": "integer"
+     },
+     {
+      "name": "shots_for_5v5",
+      "description": "Shots for 5v 5",
+      "type": "integer"
+     },
+     {
+      "name": "goals_for_5v5",
+      "description": "Goals for 5v 5",
+      "type": "integer"
+     },
+     {
+      "name": "xgf_5v5",
+      "description": "Xgf 5v 5",
+      "type": "number"
+     },
+     {
+      "name": "attempts_against_5v5",
+      "description": "Attempts against 5v 5",
+      "type": "integer"
+     },
+     {
+      "name": "shots_against_5v5",
+      "description": "Shots against 5v 5",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against_5v5",
+      "description": "Goals against 5v 5",
+      "type": "integer"
+     },
+     {
+      "name": "xga_5v5",
+      "description": "Xga 5v 5",
+      "type": "number"
+     },
+     {
+      "name": "attempt_share",
+      "description": "Attempt share",
+      "type": "number"
+     },
+     {
+      "name": "xg_share",
+      "description": "Expected goals (xG) share",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "team-shot-zones",
+   "path": "data/team-shot-zones.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Shot zones: one row per team per offensive-zone area (net-front, slot, high slot, faceoff circles, point) with 5-on-5 unblocked shots, goals and expected goals for and against, per game and against the league average for that area, this regular season.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "zone",
+      "description": "Zone",
+      "type": "string"
+     },
+     {
+      "name": "gp",
+      "description": "Games played",
+      "type": "integer"
+     },
+     {
+      "name": "shots_for_5v5",
+      "description": "Shots for 5v 5",
+      "type": "integer"
+     },
+     {
+      "name": "goals_for_5v5",
+      "description": "Goals for 5v 5",
+      "type": "integer"
+     },
+     {
+      "name": "xgf_5v5",
+      "description": "Xgf 5v 5",
+      "type": "number"
+     },
+     {
+      "name": "xgf_per_game",
+      "description": "Xgf per game",
+      "type": "number"
+     },
+     {
+      "name": "shots_against_5v5",
+      "description": "Shots against 5v 5",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against_5v5",
+      "description": "Goals against 5v 5",
+      "type": "integer"
+     },
+     {
+      "name": "xga_5v5",
+      "description": "Xga 5v 5",
+      "type": "number"
+     },
+     {
+      "name": "xga_per_game",
+      "description": "Xga per game",
+      "type": "number"
+     },
+     {
+      "name": "league_xg_per_team_game",
+      "description": "League expected goals (xG) per team game",
+      "type": "number"
+     },
+     {
+      "name": "xgf_vs_league",
+      "description": "Xgf vs league",
+      "type": "number"
+     },
+     {
+      "name": "xga_vs_league",
+      "description": "Xga vs league",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "team-shot-types",
+   "path": "data/team-shot-types.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Shot types: one row per team per shot type (wrist, snap, slap, tip-in, backhand, deflected, wrap-around and others) with unblocked attempts, shots on goal, goals, shooting percentage and expected goals, for and against, this regular season.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "shot_type",
+      "description": "Shot type",
+      "type": "string"
+     },
+     {
+      "name": "unblocked_for",
+      "description": "Unblocked for",
+      "type": "integer"
+     },
+     {
+      "name": "shots_for",
+      "description": "Shots for",
+      "type": "integer"
+     },
+     {
+      "name": "goals_for",
+      "description": "Goals for",
+      "type": "integer"
+     },
+     {
+      "name": "shooting_pct_for",
+      "description": "Shooting percentage for",
+      "type": "number"
+     },
+     {
+      "name": "xgf",
+      "description": "Xgf",
+      "type": "number"
+     },
+     {
+      "name": "unblocked_against",
+      "description": "Unblocked against",
+      "type": "integer"
+     },
+     {
+      "name": "shots_against",
+      "description": "Shots against",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against",
+      "description": "Goals against",
+      "type": "integer"
+     },
+     {
+      "name": "shooting_pct_against",
+      "description": "Shooting percentage against",
+      "type": "number"
+     },
+     {
+      "name": "xga",
+      "description": "Xga",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "shot-location-grid",
+   "path": "data/shot-location-grid.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "League shot map: one row per 5 x 5 foot cell of the offensive zone (x = distance along the ice with the net at x=89, y = side to side) with this season's 5-on-5 unblocked shots, goals, goal rate and the average Puck Nightly expected-goals value of a shot from there.",
+   "schema": {
+    "fields": [
+     {
+      "name": "x_from",
+      "description": "X from",
+      "type": "integer"
+     },
+     {
+      "name": "x_to",
+      "description": "X to",
+      "type": "integer"
+     },
+     {
+      "name": "y_from",
+      "description": "Y from",
+      "type": "number"
+     },
+     {
+      "name": "y_to",
+      "description": "Y to",
+      "type": "number"
+     },
+     {
+      "name": "shots",
+      "description": "Shots",
+      "type": "integer"
+     },
+     {
+      "name": "goals",
+      "description": "Goals",
+      "type": "integer"
+     },
+     {
+      "name": "goal_rate",
+      "description": "Goal rate",
+      "type": "number"
+     },
+     {
+      "name": "avg_xg",
+      "description": "Average expected goals (xG)",
+      "type": "number"
+     },
+     {
+      "name": "total_xg",
+      "description": "Total expected goals (xG)",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "team-period-splits",
+   "path": "data/team-period-splits.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Period splits: one row per team per period (1, 2, 3, OT) with goals, shots on goal, shot attempts and expected goals for and against this regular season.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "period",
+      "description": "Period",
+      "type": "string"
+     },
+     {
+      "name": "goals_for",
+      "description": "Goals for",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against",
+      "description": "Goals against",
+      "type": "integer"
+     },
+     {
+      "name": "goal_diff",
+      "description": "Goal diff",
+      "type": "integer"
+     },
+     {
+      "name": "shots_for",
+      "description": "Shots for",
+      "type": "integer"
+     },
+     {
+      "name": "shots_against",
+      "description": "Shots against",
+      "type": "integer"
+     },
+     {
+      "name": "attempts_for",
+      "description": "Attempts for",
+      "type": "integer"
+     },
+     {
+      "name": "attempts_against",
+      "description": "Attempts against",
+      "type": "integer"
+     },
+     {
+      "name": "xgf",
+      "description": "Xgf",
+      "type": "number"
+     },
+     {
+      "name": "xga",
+      "description": "Xga",
+      "type": "number"
+     },
+     {
+      "name": "xg_share",
+      "description": "Expected goals (xG) share",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "team-home-away",
+   "path": "data/team-home-away.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Home and road splits: one row per team per venue (home, away) with record, points percentage, goals, shots and expected goals for and against and xG share this regular season.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "venue",
+      "description": "Venue (ground or arena)",
+      "type": "string"
+     },
+     {
+      "name": "gp",
+      "description": "Games played",
+      "type": "integer"
+     },
+     {
+      "name": "w",
+      "description": "Wins",
+      "type": "integer"
+     },
+     {
+      "name": "l",
+      "description": "Losses",
+      "type": "integer"
+     },
+     {
+      "name": "otl",
+      "description": "Overtime losses",
+      "type": "integer"
+     },
+     {
+      "name": "pts",
+      "description": "Pts",
+      "type": "integer"
+     },
+     {
+      "name": "pts_pct",
+      "description": "Pts percentage",
+      "type": "number"
+     },
+     {
+      "name": "goals_for",
+      "description": "Goals for",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against",
+      "description": "Goals against",
+      "type": "integer"
+     },
+     {
+      "name": "xgf",
+      "description": "Xgf",
+      "type": "number"
+     },
+     {
+      "name": "xga",
+      "description": "Xga",
+      "type": "number"
+     },
+     {
+      "name": "xg_share",
+      "description": "Expected goals (xG) share",
+      "type": "number"
+     },
+     {
+      "name": "shots_for",
+      "description": "Shots for",
+      "type": "integer"
+     },
+     {
+      "name": "shots_against",
+      "description": "Shots against",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "team-rest-splits",
+   "path": "data/team-rest-splits.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Rest effects: one row per team per rest bucket (back-to-back, one day off, two days, three or more) with record, points percentage, goals and expected goals for and against this regular season.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "rest",
+      "description": "Rest",
+      "type": "string"
+     },
+     {
+      "name": "gp",
+      "description": "Games played",
+      "type": "integer"
+     },
+     {
+      "name": "w",
+      "description": "Wins",
+      "type": "integer"
+     },
+     {
+      "name": "l",
+      "description": "Losses",
+      "type": "integer"
+     },
+     {
+      "name": "otl",
+      "description": "Overtime losses",
+      "type": "integer"
+     },
+     {
+      "name": "pts",
+      "description": "Pts",
+      "type": "integer"
+     },
+     {
+      "name": "pts_pct",
+      "description": "Pts percentage",
+      "type": "number"
+     },
+     {
+      "name": "goals_for",
+      "description": "Goals for",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against",
+      "description": "Goals against",
+      "type": "integer"
+     },
+     {
+      "name": "xgf",
+      "description": "Xgf",
+      "type": "number"
+     },
+     {
+      "name": "xga",
+      "description": "Xga",
+      "type": "number"
+     },
+     {
+      "name": "xg_share",
+      "description": "Expected goals (xG) share",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "head-to-head",
+   "path": "data/head-to-head.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Head-to-head: one row per team per opponent met this regular season with games, record, goals, expected goals for and against and the date of the latest meeting.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "opponent",
+      "description": "Opponent",
+      "type": "string"
+     },
+     {
+      "name": "gp",
+      "description": "Games played",
+      "type": "integer"
+     },
+     {
+      "name": "w",
+      "description": "Wins",
+      "type": "integer"
+     },
+     {
+      "name": "l",
+      "description": "Losses",
+      "type": "integer"
+     },
+     {
+      "name": "otl",
+      "description": "Overtime losses",
+      "type": "integer"
+     },
+     {
+      "name": "pts",
+      "description": "Pts",
+      "type": "integer"
+     },
+     {
+      "name": "pts_pct",
+      "description": "Pts percentage",
+      "type": "number"
+     },
+     {
+      "name": "goals_for",
+      "description": "Goals for",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against",
+      "description": "Goals against",
+      "type": "integer"
+     },
+     {
+      "name": "xgf",
+      "description": "Xgf",
+      "type": "number"
+     },
+     {
+      "name": "xga",
+      "description": "Xga",
+      "type": "number"
+     },
+     {
+      "name": "xg_share",
+      "description": "Expected goals (xG) share",
+      "type": "number"
+     },
+     {
+      "name": "last_meeting",
+      "description": "Last meeting",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "team-overtime-shootout",
+   "path": "data/team-overtime-shootout.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Overtime and shootouts: one row per team with games past regulation, overtime and shootout wins and losses, 3-on-3 overtime goals and expected goals for and against, and shootout attempts and goals for and against, this regular season.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "gp",
+      "description": "Games played",
+      "type": "integer"
+     },
+     {
+      "name": "games_past_regulation",
+      "description": "Games past regulation",
+      "type": "integer"
+     },
+     {
+      "name": "past_regulation_pct",
+      "description": "Past regulation percentage",
+      "type": "number"
+     },
+     {
+      "name": "ot_wins",
+      "description": "Overtime wins",
+      "type": "integer"
+     },
+     {
+      "name": "ot_losses",
+      "description": "Overtime losses",
+      "type": "integer"
+     },
+     {
+      "name": "so_wins",
+      "description": "So wins",
+      "type": "integer"
+     },
+     {
+      "name": "so_losses",
+      "description": "So losses",
+      "type": "integer"
+     },
+     {
+      "name": "ot_goals_for",
+      "description": "Overtime goals for",
+      "type": "integer"
+     },
+     {
+      "name": "ot_goals_against",
+      "description": "Overtime goals against",
+      "type": "integer"
+     },
+     {
+      "name": "ot_xgf",
+      "description": "Overtime xgf",
+      "type": "number"
+     },
+     {
+      "name": "ot_xga",
+      "description": "Overtime xga",
+      "type": "number"
+     },
+     {
+      "name": "so_attempts_for",
+      "description": "So attempts for",
+      "type": "integer"
+     },
+     {
+      "name": "so_goals_for",
+      "description": "So goals for",
+      "type": "integer"
+     },
+     {
+      "name": "so_scoring_pct",
+      "description": "So scoring percentage",
+      "type": "number"
+     },
+     {
+      "name": "so_attempts_against",
+      "description": "So attempts against",
+      "type": "integer"
+     },
+     {
+      "name": "so_goals_against",
+      "description": "So goals against",
+      "type": "integer"
+     },
+     {
+      "name": "so_save_pct",
+      "description": "So save percentage",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "shootout-attempts",
+   "path": "data/shootout-attempts.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every shootout attempt this season: game, date, order in the shootout, shooter, goalie, teams, shot type and result (goal, saved, missed).",
+   "schema": {
+    "fields": [
+     {
+      "name": "game_id",
+      "description": "Game identifier",
+      "type": "integer"
+     },
+     {
+      "name": "date",
+      "description": "Date",
+      "type": "string"
+     },
+     {
+      "name": "attempt_no",
+      "description": "Attempt no",
+      "type": "integer"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "opponent",
+      "description": "Opponent",
+      "type": "string"
+     },
+     {
+      "name": "shooter_id",
+      "description": "Shooter identifier",
+      "type": "integer"
+     },
+     {
+      "name": "shooter",
+      "description": "Shooter",
+      "type": "string"
+     },
+     {
+      "name": "goalie_id",
+      "description": "Goalie identifier",
+      "type": "integer"
+     },
+     {
+      "name": "goalie",
+      "description": "Goalie",
+      "type": "string"
+     },
+     {
+      "name": "shot_type",
+      "description": "Shot type",
+      "type": "string"
+     },
+     {
+      "name": "result",
+      "description": "Result",
+      "type": "string"
+     },
+     {
+      "name": "goal",
+      "description": "Goal",
+      "type": "boolean"
+     }
+    ]
+   }
+  },
+  {
+   "name": "team-situational-records",
+   "path": "data/team-situational-records.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Situational records: one row per team per situation (scored first, allowed first, leading, tied or trailing after one and after two periods, one-goal games, games decided by 3+ goals) with games, wins, losses, overtime losses and points percentage this regular season.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "situation",
+      "description": "Situation",
+      "type": "string"
+     },
+     {
+      "name": "gp",
+      "description": "Games played",
+      "type": "integer"
+     },
+     {
+      "name": "w",
+      "description": "Wins",
+      "type": "integer"
+     },
+     {
+      "name": "l",
+      "description": "Losses",
+      "type": "integer"
+     },
+     {
+      "name": "otl",
+      "description": "Overtime losses",
+      "type": "integer"
+     },
+     {
+      "name": "pts_pct",
+      "description": "Pts percentage",
+      "type": "number"
+     },
+     {
+      "name": "win_pct",
+      "description": "Win percentage",
+      "type": "number"
+     },
+     {
+      "name": "goals_for",
+      "description": "Goals for",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against",
+      "description": "Goals against",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "standings-history",
+   "path": "data/standings-history.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Standings by date: one row per team per day with NHL games this regular season, computed from results: cumulative record, points, points percentage, goals, expected goals and league, conference and division rank (by points, then points percentage, then wins, then goal difference; official tie-breakers not applied).",
+   "schema": {
+    "fields": [
+     {
+      "name": "date",
+      "description": "Date",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "conference",
+      "description": "Conference",
+      "type": "string"
+     },
+     {
+      "name": "division",
+      "description": "Division",
+      "type": "string"
+     },
+     {
+      "name": "gp",
+      "description": "Games played",
+      "type": "integer"
+     },
+     {
+      "name": "w",
+      "description": "Wins",
+      "type": "integer"
+     },
+     {
+      "name": "l",
+      "description": "Losses",
+      "type": "integer"
+     },
+     {
+      "name": "otl",
+      "description": "Overtime losses",
+      "type": "integer"
+     },
+     {
+      "name": "regulation_wins",
+      "description": "Regulation wins",
+      "type": "integer"
+     },
+     {
+      "name": "pts",
+      "description": "Pts",
+      "type": "integer"
+     },
+     {
+      "name": "pts_pct",
+      "description": "Pts percentage",
+      "type": "number"
+     },
+     {
+      "name": "goals_for",
+      "description": "Goals for",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against",
+      "description": "Goals against",
+      "type": "integer"
+     },
+     {
+      "name": "goal_diff",
+      "description": "Goal diff",
+      "type": "integer"
+     },
+     {
+      "name": "xgf",
+      "description": "Xgf",
+      "type": "number"
+     },
+     {
+      "name": "xga",
+      "description": "Xga",
+      "type": "number"
+     },
+     {
+      "name": "xg_share",
+      "description": "Expected goals (xG) share",
+      "type": "number"
+     },
+     {
+      "name": "league_rank",
+      "description": "League rank",
+      "type": "integer"
+     },
+     {
+      "name": "conference_rank",
+      "description": "Conference rank",
+      "type": "integer"
+     },
+     {
+      "name": "division_rank",
+      "description": "Division rank",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "power-rankings",
+   "path": "data/power-rankings.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Puck Nightly Power Rankings history: one row per team per weekly edition (every Monday, built only from games played before it) with rank, previous rank, index (50 = league average; 40% points pace, 35% xG share, 15% last-10 form, 10% goal difference) and the inputs.",
+   "schema": {
+    "fields": [
+     {
+      "name": "week",
+      "description": "Week of the season",
+      "type": "integer"
+     },
+     {
+      "name": "date",
+      "description": "Date",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "rank",
+      "description": "Rank",
+      "type": "integer"
+     },
+     {
+      "name": "previous_rank",
+      "description": "Previous rank",
+      "type": "integer"
+     },
+     {
+      "name": "rank_change",
+      "description": "Rank change",
+      "type": "integer"
+     },
+     {
+      "name": "index",
+      "description": "Index",
+      "type": "number"
+     },
+     {
+      "name": "gp",
+      "description": "Games played",
+      "type": "integer"
+     },
+     {
+      "name": "w",
+      "description": "Wins",
+      "type": "integer"
+     },
+     {
+      "name": "l",
+      "description": "Losses",
+      "type": "integer"
+     },
+     {
+      "name": "otl",
+      "description": "Overtime losses",
+      "type": "integer"
+     },
+     {
+      "name": "pts",
+      "description": "Pts",
+      "type": "integer"
+     },
+     {
+      "name": "pts_pct",
+      "description": "Pts percentage",
+      "type": "number"
+     },
+     {
+      "name": "xg_share",
+      "description": "Expected goals (xG) share",
+      "type": "number"
+     },
+     {
+      "name": "xg_share_rank",
+      "description": "Expected goals (xG) share rank",
+      "type": "integer"
+     },
+     {
+      "name": "last_10",
+      "description": "Last 10",
+      "type": "string"
+     },
+     {
+      "name": "last_10_pts_pct",
+      "description": "Last 10 pts percentage",
+      "type": "number"
+     },
+     {
+      "name": "goal_diff_per_game",
+      "description": "Goal diff per game",
+      "type": "number"
+     },
+     {
+      "name": "week_w",
+      "description": "Week wins",
+      "type": "integer"
+     },
+     {
+      "name": "week_l",
+      "description": "Week losses",
+      "type": "integer"
+     },
+     {
+      "name": "week_otl",
+      "description": "Week overtime losses",
+      "type": "integer"
+     },
+     {
+      "name": "week_goals_for",
+      "description": "Week goals for",
+      "type": "integer"
+     },
+     {
+      "name": "week_goals_against",
+      "description": "Week goals against",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "predictions",
+   "path": "data/predictions.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Game predictions log: one row per regular-season game this season with Puck Nightly's pre-game home win probability (our own model from points pace and expected-goals share, no betting odds), both team strength ratings, whether it was frozen before the game (live) or rebuilt walk-forward (backfill), and the result when played.",
+   "schema": {
+    "fields": [
+     {
+      "name": "game_id",
+      "description": "Game identifier",
+      "type": "integer"
+     },
+     {
+      "name": "date",
+      "description": "Date",
+      "type": "string"
+     },
+     {
+      "name": "away",
+      "description": "Away team",
+      "type": "string"
+     },
+     {
+      "name": "home",
+      "description": "Home team",
+      "type": "string"
+     },
+     {
+      "name": "home_win_prob",
+      "description": "Home win probability",
+      "type": "number"
+     },
+     {
+      "name": "away_win_prob",
+      "description": "Away win probability",
+      "type": "number"
+     },
+     {
+      "name": "home_strength",
+      "description": "Home strength",
+      "type": "number"
+     },
+     {
+      "name": "away_strength",
+      "description": "Away strength",
+      "type": "number"
+     },
+     {
+      "name": "kind",
+      "description": "Kind",
+      "type": "string"
+     },
+     {
+      "name": "model",
+      "description": "Model",
+      "type": "string"
+     },
+     {
+      "name": "made_at_utc",
+      "description": "Made at (UTC)",
+      "type": "string"
+     },
+     {
+      "name": "played",
+      "description": "Played",
+      "type": "boolean"
+     },
+     {
+      "name": "away_score",
+      "description": "Away score",
+      "type": "integer"
+     },
+     {
+      "name": "home_score",
+      "description": "Home score",
+      "type": "integer"
+     },
+     {
+      "name": "ending",
+      "description": "Ending",
+      "type": "string"
+     },
+     {
+      "name": "home_won",
+      "description": "Home won",
+      "type": "boolean"
+     },
+     {
+      "name": "pick_correct",
+      "description": "Pick correct",
+      "type": "boolean"
+     }
+    ]
+   }
+  },
+  {
+   "name": "prediction-accuracy",
+   "path": "data/prediction-accuracy.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Weekly scorecard of the pre-game win model: one row per week (Monday start) with games graded, correct picks, accuracy, Brier score, log loss, average favourite probability and the home win rate.",
+   "schema": {
+    "fields": [
+     {
+      "name": "week_start",
+      "description": "Week start",
+      "type": "string"
+     },
+     {
+      "name": "week_end",
+      "description": "Week end",
+      "type": "string"
+     },
+     {
+      "name": "games",
+      "description": "Games",
+      "type": "integer"
+     },
+     {
+      "name": "correct",
+      "description": "1 if the model's pick was right, 0 if wrong, 0.5 for a draw",
+      "type": "integer"
+     },
+     {
+      "name": "accuracy",
+      "description": "Accuracy",
+      "type": "number"
+     },
+     {
+      "name": "brier",
+      "description": "Brier",
+      "type": "number"
+     },
+     {
+      "name": "log_loss",
+      "description": "Log loss",
+      "type": "number"
+     },
+     {
+      "name": "coin_flip_brier",
+      "description": "Coin flip brier",
+      "type": "number"
+     },
+     {
+      "name": "avg_favorite_prob",
+      "description": "Average favorite probability",
+      "type": "number"
+     },
+     {
+      "name": "home_win_rate",
+      "description": "Home win rate",
+      "type": "number"
+     },
+     {
+      "name": "live_predictions",
+      "description": "Live predictions",
+      "type": "integer"
+     },
+     {
+      "name": "backfill_predictions",
+      "description": "Backfill predictions",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "model-calibration",
+   "path": "data/model-calibration.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Calibration of our three models: one row per model per test per probability bin with the number of cases, the mean predicted probability and what actually happened. Covers the expected-goals model (random and season-forward holdouts), the in-game win probability model and the pre-game win model.",
+   "schema": {
+    "fields": [
+     {
+      "name": "model",
+      "description": "Model",
+      "type": "string"
+     },
+     {
+      "name": "test",
+      "description": "Test",
+      "type": "string"
+     },
+     {
+      "name": "outcome",
+      "description": "Outcome",
+      "type": "string"
+     },
+     {
+      "name": "bin_from",
+      "description": "Bin from",
+      "type": "number"
+     },
+     {
+      "name": "bin_to",
+      "description": "Bin to",
+      "type": "number"
+     },
+     {
+      "name": "n",
+      "description": "Count",
+      "type": "integer"
+     },
+     {
+      "name": "predicted",
+      "description": "Predicted",
+      "type": "number"
+     },
+     {
+      "name": "observed",
+      "description": "Observed",
+      "type": "number"
+     },
+     {
+      "name": "observed_minus_predicted",
+      "description": "Observed minus predicted",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "win-probability-games",
+   "path": "data/win-probability-games.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Win probability summary of every finished game this season: the winner's lowest in-game win probability (comeback size) and the minute it happened, the excitement index (total movement of the win-probability curve) and the number of lead swings across 50%.",
+   "schema": {
+    "fields": [
+     {
+      "name": "game_id",
+      "description": "Game identifier",
+      "type": "integer"
+     },
+     {
+      "name": "date",
+      "description": "Date",
+      "type": "string"
+     },
+     {
+      "name": "game_type",
+      "description": "Game type",
+      "type": "integer"
+     },
+     {
+      "name": "away",
+      "description": "Away team",
+      "type": "string"
+     },
+     {
+      "name": "home",
+      "description": "Home team",
+      "type": "string"
+     },
+     {
+      "name": "away_score",
+      "description": "Away score",
+      "type": "integer"
+     },
+     {
+      "name": "home_score",
+      "description": "Home score",
+      "type": "integer"
+     },
+     {
+      "name": "ending",
+      "description": "Ending",
+      "type": "string"
+     },
+     {
+      "name": "winner",
+      "description": "Winner",
+      "type": "string"
+     },
+     {
+      "name": "winner_lowest_win_prob",
+      "description": "Winner lowest win probability",
+      "type": "number"
+     },
+     {
+      "name": "lowest_point_minute",
+      "description": "Lowest point minute",
+      "type": "integer"
+     },
+     {
+      "name": "excitement_index",
+      "description": "Excitement index",
+      "type": "number"
+     },
+     {
+      "name": "lead_swings",
+      "description": "Lead swings",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "skater-projections",
+   "path": "data/skater-projections.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Rest-of-season skater projections from 10,000 simulated seasons: projected goals, assists and points with 10th-90th percentile ranges, games left, per-game rates and the odds of 50 goals, 100 points, the Rocket Richard and the Art Ross.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player_id",
+      "description": "Player identifier",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "description": "Name",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "position_group",
+      "description": "Position group",
+      "type": "string"
+     },
+     {
+      "name": "gp",
+      "description": "Games played",
+      "type": "integer"
+     },
+     {
+      "name": "goals",
+      "description": "Goals",
+      "type": "integer"
+     },
+     {
+      "name": "assists",
+      "description": "Assists",
+      "type": "integer"
+     },
+     {
+      "name": "points",
+      "description": "Points",
+      "type": "integer"
+     },
+     {
+      "name": "games_left",
+      "description": "Games left",
+      "type": "integer"
+     },
+     {
+      "name": "projected_goals",
+      "description": "Projected goals",
+      "type": "number"
+     },
+     {
+      "name": "projected_assists",
+      "description": "Projected assists",
+      "type": "number"
+     },
+     {
+      "name": "projected_points",
+      "description": "Projected points",
+      "type": "number"
+     },
+     {
+      "name": "goals_p10",
+      "description": "Goals probability 10",
+      "type": "integer"
+     },
+     {
+      "name": "goals_p90",
+      "description": "Goals probability 90",
+      "type": "number"
+     },
+     {
+      "name": "points_p10",
+      "description": "Points probability 10",
+      "type": "number"
+     },
+     {
+      "name": "points_p90",
+      "description": "Points probability 90",
+      "type": "number"
+     },
+     {
+      "name": "prob_50_goals",
+      "description": "Probability 50 goals",
+      "type": "number"
+     },
+     {
+      "name": "prob_100_points",
+      "description": "Probability 100 points",
+      "type": "number"
+     },
+     {
+      "name": "prob_rocket_richard",
+      "description": "Probability rocket richard",
+      "type": "number"
+     },
+     {
+      "name": "prob_art_ross",
+      "description": "Probability art ross",
+      "type": "number"
+     },
+     {
+      "name": "goals_per_game_rate",
+      "description": "Goals per game rate",
+      "type": "number"
+     },
+     {
+      "name": "points_per_game_rate",
+      "description": "Points per game rate",
+      "type": "number"
+     },
+     {
+      "name": "url",
+      "description": "Page with more detail on the source site",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "player-value",
+   "path": "data/player-value.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Puck Value: one row per skater with our model's market value (what the league pays on average for the same production), the model inputs per 82 games, cap hit and years left (contract figures from nhl-contracts by EyeWall Analytics, CC0; flagged when estimated), surplus and value percentile at the position. Goalies are excluded.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player_id",
+      "description": "Player identifier",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "description": "Name",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "position",
+      "description": "Playing position",
+      "type": "string"
+     },
+     {
+      "name": "position_group",
+      "description": "Position group",
+      "type": "string"
+     },
+     {
+      "name": "age",
+      "description": "Age",
+      "type": "integer"
+     },
+     {
+      "name": "gp_sample",
+      "description": "Games played sample",
+      "type": "integer"
+     },
+     {
+      "name": "gp_this_season",
+      "description": "Games played this season",
+      "type": "integer"
+     },
+     {
+      "name": "value_usd",
+      "description": "Value usd",
+      "type": "integer"
+     },
+     {
+      "name": "value_percentile",
+      "description": "Value percentile",
+      "type": "number"
+     },
+     {
+      "name": "cap_hit_usd",
+      "description": "Cap hit hit usd",
+      "type": "integer"
+     },
+     {
+      "name": "cap_hit_estimated",
+      "description": "Cap hit hit estimated",
+      "type": "boolean"
+     },
+     {
+      "name": "surplus_usd",
+      "description": "Surplus usd",
+      "type": "integer"
+     },
+     {
+      "name": "years_left",
+      "description": "Years left",
+      "type": "integer"
+     },
+     {
+      "name": "term_surplus_usd",
+      "description": "Term surplus usd",
+      "type": "integer"
+     },
+     {
+      "name": "goals_per_82",
+      "description": "Goals per 82",
+      "type": "number"
+     },
+     {
+      "name": "primary_assists_per_82",
+      "description": "Primary assists per 82",
+      "type": "number"
+     },
+     {
+      "name": "secondary_assists_per_82",
+      "description": "Secondary assists per 82",
+      "type": "number"
+     },
+     {
+      "name": "ixg_per_82",
+      "description": "Individual expected goals per 82",
+      "type": "number"
+     },
+     {
+      "name": "toi_min_per_game",
+      "description": "Time on ice minutes per game",
+      "type": "number"
+     },
+     {
+      "name": "on_ice_xg_diff_per_60",
+      "description": "On ice expected goals (xG) diff per 60",
+      "type": "number"
+     },
+     {
+      "name": "url",
+      "description": "Page with more detail on the source site",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "team-dna",
+   "path": "data/team-dna.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Team DNA: one row per team with eight style traits measured from this regular season's play-by-play (pace, territory, shot quality, lockdown, power play, penalty kill, physical, faceoffs): the raw value, the league percentile and the rank for each.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "gp",
+      "description": "Games played",
+      "type": "integer"
+     },
+     {
+      "name": "pace_attempts_per_game",
+      "description": "Pace attempts per game",
+      "type": "number"
+     },
+     {
+      "name": "pace_percentile",
+      "description": "Pace percentile",
+      "type": "number"
+     },
+     {
+      "name": "pace_rank",
+      "description": "Pace rank",
+      "type": "integer"
+     },
+     {
+      "name": "territory_attempt_share",
+      "description": "Territory attempt share",
+      "type": "number"
+     },
+     {
+      "name": "territory_percentile",
+      "description": "Territory percentile",
+      "type": "number"
+     },
+     {
+      "name": "territory_rank",
+      "description": "Territory rank",
+      "type": "integer"
+     },
+     {
+      "name": "shot_quality_xg_per_unblocked_shot",
+      "description": "Shot quality expected goals (xG) per unblocked shot",
+      "type": "number"
+     },
+     {
+      "name": "quality_percentile",
+      "description": "Quality percentile",
+      "type": "number"
+     },
+     {
+      "name": "quality_rank",
+      "description": "Quality rank",
+      "type": "integer"
+     },
+     {
+      "name": "lockdown_xga_per_game",
+      "description": "Lockdown xga per game",
+      "type": "number"
+     },
+     {
+      "name": "lockdown_percentile",
+      "description": "Lockdown percentile",
+      "type": "number"
+     },
+     {
+      "name": "lockdown_rank",
+      "description": "Lockdown rank",
+      "type": "integer"
+     },
+     {
+      "name": "power_play_xg_per_game",
+      "description": "Power play expected goals (xG) per game",
+      "type": "number"
+     },
+     {
+      "name": "pp_percentile",
+      "description": "Power play percentile",
+      "type": "number"
+     },
+     {
+      "name": "pp_rank",
+      "description": "Power play rank",
+      "type": "integer"
+     },
+     {
+      "name": "penalty_kill_xga_per_game",
+      "description": "Penalty kill xga per game",
+      "type": "number"
+     },
+     {
+      "name": "pk_percentile",
+      "description": "Pk percentile",
+      "type": "number"
+     },
+     {
+      "name": "pk_rank",
+      "description": "Pk rank",
+      "type": "integer"
+     },
+     {
+      "name": "physical_hits_per_game",
+      "description": "Physical hits per game",
+      "type": "number"
+     },
+     {
+      "name": "physical_percentile",
+      "description": "Physical percentile",
+      "type": "number"
+     },
+     {
+      "name": "physical_rank",
+      "description": "Physical rank",
+      "type": "integer"
+     },
+     {
+      "name": "faceoff_win_pct",
+      "description": "Faceoff win percentage",
+      "type": "number"
+     },
+     {
+      "name": "faceoffs_percentile",
+      "description": "Faceoffs percentile",
+      "type": "number"
+     },
+     {
+      "name": "faceoffs_rank",
+      "description": "Faceoffs rank",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "line-combos",
+   "path": "data/line-combos.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Line combinations rebuilt second by second from the official shift charts: one row per forward line or defense pair with at least 10 minutes together at 5-on-5 this season, with minutes, games, shot attempts, expected goals and goals for and against, and shares (games with a published shift chart).",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "unit",
+      "description": "Unit",
+      "type": "string"
+     },
+     {
+      "name": "player_1_id",
+      "description": "Player 1 identifier",
+      "type": "integer"
+     },
+     {
+      "name": "player_1",
+      "description": "Player 1",
+      "type": "string"
+     },
+     {
+      "name": "player_2_id",
+      "description": "Player 2 identifier",
+      "type": "integer"
+     },
+     {
+      "name": "player_2",
+      "description": "Player 2",
+      "type": "string"
+     },
+     {
+      "name": "player_3_id",
+      "description": "Player 3 identifier",
+      "type": "integer"
+     },
+     {
+      "name": "player_3",
+      "description": "Player 3",
+      "type": "string"
+     },
+     {
+      "name": "games",
+      "description": "Games",
+      "type": "integer"
+     },
+     {
+      "name": "toi_min",
+      "description": "Time on ice minutes",
+      "type": "number"
+     },
+     {
+      "name": "attempts_for",
+      "description": "Attempts for",
+      "type": "integer"
+     },
+     {
+      "name": "attempts_against",
+      "description": "Attempts against",
+      "type": "integer"
+     },
+     {
+      "name": "attempt_share",
+      "description": "Attempt share",
+      "type": "number"
+     },
+     {
+      "name": "xgf",
+      "description": "Xgf",
+      "type": "number"
+     },
+     {
+      "name": "xga",
+      "description": "Xga",
+      "type": "number"
+     },
+     {
+      "name": "xg_share",
+      "description": "Expected goals (xG) share",
+      "type": "number"
+     },
+     {
+      "name": "goals_for",
+      "description": "Goals for",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against",
+      "description": "Goals against",
+      "type": "integer"
+     },
+     {
+      "name": "xgf_per_60",
+      "description": "Xgf per 60",
+      "type": "number"
+     },
+     {
+      "name": "xga_per_60",
+      "description": "Xga per 60",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "skater-on-ice",
+   "path": "data/skater-on-ice.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "On-ice results: one row per skater per team with 5-on-5 minutes, shot attempts, expected goals and goals for and against while he is on the ice, the same for his team without him, and the relative attempt share and xG share (on minus off), this season (games with a published shift chart).",
+   "schema": {
+    "fields": [
+     {
+      "name": "player_id",
+      "description": "Player identifier",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "description": "Name",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "position_group",
+      "description": "Position group",
+      "type": "string"
+     },
+     {
+      "name": "games",
+      "description": "Games",
+      "type": "integer"
+     },
+     {
+      "name": "toi_5v5_min",
+      "description": "Time on ice 5v 5 minutes",
+      "type": "number"
+     },
+     {
+      "name": "attempts_for",
+      "description": "Attempts for",
+      "type": "integer"
+     },
+     {
+      "name": "attempts_against",
+      "description": "Attempts against",
+      "type": "integer"
+     },
+     {
+      "name": "attempt_share",
+      "description": "Attempt share",
+      "type": "number"
+     },
+     {
+      "name": "xgf",
+      "description": "Xgf",
+      "type": "number"
+     },
+     {
+      "name": "xga",
+      "description": "Xga",
+      "type": "number"
+     },
+     {
+      "name": "xg_share",
+      "description": "Expected goals (xG) share",
+      "type": "number"
+     },
+     {
+      "name": "goals_for",
+      "description": "Goals for",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against",
+      "description": "Goals against",
+      "type": "integer"
+     },
+     {
+      "name": "xgf_per_60",
+      "description": "Xgf per 60",
+      "type": "number"
+     },
+     {
+      "name": "xga_per_60",
+      "description": "Xga per 60",
+      "type": "number"
+     },
+     {
+      "name": "off_ice_toi_5v5_min",
+      "description": "Off ice time on ice 5v 5 minutes",
+      "type": "number"
+     },
+     {
+      "name": "off_ice_attempt_share",
+      "description": "Off ice attempt share",
+      "type": "number"
+     },
+     {
+      "name": "off_ice_xg_share",
+      "description": "Off ice expected goals (xG) share",
+      "type": "number"
+     },
+     {
+      "name": "relative_attempt_share",
+      "description": "Relative attempt share",
+      "type": "number"
+     },
+     {
+      "name": "relative_xg_share",
+      "description": "Relative expected goals (xG) share",
+      "type": "number"
+     },
+     {
+      "name": "url",
+      "description": "Page with more detail on the source site",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "chemistry-duos",
+   "path": "data/chemistry-duos.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Chemistry (with-or-without-you): one row per pair of teammates with at least 60 minutes together at 5-on-5 this season, with the pair's xG share together, each player's share without the other, and the chemistry score (together minus apart, shrunk for small samples); games with a published shift chart.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "player_1_id",
+      "description": "Player 1 identifier",
+      "type": "integer"
+     },
+     {
+      "name": "player_1",
+      "description": "Player 1",
+      "type": "string"
+     },
+     {
+      "name": "player_2_id",
+      "description": "Player 2 identifier",
+      "type": "integer"
+     },
+     {
+      "name": "player_2",
+      "description": "Player 2",
+      "type": "string"
+     },
+     {
+      "name": "games_together",
+      "description": "Games together",
+      "type": "integer"
+     },
+     {
+      "name": "toi_together_min",
+      "description": "Time on ice together minutes",
+      "type": "number"
+     },
+     {
+      "name": "xg_share_together",
+      "description": "Expected goals (xG) share together",
+      "type": "number"
+     },
+     {
+      "name": "xgf_together",
+      "description": "Xgf together",
+      "type": "number"
+     },
+     {
+      "name": "xga_together",
+      "description": "Xga together",
+      "type": "number"
+     },
+     {
+      "name": "goals_for_together",
+      "description": "Goals for together",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against_together",
+      "description": "Goals against together",
+      "type": "integer"
+     },
+     {
+      "name": "player_1_toi_without_min",
+      "description": "Player 1 time on ice without minutes",
+      "type": "number"
+     },
+     {
+      "name": "player_1_xg_share_without",
+      "description": "Player 1 expected goals (xG) share without",
+      "type": "number"
+     },
+     {
+      "name": "player_2_toi_without_min",
+      "description": "Player 2 time on ice without minutes",
+      "type": "number"
+     },
+     {
+      "name": "player_2_xg_share_without",
+      "description": "Player 2 expected goals (xG) share without",
+      "type": "number"
+     },
+     {
+      "name": "xg_share_apart",
+      "description": "Expected goals (xG) share apart",
+      "type": "number"
+     },
+     {
+      "name": "chemistry",
+      "description": "Chemistry",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "schedule-strength",
+   "path": "data/schedule-strength.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Strength of schedule: one row per team with our current strength rating, average opponent strength in games played and in games remaining, remaining home, road and back-to-back games, and the rank of the remaining schedule (1 = hardest).",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "strength",
+      "description": "Strength",
+      "type": "number"
+     },
+     {
+      "name": "games_played",
+      "description": "Games played",
+      "type": "integer"
+     },
+     {
+      "name": "opponent_strength_played",
+      "description": "Opponent strength played",
+      "type": "number"
+     },
+     {
+      "name": "games_remaining",
+      "description": "Games remaining",
+      "type": "integer"
+     },
+     {
+      "name": "opponent_strength_remaining",
+      "description": "Opponent strength remaining",
+      "type": "number"
+     },
+     {
+      "name": "home_remaining",
+      "description": "Home remaining",
+      "type": "integer"
+     },
+     {
+      "name": "away_remaining",
+      "description": "Away remaining",
+      "type": "integer"
+     },
+     {
+      "name": "back_to_backs_remaining",
+      "description": "Back to backs remaining",
+      "type": "integer"
+     },
+     {
+      "name": "opponent_strength_full_season",
+      "description": "Opponent strength full season",
+      "type": "number"
+     },
+     {
+      "name": "remaining_schedule_rank",
+      "description": "Remaining schedule rank",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "era-adjusted-seasons",
+   "path": "data/era-adjusted-seasons.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Era-adjusted scoring seasons: one row per player per season for the NHL's top career scorers and current stars, with games, goals, assists and points and the same adjusted to a 3.00 goals-per-team-game, 82-game season, plus the league scoring rate, the adjustment factor and age.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player_id",
+      "description": "Player identifier",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "description": "Name",
+      "type": "string"
+     },
+     {
+      "name": "position",
+      "description": "Playing position",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "description": "Season (year the season starts or is played)",
+      "type": "integer"
+     },
+     {
+      "name": "age",
+      "description": "Age",
+      "type": "integer"
+     },
+     {
+      "name": "teams",
+      "description": "Teams",
+      "type": "string"
+     },
+     {
+      "name": "gp",
+      "description": "Games played",
+      "type": "integer"
+     },
+     {
+      "name": "goals",
+      "description": "Goals",
+      "type": "integer"
+     },
+     {
+      "name": "assists",
+      "description": "Assists",
+      "type": "integer"
+     },
+     {
+      "name": "points",
+      "description": "Points",
+      "type": "integer"
+     },
+     {
+      "name": "league_goals_per_team_game",
+      "description": "League goals per team game",
+      "type": "number"
+     },
+     {
+      "name": "adjustment_factor",
+      "description": "Adjustment factor",
+      "type": "number"
+     },
+     {
+      "name": "adjusted_goals",
+      "description": "Adjusted goals",
+      "type": "number"
+     },
+     {
+      "name": "adjusted_assists",
+      "description": "Adjusted assists",
+      "type": "number"
+     },
+     {
+      "name": "adjusted_points",
+      "description": "Adjusted points",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "era-adjusted-careers",
+   "path": "data/era-adjusted-careers.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Era-adjusted careers: one row per player (the NHL's top career scorers and current stars) with career totals, era-adjusted goals and points, raw and adjusted points per 82 games, the raw and adjusted all-time rank and the peak adjusted season.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player_id",
+      "description": "Player identifier",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "description": "Name",
+      "type": "string"
+     },
+     {
+      "name": "position",
+      "description": "Playing position",
+      "type": "string"
+     },
+     {
+      "name": "birth_date",
+      "description": "Birth date",
+      "type": "string"
+     },
+     {
+      "name": "hall_of_fame",
+      "description": "Hall of fame",
+      "type": "boolean"
+     },
+     {
+      "name": "first_season",
+      "description": "First season",
+      "type": "integer"
+     },
+     {
+      "name": "last_season",
+      "description": "Last season",
+      "type": "integer"
+     },
+     {
+      "name": "seasons",
+      "description": "Seasons",
+      "type": "integer"
+     },
+     {
+      "name": "gp",
+      "description": "Games played",
+      "type": "integer"
+     },
+     {
+      "name": "goals",
+      "description": "Goals",
+      "type": "integer"
+     },
+     {
+      "name": "assists",
+      "description": "Assists",
+      "type": "integer"
+     },
+     {
+      "name": "points",
+      "description": "Points",
+      "type": "integer"
+     },
+     {
+      "name": "points_rank_in_table",
+      "description": "Points rank in table",
+      "type": "integer"
+     },
+     {
+      "name": "adjusted_goals",
+      "description": "Adjusted goals",
+      "type": "number"
+     },
+     {
+      "name": "adjusted_points",
+      "description": "Adjusted points",
+      "type": "number"
+     },
+     {
+      "name": "adjusted_points_rank_in_table",
+      "description": "Adjusted points rank in table",
+      "type": "integer"
+     },
+     {
+      "name": "points_per_82",
+      "description": "Points per 82",
+      "type": "number"
+     },
+     {
+      "name": "adjusted_points_per_82",
+      "description": "Adjusted points per 82",
+      "type": "number"
+     },
+     {
+      "name": "peak_season",
+      "description": "Peak season",
+      "type": "integer"
+     },
+     {
+      "name": "peak_season_points",
+      "description": "Peak season points",
+      "type": "integer"
+     },
+     {
+      "name": "peak_season_adjusted_points",
+      "description": "Peak season adjusted points",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "league-scoring-history",
+   "path": "data/league-scoring-history.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "League scoring environment by season since 1917-18: teams, scheduled games per team, total goals, goals per team per game and the factor used to adjust a season's scoring to a 3.00-goal, 82-game baseline.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "Season (year the season starts or is played)",
+      "type": "integer"
+     },
+     {
+      "name": "season_label",
+      "description": "Season label",
+      "type": "string"
+     },
+     {
+      "name": "in_progress",
+      "description": "In progress",
+      "type": "boolean"
+     },
+     {
+      "name": "teams",
+      "description": "Teams",
+      "type": "integer"
+     },
+     {
+      "name": "games_per_team",
+      "description": "Games per team",
+      "type": "integer"
+     },
+     {
+      "name": "team_games",
+      "description": "Team games",
+      "type": "integer"
+     },
+     {
+      "name": "goals",
+      "description": "Goals",
+      "type": "integer"
+     },
+     {
+      "name": "goals_per_team_game",
+      "description": "Goals per team game",
+      "type": "number"
+     },
+     {
+      "name": "scoring_factor",
+      "description": "Scoring factor",
+      "type": "number"
+     },
+     {
+      "name": "schedule_factor",
+      "description": "Schedule factor",
+      "type": "number"
+     },
+     {
+      "name": "adjustment_factor",
+      "description": "Adjustment factor",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "skater-scoring-splits",
+   "path": "data/skater-scoring-splits.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Scoring breakdown: one row per skater with a point this regular season, with goals and assists split by situation (even strength, power play, short-handed), empty-net, overtime and game-opening goals, primary and secondary assists and primary points.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player_id",
+      "description": "Player identifier",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "description": "Name",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "position",
+      "description": "Playing position",
+      "type": "string"
+     },
+     {
+      "name": "goals",
+      "description": "Goals",
+      "type": "integer"
+     },
+     {
+      "name": "assists",
+      "description": "Assists",
+      "type": "integer"
+     },
+     {
+      "name": "points",
+      "description": "Points",
+      "type": "integer"
+     },
+     {
+      "name": "primary_assists",
+      "description": "Primary assists",
+      "type": "integer"
+     },
+     {
+      "name": "secondary_assists",
+      "description": "Secondary assists",
+      "type": "integer"
+     },
+     {
+      "name": "primary_points",
+      "description": "Primary points",
+      "type": "integer"
+     },
+     {
+      "name": "goals_even_strength",
+      "description": "Goals even strength",
+      "type": "integer"
+     },
+     {
+      "name": "goals_power_play",
+      "description": "Goals power play",
+      "type": "integer"
+     },
+     {
+      "name": "goals_short_handed",
+      "description": "Goals short handed",
+      "type": "integer"
+     },
+     {
+      "name": "assists_even_strength",
+      "description": "Assists even strength",
+      "type": "integer"
+     },
+     {
+      "name": "assists_power_play",
+      "description": "Assists power play",
+      "type": "integer"
+     },
+     {
+      "name": "assists_short_handed",
+      "description": "Assists short handed",
+      "type": "integer"
+     },
+     {
+      "name": "points_even_strength",
+      "description": "Points even strength",
+      "type": "integer"
+     },
+     {
+      "name": "points_power_play",
+      "description": "Points power play",
+      "type": "integer"
+     },
+     {
+      "name": "points_short_handed",
+      "description": "Points short handed",
+      "type": "integer"
+     },
+     {
+      "name": "goals_empty_net",
+      "description": "Goals empty net",
+      "type": "integer"
+     },
+     {
+      "name": "goals_overtime",
+      "description": "Goals overtime",
+      "type": "integer"
+     },
+     {
+      "name": "goals_game_opening",
+      "description": "Goals game opening",
+      "type": "integer"
+     },
+     {
+      "name": "url",
+      "description": "Page with more detail on the source site",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "skater-shot-zones",
+   "path": "data/skater-shot-zones.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Where each skater shoots from: one row per skater per offensive-zone area (net-front, slot, high slot, faceoff circles, point) with unblocked shots, shots on goal, goals and individual expected goals this regular season.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player_id",
+      "description": "Player identifier",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "description": "Name",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "position",
+      "description": "Playing position",
+      "type": "string"
+     },
+     {
+      "name": "zone",
+      "description": "Zone",
+      "type": "string"
+     },
+     {
+      "name": "unblocked_shots",
+      "description": "Unblocked shots",
+      "type": "integer"
+     },
+     {
+      "name": "shots_on_goal",
+      "description": "Shots on goal",
+      "type": "integer"
+     },
+     {
+      "name": "goals",
+      "description": "Goals",
+      "type": "integer"
+     },
+     {
+      "name": "ixg",
+      "description": "Individual expected goals",
+      "type": "number"
+     },
+     {
+      "name": "goals_minus_ixg",
+      "description": "Goals minus individual expected goals",
+      "type": "number"
+     },
+     {
+      "name": "avg_xg_per_shot",
+      "description": "Average expected goals (xG) per shot",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "goalie-splits",
+   "path": "data/goalie-splits.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Goalie splits by situation: one row per goalie per situation (5-on-5, penalty kill, other) with unblocked shots faced, shots on goal, goals against, save percentage, calibrated expected goals against, goals saved above expected and the high-danger (xG >= 0.15) shots, goals and save percentage, this regular season.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player_id",
+      "description": "Player identifier",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "description": "Name",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "situation",
+      "description": "Situation",
+      "type": "string"
+     },
+     {
+      "name": "unblocked_shots_faced",
+      "description": "Unblocked shots faced",
+      "type": "integer"
+     },
+     {
+      "name": "shots_on_goal",
+      "description": "Shots on goal",
+      "type": "integer"
+     },
+     {
+      "name": "goals_against",
+      "description": "Goals against",
+      "type": "integer"
+     },
+     {
+      "name": "save_pct",
+      "description": "Save percentage",
+      "type": "number"
+     },
+     {
+      "name": "xga",
+      "description": "Xga",
+      "type": "number"
+     },
+     {
+      "name": "gsax",
+      "description": "Goals saved above expected",
+      "type": "number"
+     },
+     {
+      "name": "high_danger_shots",
+      "description": "High danger shots",
+      "type": "integer"
+     },
+     {
+      "name": "high_danger_goals",
+      "description": "High danger goals",
+      "type": "integer"
+     },
+     {
+      "name": "high_danger_save_pct",
+      "description": "High danger save percentage",
+      "type": "number"
+     },
+     {
+      "name": "url",
+      "description": "Page with more detail on the source site",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "team-penalties",
+   "path": "data/team-penalties.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Penalties by type: one row per team per infraction with the number taken, the minutes, and the number drawn (taken by opponents in that team's games), this regular season.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "penalty",
+      "description": "Penalty",
+      "type": "string"
+     },
+     {
+      "name": "taken",
+      "description": "Taken",
+      "type": "integer"
+     },
+     {
+      "name": "minutes_taken",
+      "description": "Minutes taken",
+      "type": "integer"
+     },
+     {
+      "name": "drawn",
+      "description": "Drawn",
+      "type": "integer"
+     },
+     {
+      "name": "net",
+      "description": "Net",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "skater-penalties",
+   "path": "data/skater-penalties.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Discipline: one row per player involved in a penalty this regular season with penalties taken and drawn, the net, penalty minutes, minors, majors and misconducts, and his most frequent infraction.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player_id",
+      "description": "Player identifier",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "description": "Name",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "position",
+      "description": "Playing position",
+      "type": "string"
+     },
+     {
+      "name": "penalties_taken",
+      "description": "Penalties taken",
+      "type": "integer"
+     },
+     {
+      "name": "penalties_drawn",
+      "description": "Penalties drawn",
+      "type": "integer"
+     },
+     {
+      "name": "net_penalties",
+      "description": "Net penalties",
+      "type": "integer"
+     },
+     {
+      "name": "penalty_minutes",
+      "description": "Penalty minutes",
+      "type": "integer"
+     },
+     {
+      "name": "minors",
+      "description": "Minors",
+      "type": "integer"
+     },
+     {
+      "name": "majors",
+      "description": "Majors",
+      "type": "integer"
+     },
+     {
+      "name": "misconducts",
+      "description": "Misconducts",
+      "type": "integer"
+     },
+     {
+      "name": "most_frequent_penalty",
+      "description": "Most frequent penalty",
+      "type": "string"
+     },
+     {
+      "name": "url",
+      "description": "Page with more detail on the source site",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "skater-faceoffs",
+   "path": "data/skater-faceoffs.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Faceoffs: one row per player with at least 10 draws this regular season, with faceoffs taken, won and win percentage overall and in the offensive, neutral and defensive zones.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player_id",
+      "description": "Player identifier",
+      "type": "integer"
+     },
+     {
+      "name": "name",
+      "description": "Name",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "position",
+      "description": "Playing position",
+      "type": "string"
+     },
+     {
+      "name": "faceoffs",
+      "description": "Faceoffs",
+      "type": "integer"
+     },
+     {
+      "name": "wins",
+      "description": "Wins",
+      "type": "integer"
+     },
+     {
+      "name": "win_pct",
+      "description": "Win percentage",
+      "type": "number"
+     },
+     {
+      "name": "offensive_zone_faceoffs",
+      "description": "Offensive zone faceoffs",
+      "type": "integer"
+     },
+     {
+      "name": "offensive_zone_wins",
+      "description": "Offensive zone wins",
+      "type": "integer"
+     },
+     {
+      "name": "offensive_zone_win_pct",
+      "description": "Offensive zone win percentage",
+      "type": "number"
+     },
+     {
+      "name": "neutral_zone_faceoffs",
+      "description": "Neutral zone faceoffs",
+      "type": "integer"
+     },
+     {
+      "name": "neutral_zone_wins",
+      "description": "Neutral zone wins",
+      "type": "integer"
+     },
+     {
+      "name": "neutral_zone_win_pct",
+      "description": "Neutral zone win percentage",
+      "type": "number"
+     },
+     {
+      "name": "defensive_zone_faceoffs",
+      "description": "Defensive zone faceoffs",
+      "type": "integer"
+     },
+     {
+      "name": "defensive_zone_wins",
+      "description": "Defensive zone wins",
+      "type": "integer"
+     },
+     {
+      "name": "defensive_zone_win_pct",
+      "description": "Defensive zone win percentage",
+      "type": "number"
      },
      {
       "name": "url",

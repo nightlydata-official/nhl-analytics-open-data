@@ -1,0 +1,1345 @@
+game_id,date,start_utc,game_type,away,home,venue,neutral_site,status,away_score,home_score,ending,away_rest_days,home_rest_days,away_back_to_back,home_back_to_back
+2026020001,2026-09-29,2026-09-29T21:00:00Z,2,FLA,CAR,Lenovo Center,false,final,1,0,OT,,,false,false
+2026020002,2026-09-29,2026-09-29T23:00:00Z,2,MTL,TOR,Scotiabank Arena,false,final,3,2,REG,,,false,false
+2026020003,2026-09-29,2026-09-30T00:00:00Z,2,NYR,BOS,TD Garden,false,final,0,3,REG,,,false,false
+2026020004,2026-09-29,2026-09-30T02:00:00Z,2,VAN,EDM,Rogers Place,false,final,6,5,OT,,,false,false
+2026020005,2026-09-29,2026-09-30T02:30:00Z,2,CHI,VGK,T-Mobile Arena,false,final,2,5,REG,,,false,false
+2026020006,2026-09-30,2026-09-30T23:30:00Z,2,PIT,PHI,Xfinity Mobile Arena,false,final,7,0,REG,,,false,false
+2026020008,2026-09-30,2026-09-30T23:30:00Z,2,NYI,TOR,Scotiabank Arena,false,final,1,2,REG,,0,false,true
+2026020007,2026-09-30,2026-10-01T02:00:00Z,2,LAK,COL,Ball Arena,false,final,4,8,REG,,,false,false
+2026020009,2026-10-01,2026-10-01T23:00:00Z,2,PHI,NJD,Prudential Center,false,final,2,3,OT,0,,true,false
+2026020010,2026-10-01,2026-10-01T23:00:00Z,2,TBL,NYR,Madison Square Garden,false,final,1,5,REG,,1,false,false
+2026020011,2026-10-01,2026-10-01T23:00:00Z,2,BUF,CBJ,Nationwide Arena,false,final,3,6,REG,,,false,false
+2026020012,2026-10-01,2026-10-02T00:00:00Z,2,MIN,NSH,Bridgestone Arena,false,final,3,1,REG,,,false,false
+2026020014,2026-10-01,2026-10-02T01:00:00Z,2,SEA,CGY,Scotiabank Saddledome,false,final,6,1,REG,,,false,false
+2026020013,2026-10-01,2026-10-02T01:30:00Z,2,CHI,UTA,Delta Center,false,final,0,6,REG,1,,false,false
+2026020015,2026-10-01,2026-10-02T02:00:00Z,2,EDM,VAN,Rogers Arena,false,final,9,7,REG,1,1,false,false
+2026020016,2026-10-01,2026-10-02T02:00:00Z,2,FLA,SJS,SAP Center at San Jose,false,final,3,4,OT,1,,false,false
+2026020017,2026-10-02,2026-10-02T22:30:00Z,2,NYR,DET,Little Caesars Arena,false,final,2,0,REG,0,,true,false
+2026020018,2026-10-02,2026-10-02T23:00:00Z,2,WSH,CAR,Lenovo Center,false,final,5,2,REG,,2,false,false
+2026020019,2026-10-02,2026-10-03T00:00:00Z,2,BOS,WPG,Canada Life Centre,false,final,4,3,OT,2,,false,false
+2026020020,2026-10-02,2026-10-03T01:00:00Z,2,STL,DAL,American Airlines Center,false,final,4,0,REG,,,false,false
+2026020021,2026-10-02,2026-10-03T02:00:00Z,2,ANA,VGK,T-Mobile Arena,false,final,4,3,REG,,2,false,false
+2026020022,2026-10-03,2026-10-03T23:00:00Z,2,CHI,BUF,KeyBank Center,false,final,3,4,REG,1,1,false,false
+2026020023,2026-10-03,2026-10-03T23:00:00Z,2,OTT,TOR,Scotiabank Arena,false,final,3,2,REG,,2,false,false
+2026020024,2026-10-03,2026-10-03T23:00:00Z,2,WSH,TBL,Benchmark International Arena,false,final,1,3,REG,0,1,true,false
+2026020025,2026-10-03,2026-10-03T23:00:00Z,2,CAR,PHI,Xfinity Mobile Arena,false,final,3,2,OT,0,1,true,false
+2026020026,2026-10-03,2026-10-03T23:00:00Z,2,MTL,PIT,PPG Paints Arena,false,final,5,6,OT,3,2,false,false
+2026020027,2026-10-03,2026-10-03T23:00:00Z,2,UTA,CBJ,Nationwide Arena,false,final,4,1,REG,1,1,false,false
+2026020028,2026-10-03,2026-10-03T23:00:00Z,2,SEA,EDM,Rogers Place,false,final,1,3,REG,1,1,false,false
+2026020029,2026-10-03,2026-10-03T23:30:00Z,2,NJD,NYI,UBS Arena,false,final,0,6,REG,1,2,false,false
+2026020030,2026-10-03,2026-10-04T00:00:00Z,2,DAL,NSH,Bridgestone Arena,false,final,1,2,REG,0,1,true,false
+2026020031,2026-10-03,2026-10-04T00:00:00Z,2,BOS,MIN,Grand Casino Arena,false,final,1,4,REG,0,1,true,false
+2026020032,2026-10-03,2026-10-04T01:00:00Z,2,STL,COL,Ball Arena,false,final,1,6,REG,0,2,true,false
+2026020033,2026-10-03,2026-10-04T02:00:00Z,2,CGY,VAN,Rogers Arena,false,final,1,4,REG,1,1,false,false
+2026020034,2026-10-03,2026-10-04T02:00:00Z,2,LAK,SJS,SAP Center at San Jose,false,final,4,5,OT,2,1,false,false
+2026020035,2026-10-04,2026-10-04T17:00:00Z,2,WPG,DET,Little Caesars Arena,false,final,3,2,REG,1,1,false,false
+2026020036,2026-10-04,2026-10-04T22:00:00Z,2,UTA,NYR,Madison Square Garden,false,final,2,4,REG,0,1,true,false
+2026020037,2026-10-04,2026-10-05T00:00:00Z,2,FLA,ANA,Honda Center,false,final,2,3,OT,2,1,false,false
+2026020038,2026-10-04,2026-10-05T00:00:00Z,2,CGY,SEA,Climate Pledge Arena,false,final,1,6,REG,0,0,true,true
+2026020039,2026-10-04,2026-10-05T01:00:00Z,2,VGK,VAN,Rogers Arena,false,final,3,2,REG,1,0,false,true
+2026020040,2026-10-05,2026-10-05T23:00:00Z,2,PHI,TBL,Benchmark International Arena,false,final,1,4,REG,1,1,false,false
+2026020041,2026-10-05,2026-10-05T23:30:00Z,2,OTT,BOS,TD Garden,false,final,4,1,REG,1,1,false,false
+2026020042,2026-10-05,2026-10-05T23:30:00Z,2,WPG,PIT,PPG Paints Arena,false,final,3,2,REG,0,1,true,false
+2026020043,2026-10-05,2026-10-06T00:00:00Z,2,SJS,DAL,American Airlines Center,false,final,0,5,REG,1,1,false,false
+2026020044,2026-10-06,2026-10-06T23:00:00Z,2,NSH,TOR,Scotiabank Arena,false,final,4,5,OT,2,2,false,false
+2026020045,2026-10-06,2026-10-06T23:00:00Z,2,CAR,MTL,Centre Bell,false,final,6,4,REG,2,2,false,false
+2026020046,2026-10-06,2026-10-06T23:00:00Z,2,OTT,DET,Little Caesars Arena,false,final,3,5,REG,0,1,true,false
+2026020047,2026-10-06,2026-10-06T23:00:00Z,2,UTA,NJD,Prudential Center,false,final,5,3,REG,1,2,false,false
+2026020049,2026-10-06,2026-10-06T23:00:00Z,2,MIN,BUF,KeyBank Center,false,final,2,3,OT,2,2,false,false
+2026020048,2026-10-06,2026-10-06T23:30:00Z,2,NYI,NYR,Madison Square Garden,false,final,2,5,REG,2,1,false,false
+2026020050,2026-10-06,2026-10-07T00:00:00Z,2,STL,CHI,United Center,false,final,2,4,REG,2,2,false,false
+2026020051,2026-10-06,2026-10-07T01:40:00Z,2,VGK,SEA,Climate Pledge Arena,false,final,6,2,REG,1,1,false,false
+2026020052,2026-10-06,2026-10-07T02:00:00Z,2,FLA,LAK,Crypto.com Arena,false,final,2,1,REG,1,2,false,false
+2026020053,2026-10-07,2026-10-07T23:30:00Z,2,PIT,WSH,Capital One Arena,false,final,3,5,REG,1,3,false,false
+2026020054,2026-10-07,2026-10-07T23:30:00Z,2,COL,WPG,Canada Life Centre,false,final,2,3,REG,3,1,false,false
+2026020055,2026-10-07,2026-10-08T02:00:00Z,2,EDM,ANA,Honda Center,false,final,5,2,REG,3,2,false,false
+2026020056,2026-10-08,2026-10-08T23:00:00Z,2,UTA,BOS,TD Garden,false,final,1,6,REG,1,2,false,false
+2026020057,2026-10-08,2026-10-08T23:00:00Z,2,DAL,BUF,KeyBank Center,false,final,4,0,REG,2,1,false,false
+2026020058,2026-10-08,2026-10-08T23:00:00Z,2,NSH,MTL,Centre Bell,false,final,5,2,REG,1,1,false,false
+2026020059,2026-10-08,2026-10-08T23:00:00Z,2,PHI,OTT,Canadian Tire Centre,false,final,1,2,REG,2,1,false,false
+2026020060,2026-10-08,2026-10-08T23:00:00Z,2,MIN,TBL,Benchmark International Arena,false,final,2,3,REG,1,2,false,false
+2026020061,2026-10-08,2026-10-08T23:00:00Z,2,VAN,CAR,Lenovo Center,false,final,2,7,REG,3,1,false,false
+2026020062,2026-10-08,2026-10-08T23:30:00Z,2,CHI,NYI,UBS Arena,false,final,1,4,REG,1,1,false,false
+2026020063,2026-10-08,2026-10-09T00:00:00Z,2,SJS,STL,Enterprise Center,false,final,3,2,OT,2,1,false,false
+2026020064,2026-10-08,2026-10-09T01:00:00Z,2,COL,CGY,Scotiabank Saddledome,false,final,7,3,REG,0,3,true,false
+2026020065,2026-10-08,2026-10-09T02:00:00Z,2,TOR,VGK,T-Mobile Arena,false,final,3,4,SO,1,1,false,false
+2026020066,2026-10-09,2026-10-09T23:00:00Z,2,SEA,DET,Little Caesars Arena,false,final,6,3,REG,2,2,false,false
+2026020067,2026-10-09,2026-10-09T23:00:00Z,2,NYR,WSH,Capital One Arena,false,final,1,3,REG,2,1,false,false
+2026020068,2026-10-09,2026-10-09T23:00:00Z,2,PIT,CBJ,Nationwide Arena,false,final,2,3,SO,1,5,false,false
+2026020069,2026-10-09,2026-10-10T00:00:00Z,2,ANA,WPG,Canada Life Centre,false,final,5,1,REG,1,1,false,false
+2026020070,2026-10-10,2026-10-10T17:00:00Z,2,PHI,BOS,TD Garden,false,final,1,5,REG,1,1,false,false
+2026020071,2026-10-10,2026-10-10T19:30:00Z,2,VAN,NJD,Prudential Center,false,final,1,4,REG,1,3,false,false
+2026020072,2026-10-10,2026-10-10T20:00:00Z,2,EDM,SJS,SAP Center at San Jose,false,final,3,1,REG,2,1,false,false
+2026020073,2026-10-10,2026-10-10T22:00:00Z,2,MIN,FLA,Amerant Bank Arena,false,final,4,1,REG,1,3,false,false
+2026020074,2026-10-10,2026-10-10T23:00:00Z,2,UTA,BUF,KeyBank Center,false,final,4,1,REG,1,1,false,false
+2026020075,2026-10-10,2026-10-10T23:00:00Z,2,DET,MTL,Centre Bell,false,final,0,1,SO,0,1,true,false
+2026020076,2026-10-10,2026-10-10T23:00:00Z,2,NSH,OTT,Canadian Tire Centre,false,final,2,3,SO,1,1,false,false
+2026020077,2026-10-10,2026-10-10T23:00:00Z,2,DAL,PIT,PPG Paints Arena,false,final,1,2,SO,1,0,false,true
+2026020078,2026-10-10,2026-10-10T23:00:00Z,2,CAR,CHI,United Center,false,final,5,2,REG,1,1,false,false
+2026020079,2026-10-10,2026-10-10T23:00:00Z,2,CBJ,STL,Enterprise Center,false,final,3,5,REG,0,1,true,false
+2026020080,2026-10-10,2026-10-10T23:00:00Z,2,TOR,COL,Ball Arena,false,final,6,3,REG,1,1,false,false
+2026020081,2026-10-10,2026-10-10T23:30:00Z,2,TBL,NYI,UBS Arena,false,final,5,3,REG,1,1,false,false
+2026020082,2026-10-10,2026-10-11T02:00:00Z,2,ANA,CGY,Scotiabank Saddledome,false,final,4,2,REG,0,1,true,false
+2026020083,2026-10-10,2026-10-11T02:00:00Z,2,LAK,VGK,T-Mobile Arena,false,final,1,2,OT,3,1,false,false
+2026020084,2026-10-11,2026-10-11T21:00:00Z,2,SEA,WSH,Capital One Arena,false,final,5,3,REG,1,1,false,false
+2026020085,2026-10-11,2026-10-11T22:00:00Z,2,VAN,NYR,Madison Square Garden,false,final,2,6,REG,0,1,true,false
+2026020086,2026-10-11,2026-10-11T23:00:00Z,2,CAR,PHI,Xfinity Mobile Arena,false,final,4,1,REG,0,0,true,true
+2026020087,2026-10-12,2026-10-12T17:00:00Z,2,FLA,BUF,KeyBank Center,false,final,3,5,REG,1,1,false,false
+2026020088,2026-10-12,2026-10-12T23:00:00Z,2,OTT,NJD,Prudential Center,false,final,4,1,REG,1,1,false,false
+2026020089,2026-10-12,2026-10-13T00:00:00Z,2,VGK,MIN,Grand Casino Arena,false,final,2,4,REG,1,1,false,false
+2026020090,2026-10-13,2026-10-13T22:00:00Z,2,NJD,DET,Little Caesars Arena,false,final,5,4,OT,0,2,true,false
+2026020091,2026-10-13,2026-10-13T22:15:00Z,2,FLA,CBJ,Nationwide Arena,false,final,7,3,REG,0,2,true,false
+2026020092,2026-10-13,2026-10-13T22:30:00Z,2,BUF,MTL,Centre Bell,false,final,3,4,SO,0,2,true,false
+2026020093,2026-10-13,2026-10-13T22:45:00Z,2,WSH,CAR,Lenovo Center,false,final,2,4,REG,1,1,false,false
+2026020094,2026-10-13,2026-10-13T23:00:00Z,2,SEA,PHI,Xfinity Mobile Arena,false,final,3,2,SO,1,1,false,false
+2026020095,2026-10-13,2026-10-13T23:15:00Z,2,TBL,NYR,Madison Square Garden,false,final,1,4,REG,2,1,false,false
+2026020096,2026-10-13,2026-10-13T23:30:00Z,2,STL,OTT,Canadian Tire Centre,false,final,7,2,REG,2,0,false,true
+2026020097,2026-10-13,2026-10-13T23:45:00Z,2,VAN,NYI,UBS Arena,false,final,2,3,REG,1,2,false,false
+2026020098,2026-10-13,2026-10-14T00:00:00Z,2,PIT,CHI,United Center,false,final,3,5,REG,2,2,false,false
+2026020099,2026-10-13,2026-10-14T00:15:00Z,2,MIN,WPG,Canada Life Centre,false,final,2,5,REG,0,3,true,false
+2026020100,2026-10-13,2026-10-14T00:30:00Z,2,COL,DAL,American Airlines Center,false,final,3,2,REG,2,2,false,false
+2026020101,2026-10-13,2026-10-14T00:45:00Z,2,VGK,NSH,Bridgestone Arena,false,final,5,2,REG,0,2,true,false
+2026020102,2026-10-13,2026-10-14T01:00:00Z,2,TOR,UTA,Delta Center,false,final,4,5,REG,2,2,false,false
+2026020103,2026-10-13,2026-10-14T01:45:00Z,2,CGY,ANA,Honda Center,false,final,4,2,REG,2,2,false,false
+2026020104,2026-10-13,2026-10-14T02:30:00Z,2,EDM,LAK,Crypto.com Arena,false,final,4,1,REG,2,2,false,false
+2026020105,2026-10-13,2026-10-14T03:00:00Z,2,BOS,SJS,SAP Center at San Jose,false,final,6,3,REG,2,2,false,false
+2026020106,2026-10-14,2026-10-14T23:30:00Z,2,MTL,WSH,Capital One Arena,false,final,4,5,REG,0,0,true,true
+2026020107,2026-10-14,2026-10-15T00:30:00Z,2,DAL,COL,Ball Arena,false,final,3,2,SO,0,0,true,true
+2026020108,2026-10-15,2026-10-15T23:00:00Z,2,BUF,TOR,Scotiabank Arena,false,final,5,4,OT,1,1,false,false
+2026020109,2026-10-15,2026-10-15T23:00:00Z,2,NYI,OTT,Canadian Tire Centre,false,final,1,2,SO,1,1,false,false
+2026020111,2026-10-15,2026-10-15T23:00:00Z,2,SEA,TBL,Benchmark International Arena,false,final,3,4,OT,1,1,false,false
+2026020112,2026-10-15,2026-10-15T23:00:00Z,2,VAN,FLA,Amerant Bank Arena,false,final,2,3,OT,1,1,false,false
+2026020113,2026-10-15,2026-10-15T23:00:00Z,2,NYR,NJD,Prudential Center,false,final,1,7,REG,1,1,false,false
+2026020110,2026-10-15,2026-10-15T23:30:00Z,2,PHI,DET,Little Caesars Arena,false,final,1,2,REG,1,1,false,false
+2026020114,2026-10-15,2026-10-16T00:00:00Z,2,WPG,CHI,United Center,false,final,3,4,OT,1,1,false,false
+2026020115,2026-10-15,2026-10-16T00:00:00Z,2,SJS,NSH,Bridgestone Arena,false,final,3,2,SO,1,1,false,false
+2026020116,2026-10-15,2026-10-16T00:00:00Z,2,STL,MIN,Grand Casino Arena,false,final,4,5,REG,1,1,false,false
+2026020117,2026-10-15,2026-10-16T01:00:00Z,2,UTA,EDM,Rogers Place,false,final,4,2,REG,1,1,false,false
+2026020118,2026-10-15,2026-10-16T02:00:00Z,2,CGY,VGK,T-Mobile Arena,false,final,2,6,REG,1,1,false,false
+2026020119,2026-10-16,2026-10-17T01:00:00Z,2,PIT,COL,Ball Arena,false,final,2,5,REG,2,1,false,false
+2026020120,2026-10-16,2026-10-17T02:00:00Z,2,BOS,ANA,Honda Center,false,final,4,2,REG,2,2,false,false
+2026020121,2026-10-17,2026-10-17T17:00:00Z,2,NJD,WSH,Capital One Arena,false,final,2,4,REG,1,2,false,false
+2026020122,2026-10-17,2026-10-17T19:30:00Z,2,CAR,WPG,Canada Life Centre,false,final,3,2,REG,3,1,false,false
+2026020123,2026-10-17,2026-10-17T20:00:00Z,2,VAN,TBL,Benchmark International Arena,false,final,2,4,REG,1,1,false,false
+2026020124,2026-10-17,2026-10-17T22:00:00Z,2,SEA,FLA,Amerant Bank Arena,false,final,3,8,REG,1,1,false,false
+2026020125,2026-10-17,2026-10-17T23:00:00Z,2,NYI,TOR,Scotiabank Arena,false,final,4,1,REG,1,1,false,false
+2026020126,2026-10-17,2026-10-17T23:00:00Z,2,BUF,MTL,Centre Bell,false,final,3,4,OT,1,2,false,false
+2026020127,2026-10-17,2026-10-17T23:00:00Z,2,SJS,DET,Little Caesars Arena,false,final,3,4,SO,1,1,false,false
+2026020128,2026-10-17,2026-10-17T23:00:00Z,2,OTT,PHI,Xfinity Mobile Arena,false,final,1,3,REG,1,1,false,false
+2026020129,2026-10-17,2026-10-17T23:00:00Z,2,NYR,CBJ,Nationwide Arena,false,final,0,1,OT,1,3,false,false
+2026020130,2026-10-17,2026-10-17T23:00:00Z,2,DAL,CHI,United Center,false,final,4,0,REG,2,1,false,false
+2026020131,2026-10-17,2026-10-18T00:00:00Z,2,STL,NSH,Bridgestone Arena,false,final,2,5,REG,1,1,false,false
+2026020132,2026-10-17,2026-10-18T01:00:00Z,2,BOS,LAK,Crypto.com Arena,false,final,4,1,REG,0,3,true,false
+2026020133,2026-10-17,2026-10-18T02:00:00Z,2,EDM,UTA,Delta Center,false,final,6,2,REG,1,1,false,false
+2026020134,2026-10-17,2026-10-18T02:00:00Z,2,PIT,VGK,T-Mobile Arena,false,final,2,6,REG,0,1,true,false
+2026020135,2026-10-18,2026-10-18T22:00:00Z,2,CBJ,MIN,Grand Casino Arena,false,final,1,2,REG,0,2,true,false
+2026020136,2026-10-18,2026-10-19T00:00:00Z,2,CAR,CGY,Scotiabank Saddledome,false,final,2,3,REG,0,2,true,false
+2026020137,2026-10-19,2026-10-19T23:00:00Z,2,ANA,NYR,Madison Square Garden,false,final,2,5,REG,2,1,false,false
+2026020138,2026-10-19,2026-10-19T23:00:00Z,2,COL,PHI,Xfinity Mobile Arena,false,final,2,3,REG,2,1,false,false
+2026020139,2026-10-19,2026-10-19T23:30:00Z,2,SJS,TOR,Scotiabank Arena,false,final,1,3,REG,1,1,false,false
+2026020140,2026-10-19,2026-10-20T01:00:00Z,2,PIT,UTA,Delta Center,false,final,4,5,REG,1,1,false,false
+2026020141,2026-10-20,2026-10-20T23:00:00Z,2,SJS,MTL,Centre Bell,false,final,4,3,OT,0,2,true,false
+2026020142,2026-10-20,2026-10-20T23:00:00Z,2,COL,NJD,Prudential Center,false,final,3,4,REG,0,2,true,false
+2026020143,2026-10-20,2026-10-20T23:00:00Z,2,ANA,NYI,UBS Arena,false,final,2,3,REG,0,2,true,false
+2026020144,2026-10-20,2026-10-20T23:00:00Z,2,LAK,WSH,Capital One Arena,false,final,5,2,REG,2,2,false,false
+2026020145,2026-10-20,2026-10-20T23:00:00Z,2,TOR,CBJ,Nationwide Arena,false,final,6,2,REG,0,1,true,false
+2026020146,2026-10-20,2026-10-21T00:00:00Z,2,WPG,STL,Enterprise Center,false,final,1,2,REG,2,2,false,false
+2026020147,2026-10-20,2026-10-21T00:00:00Z,2,BOS,DAL,American Airlines Center,false,final,2,3,OT,2,2,false,false
+2026020148,2026-10-20,2026-10-21T01:00:00Z,2,MIN,EDM,Rogers Place,false,final,3,4,OT,1,2,false,false
+2026020149,2026-10-20,2026-10-21T01:40:00Z,2,DET,SEA,Climate Pledge Arena,false,final,3,4,SO,2,2,false,false
+2026020150,2026-10-20,2026-10-21T02:00:00Z,2,CAR,VAN,Rogers Arena,false,final,6,3,REG,1,2,false,false
+2026020151,2026-10-20,2026-10-21T02:30:00Z,2,TBL,VGK,T-Mobile Arena,false,final,6,2,REG,2,2,false,false
+2026020152,2026-10-21,2026-10-21T23:30:00Z,2,PHI,BUF,KeyBank Center,false,final,3,1,REG,1,3,false,false
+2026020153,2026-10-21,2026-10-21T23:30:00Z,2,FLA,OTT,Canadian Tire Centre,false,final,1,5,REG,3,3,false,false
+2026020154,2026-10-22,2026-10-22T23:00:00Z,2,NSH,BOS,TD Garden,false,final,0,6,REG,4,1,false,false
+2026020155,2026-10-22,2026-10-22T23:00:00Z,2,NYR,TOR,Scotiabank Arena,false,final,4,5,REG,2,1,false,false
+2026020156,2026-10-22,2026-10-22T23:00:00Z,2,SJS,OTT,Canadian Tire Centre,false,final,6,2,REG,1,0,false,true
+2026020157,2026-10-22,2026-10-22T23:00:00Z,2,ANA,NJD,Prudential Center,false,final,1,4,REG,1,1,false,false
+2026020158,2026-10-22,2026-10-22T23:00:00Z,2,FLA,PIT,PPG Paints Arena,false,final,0,4,REG,0,2,true,false
+2026020159,2026-10-22,2026-10-22T23:30:00Z,2,LAK,NYI,UBS Arena,false,final,3,2,OT,1,1,false,false
+2026020160,2026-10-22,2026-10-23T00:00:00Z,2,VGK,STL,Enterprise Center,false,final,2,6,REG,1,1,false,false
+2026020161,2026-10-22,2026-10-23T00:00:00Z,2,WPG,DAL,American Airlines Center,false,final,2,3,OT,1,1,false,false
+2026020162,2026-10-22,2026-10-23T01:00:00Z,2,MIN,CGY,Scotiabank Saddledome,false,final,1,2,REG,1,3,false,false
+2026020163,2026-10-22,2026-10-23T01:00:00Z,2,CAR,EDM,Rogers Place,false,final,5,6,SO,1,1,false,false
+2026020164,2026-10-22,2026-10-23T02:00:00Z,2,UTA,SEA,Climate Pledge Arena,false,final,3,5,REG,2,1,false,false
+2026020165,2026-10-22,2026-10-23T02:00:00Z,2,DET,VAN,Rogers Arena,false,final,5,2,REG,1,1,false,false
+2026020166,2026-10-23,2026-10-24T00:00:00Z,2,MTL,CHI,United Center,false,final,4,1,REG,2,5,false,false
+2026020167,2026-10-23,2026-10-24T01:00:00Z,2,TBL,COL,Ball Arena,false,final,3,6,REG,2,2,false,false
+2026020168,2026-10-24,2026-10-24T17:00:00Z,2,ANA,PHI,Xfinity Mobile Arena,false,final,5,4,REG,1,2,false,false
+2026020169,2026-10-24,2026-10-24T19:30:00Z,2,LAK,NJD,Prudential Center,false,final,1,3,REG,1,1,false,false
+2026020170,2026-10-24,2026-10-24T23:00:00Z,2,SJS,BOS,TD Garden,false,final,4,6,REG,1,1,false,false
+2026020171,2026-10-24,2026-10-24T23:00:00Z,2,NYR,OTT,Canadian Tire Centre,false,final,4,7,REG,1,1,false,false
+2026020172,2026-10-24,2026-10-24T23:00:00Z,2,NSH,PIT,PPG Paints Arena,false,final,2,3,OT,1,1,false,false
+2026020173,2026-10-24,2026-10-24T23:00:00Z,2,BUF,WSH,Capital One Arena,false,final,3,4,OT,2,3,false,false
+2026020174,2026-10-24,2026-10-24T23:00:00Z,2,VGK,CBJ,Nationwide Arena,false,final,1,2,OT,1,3,false,false
+2026020175,2026-10-24,2026-10-24T23:00:00Z,2,CAR,STL,Enterprise Center,false,final,4,0,REG,1,1,false,false
+2026020176,2026-10-24,2026-10-24T23:00:00Z,2,TOR,EDM,Rogers Place,false,final,7,2,REG,1,1,false,false
+2026020177,2026-10-24,2026-10-25T01:00:00Z,2,TBL,UTA,Delta Center,false,final,4,5,OT,0,1,true,false
+2026020178,2026-10-24,2026-10-25T02:00:00Z,2,DET,CGY,Scotiabank Saddledome,false,final,1,4,REG,1,1,false,false
+2026020179,2026-10-24,2026-10-25T02:00:00Z,2,MIN,SEA,Climate Pledge Arena,false,final,5,1,REG,1,1,false,false
+2026020180,2026-10-25,2026-10-25T19:00:00Z,2,FLA,CHI,United Center,false,final,3,2,REG,2,1,false,false
+2026020181,2026-10-25,2026-10-25T22:00:00Z,2,NYI,DAL,American Airlines Center,false,final,3,6,REG,2,2,false,false
+2026020182,2026-10-25,2026-10-25T23:00:00Z,2,MTL,WPG,Princess Auto Stadium,true,final,2,1,REG,1,2,false,false
+2026020183,2026-10-25,2026-10-26T00:00:00Z,2,COL,NSH,Bridgestone Arena,false,final,2,6,REG,1,0,false,true
+2026020184,2026-10-25,2026-10-26T02:00:00Z,2,MIN,VAN,Rogers Arena,false,final,4,2,REG,0,2,true,false
+2026020185,2026-10-26,2026-10-26T23:00:00Z,2,LAK,NYR,Madison Square Garden,false,final,6,3,REG,1,1,false,false
+2026020186,2026-10-26,2026-10-27T00:30:00Z,2,TOR,CGY,Scotiabank Saddledome,false,final,2,5,REG,1,1,false,false
+2026020187,2026-10-26,2026-10-27T01:30:00Z,2,DET,EDM,Rogers Place,false,final,4,3,SO,1,1,false,false
+2026020188,2026-10-27,2026-10-27T23:00:00Z,2,CBJ,PHI,Xfinity Mobile Arena,false,final,4,3,OT,2,2,false,false
+2026020189,2026-10-27,2026-10-28T00:00:00Z,2,BOS,CAR,Lenovo Center,false,final,1,2,REG,2,2,false,false
+2026020190,2026-10-27,2026-10-28T00:00:00Z,2,LAK,CHI,United Center,false,final,1,2,REG,0,1,true,false
+2026020191,2026-10-27,2026-10-28T00:00:00Z,2,MTL,STL,Enterprise Center,false,final,2,0,REG,1,2,false,false
+2026020192,2026-10-27,2026-10-28T00:00:00Z,2,NYI,NSH,Bridgestone Arena,false,final,4,3,SO,1,1,false,false
+2026020193,2026-10-27,2026-10-28T00:00:00Z,2,NJD,DAL,American Airlines Center,false,final,5,1,REG,2,1,false,false
+2026020194,2026-10-27,2026-10-28T00:00:00Z,2,FLA,WPG,Canada Life Centre,false,final,5,1,REG,1,1,false,false
+2026020195,2026-10-27,2026-10-28T01:00:00Z,2,MIN,UTA,Delta Center,false,final,3,1,REG,1,2,false,false
+2026020196,2026-10-27,2026-10-28T02:00:00Z,2,OTT,VGK,T-Mobile Arena,false,final,1,4,REG,2,2,false,false
+2026020197,2026-10-27,2026-10-28T02:00:00Z,2,VAN,ANA,Honda Center,false,final,6,5,OT,1,2,false,false
+2026020198,2026-10-27,2026-10-28T02:30:00Z,2,BUF,SJS,SAP Center at San Jose,false,final,2,0,REG,2,2,false,false
+2026020199,2026-10-28,2026-10-28T23:30:00Z,2,PHI,WSH,Capital One Arena,false,final,2,5,REG,0,3,true,false
+2026020200,2026-10-28,2026-10-29T00:30:00Z,2,CGY,EDM,Rogers Place,false,final,0,4,REG,1,1,false,false
+2026020201,2026-10-28,2026-10-29T01:00:00Z,2,NJD,COL,Ball Arena,false,final,2,5,REG,0,2,true,false
+2026020202,2026-10-28,2026-10-29T02:00:00Z,2,TOR,SEA,Climate Pledge Arena,false,final,4,5,REG,1,3,false,false
+2026020204,2026-10-29,2026-10-29T23:00:00Z,2,WPG,TBL,Benchmark International Arena,false,final,4,6,REG,1,4,false,false
+2026020205,2026-10-29,2026-10-29T23:00:00Z,2,UTA,PIT,PPG Paints Arena,false,final,4,3,OT,1,4,false,false
+2026020206,2026-10-29,2026-10-29T23:00:00Z,2,CBJ,CAR,Lenovo Center,false,final,2,3,REG,1,1,false,false
+2026020203,2026-10-29,2026-10-29T23:30:00Z,2,CHI,DET,Little Caesars Arena,false,final,1,4,REG,1,2,false,false
+2026020207,2026-10-29,2026-10-30T00:00:00Z,2,BOS,STL,Enterprise Center,false,final,1,4,REG,1,1,false,false
+2026020208,2026-10-29,2026-10-30T00:00:00Z,2,WSH,NSH,Bridgestone Arena,false,final,4,3,REG,0,1,true,false
+2026020209,2026-10-29,2026-10-30T00:00:00Z,2,MTL,DAL,American Airlines Center,false,final,5,2,REG,1,1,false,false
+2026020210,2026-10-29,2026-10-30T00:00:00Z,2,NYI,MIN,Grand Casino Arena,false,final,4,3,OT,1,1,false,false
+2026020211,2026-10-29,2026-10-30T02:00:00Z,2,BUF,ANA,Honda Center,false,final,7,6,REG,1,1,false,false
+2026020212,2026-10-29,2026-10-30T02:00:00Z,2,OTT,LAK,Crypto.com Arena,false,final,5,6,OT,1,1,false,false
+2026020213,2026-10-29,2026-10-30T02:00:00Z,2,VAN,SJS,SAP Center at San Jose,false,final,2,3,REG,1,1,false,false
+2026020214,2026-10-30,2026-10-30T22:00:00Z,2,NJD,VGK,T-Mobile Arena,false,final,5,2,REG,1,2,false,false
+2026020215,2026-10-30,2026-10-30T23:00:00Z,2,WPG,FLA,Amerant Bank Arena,false,final,2,5,REG,0,2,true,false
+2026020216,2026-10-30,2026-10-31T00:00:00Z,2,SEA,CGY,Scotiabank Saddledome,false,final,2,6,REG,1,1,false,false
+2026020217,2026-10-31,2026-10-31T17:00:00Z,2,CHI,BOS,TD Garden,false,final,4,5,OT,1,1,false,false
+2026020218,2026-10-31,2026-10-31T17:00:00Z,2,STL,DET,Little Caesars Arena,false,final,5,4,REG,1,1,false,false
+2026020219,2026-10-31,2026-10-31T18:00:00Z,2,TBL,NSH,Bridgestone Arena,false,final,4,5,SO,1,1,false,false
+2026020220,2026-10-31,2026-10-31T18:00:00Z,2,EDM,NYI,UBS Arena,false,final,4,0,REG,2,1,false,false
+2026020221,2026-10-31,2026-10-31T20:00:00Z,2,BUF,LAK,Crypto.com Arena,false,final,3,2,REG,1,1,false,false
+2026020222,2026-10-31,2026-10-31T20:00:00Z,2,OTT,SJS,SAP Center at San Jose,false,final,5,1,REG,1,1,false,false
+2026020223,2026-10-31,2026-10-31T23:00:00Z,2,PIT,MTL,Centre Bell,false,final,4,5,REG,1,1,false,false
+2026020224,2026-10-31,2026-10-31T23:00:00Z,2,TOR,VAN,Rogers Arena,false,final,4,2,REG,2,1,false,false
+2026020225,2026-10-31,2026-11-01T00:00:00Z,2,CBJ,DAL,American Airlines Center,false,final,1,3,REG,1,1,false,false
+2026020226,2026-10-31,2026-11-01T02:00:00Z,2,CGY,COL,Ball Arena,false,final,2,5,REG,0,2,true,false
+2026020227,2026-11-01,2026-11-01T18:00:00Z,2,WPG,CAR,Lenovo Center,false,final,0,7,REG,1,2,false,false
+2026020228,2026-11-01,2026-11-01T20:30:00Z,2,MIN,WSH,Capital One Arena,false,final,5,1,REG,2,2,false,false
+2026020229,2026-11-01,2026-11-01T21:00:00Z,2,UTA,PHI,Xfinity Mobile Arena,false,final,3,6,REG,2,3,false,false
+2026020230,2026-11-01,2026-11-01T23:00:00Z,2,EDM,NYR,Madison Square Garden,false,final,4,1,REG,0,5,true,false
+2026020231,2026-11-01,2026-11-02T01:00:00Z,2,OTT,ANA,Honda Center,false,final,3,6,REG,0,2,true,false
+2026020232,2026-11-02,2026-11-03T00:00:00Z,2,VGK,BOS,TD Garden,false,final,2,3,SO,2,1,false,false
+2026020233,2026-11-02,2026-11-03T00:00:00Z,2,DET,FLA,Amerant Bank Arena,false,final,5,3,REG,1,2,false,false
+2026020234,2026-11-02,2026-11-03T01:00:00Z,2,COL,CHI,United Center,false,final,5,2,REG,1,1,false,false
+2026020235,2026-11-02,2026-11-03T02:00:00Z,2,CGY,SJS,SAP Center at San Jose,false,final,2,1,REG,1,1,false,false
+2026020236,2026-11-03,2026-11-04T00:00:00Z,2,UTA,TOR,Scotiabank Arena,false,final,3,2,REG,1,2,false,false
+2026020237,2026-11-03,2026-11-04T00:00:00Z,2,WPG,MTL,Centre Bell,false,final,5,4,OT,1,2,false,false
+2026020238,2026-11-03,2026-11-04T00:00:00Z,2,DET,TBL,Benchmark International Arena,false,final,2,4,REG,0,2,true,false
+2026020240,2026-11-03,2026-11-04T00:00:00Z,2,STL,NYR,Madison Square Garden,false,final,1,3,REG,2,1,false,false
+2026020241,2026-11-03,2026-11-04T00:00:00Z,2,MIN,PHI,Xfinity Mobile Arena,false,final,4,2,REG,1,1,false,false
+2026020242,2026-11-03,2026-11-04T00:00:00Z,2,VGK,PIT,PPG Paints Arena,false,final,3,2,REG,0,2,true,false
+2026020243,2026-11-03,2026-11-04T00:00:00Z,2,DAL,WSH,Capital One Arena,false,final,6,5,REG,2,1,false,false
+2026020244,2026-11-03,2026-11-04T00:00:00Z,2,COL,CBJ,Nationwide Arena,false,final,2,7,REG,0,2,true,false
+2026020239,2026-11-03,2026-11-04T00:30:00Z,2,EDM,NJD,Prudential Center,false,final,3,4,SO,1,3,false,false
+2026020245,2026-11-03,2026-11-04T01:00:00Z,2,CAR,NSH,Bridgestone Arena,false,final,1,4,REG,1,2,false,false
+2026020246,2026-11-03,2026-11-04T02:00:00Z,2,ANA,VAN,Rogers Arena,false,final,5,4,REG,1,2,false,false
+2026020247,2026-11-04,2026-11-05T00:30:00Z,2,OTT,BUF,KeyBank Center,false,final,2,1,REG,2,3,false,false
+2026020248,2026-11-04,2026-11-05T00:30:00Z,2,CHI,FLA,Amerant Bank Arena,false,final,3,5,REG,1,1,false,false
+2026020249,2026-11-04,2026-11-05T03:00:00Z,2,SJS,LAK,Crypto.com Arena,false,final,2,7,REG,1,3,false,false
+2026020250,2026-11-04,2026-11-05T03:00:00Z,2,CGY,SEA,Climate Pledge Arena,false,final,1,2,OT,1,4,false,false
+2026020251,2026-11-05,2026-11-06T00:00:00Z,2,UTA,MTL,Centre Bell,false,final,4,5,OT,1,1,false,false
+2026020252,2026-11-05,2026-11-06T00:00:00Z,2,VGK,DET,Little Caesars Arena,false,final,2,1,REG,1,1,false,false
+2026020253,2026-11-05,2026-11-06T00:00:00Z,2,CHI,TBL,Benchmark International Arena,false,final,1,4,REG,0,1,true,false
+2026020254,2026-11-05,2026-11-06T00:00:00Z,2,STL,NJD,Prudential Center,false,final,4,5,OT,1,1,false,false
+2026020255,2026-11-05,2026-11-06T00:00:00Z,2,CAR,NYI,UBS Arena,false,final,5,3,REG,1,4,false,false
+2026020256,2026-11-05,2026-11-06T00:00:00Z,2,PHI,NYR,Madison Square Garden,false,final,2,3,REG,1,1,false,false
+2026020257,2026-11-05,2026-11-06T00:00:00Z,2,BOS,PIT,PPG Paints Arena,false,final,6,2,REG,2,1,false,false
+2026020258,2026-11-05,2026-11-06T00:00:00Z,2,DAL,CBJ,Nationwide Arena,false,final,1,2,SO,1,1,false,false
+2026020259,2026-11-05,2026-11-06T00:00:00Z,2,VAN,WPG,Canada Life Centre,false,final,2,6,REG,1,1,false,false
+2026020260,2026-11-05,2026-11-06T01:00:00Z,2,ANA,EDM,Rogers Place,false,final,5,4,REG,1,1,false,false
+2026020261,2026-11-05,2026-11-06T02:30:00Z,2,NSH,COL,Ball Arena,false,final,3,2,OT,1,1,false,false
+2026020262,2026-11-06,2026-11-07T00:00:00Z,2,CBJ,BUF,KeyBank Center,false,final,2,5,REG,0,1,true,false
+2026020263,2026-11-06,2026-11-07T01:00:00Z,2,SJS,MIN,Grand Casino Arena,false,final,1,4,REG,1,2,false,false
+2026020264,2026-11-06,2026-11-07T01:00:00Z,2,ANA,CGY,Scotiabank Saddledome,false,final,5,3,REG,0,1,true,false
+2026020265,2026-11-07,2026-11-07T17:30:00Z,2,FLA,WSH,Capital One Arena,false,final,3,4,REG,2,3,false,false
+2026020266,2026-11-07,2026-11-07T18:00:00Z,2,STL,NSH,Bridgestone Arena,false,final,1,3,REG,1,1,false,false
+2026020267,2026-11-07,2026-11-07T22:00:00Z,2,NYR,SEA,Climate Pledge Arena,false,final,4,3,REG,1,2,false,false
+2026020268,2026-11-07,2026-11-08T00:00:00Z,2,MTL,TOR,Scotiabank Arena,false,final,4,2,REG,1,3,false,false
+2026020269,2026-11-07,2026-11-08T00:00:00Z,2,UTA,OTT,Canadian Tire Centre,false,final,2,4,REG,1,2,false,false
+2026020270,2026-11-07,2026-11-08T00:00:00Z,2,NJD,NYI,UBS Arena,false,final,5,4,OT,1,1,false,false
+2026020271,2026-11-07,2026-11-08T01:00:00Z,2,CHI,CAR,Lenovo Center,false,final,2,9,REG,1,1,false,false
+2026020272,2026-11-07,2026-11-08T01:00:00Z,2,SJS,DAL,American Airlines Center,false,final,3,4,REG,0,1,true,false
+2026020273,2026-11-07,2026-11-08T01:00:00Z,2,TBL,MIN,Grand Casino Arena,false,final,4,3,OT,1,0,false,true
+2026020274,2026-11-07,2026-11-08T02:00:00Z,2,DET,COL,Ball Arena,false,final,0,4,REG,1,1,false,false
+2026020275,2026-11-07,2026-11-08T02:00:00Z,2,PIT,LAK,Crypto.com Arena,false,final,5,2,REG,1,2,false,false
+2026020276,2026-11-07,2026-11-08T03:00:00Z,2,VAN,EDM,Rogers Place,false,final,2,4,REG,1,1,false,false
+2026020277,2026-11-08,2026-11-08T18:00:00Z,2,FLA,BOS,TD Garden,false,final,1,4,REG,0,2,true,false
+2026020278,2026-11-08,2026-11-08T20:30:00Z,2,VGK,BUF,KeyBank Center,false,final,4,1,REG,2,1,false,false
+2026020280,2026-11-08,2026-11-08T23:00:00Z,2,TBL,WPG,Canada Life Centre,false,final,3,4,REG,0,2,true,false
+2026020279,2026-11-08,2026-11-09T00:00:00Z,2,NJD,TOR,Scotiabank Arena,false,final,4,0,REG,0,0,true,true
+2026020281,2026-11-08,2026-11-09T00:00:00Z,2,PHI,CGY,Scotiabank Saddledome,false,final,3,4,OT,2,1,false,false
+2026020282,2026-11-08,2026-11-09T01:00:00Z,2,PIT,ANA,Honda Center,false,final,2,5,REG,0,1,true,false
+2026020283,2026-11-09,2026-11-10T01:00:00Z,2,NYR,EDM,Rogers Place,false,final,1,3,REG,1,1,false,false
+2026020284,2026-11-09,2026-11-10T02:30:00Z,2,PHI,VAN,Rogers Arena,false,final,3,1,REG,0,1,true,false
+2026020285,2026-11-09,2026-11-10T03:00:00Z,2,NYI,SJS,SAP Center at San Jose,false,final,2,3,SO,1,1,false,false
+2026020286,2026-11-10,2026-11-11T00:00:00Z,2,COL,TOR,Scotiabank Arena,false,final,6,3,REG,2,1,false,false
+2026020287,2026-11-10,2026-11-11T00:00:00Z,2,MIN,MTL,Centre Bell,false,final,2,1,OT,2,2,false,false
+2026020288,2026-11-10,2026-11-11T00:00:00Z,2,WSH,OTT,Canadian Tire Centre,false,final,3,2,OT,2,2,false,false
+2026020291,2026-11-10,2026-11-11T00:00:00Z,2,NJD,WPG,Canada Life Centre,false,final,2,4,REG,1,1,false,false
+2026020289,2026-11-10,2026-11-11T00:30:00Z,2,FLA,CBJ,Nationwide Arena,false,final,4,1,REG,1,3,false,false
+2026020290,2026-11-10,2026-11-11T01:00:00Z,2,DET,STL,Enterprise Center,false,final,2,3,REG,2,2,false,false
+2026020292,2026-11-10,2026-11-11T03:00:00Z,2,NSH,LAK,Crypto.com Arena,false,final,3,0,REG,2,2,false,false
+2026020293,2026-11-11,2026-11-12T00:00:00Z,2,TBL,BUF,KeyBank Center,false,final,8,3,REG,2,2,false,false
+2026020294,2026-11-11,2026-11-12T00:30:00Z,2,NYR,CGY,Scotiabank Saddledome,false,final,3,1,REG,1,2,false,false
+2026020295,2026-11-11,2026-11-12T02:00:00Z,2,PHI,EDM,Rogers Place,false,final,2,3,OT,1,1,false,false
+2026020296,2026-11-11,2026-11-12T02:30:00Z,2,UTA,VGK,T-Mobile Arena,false,final,3,5,REG,3,2,false,false
+2026020297,2026-11-11,2026-11-12T03:00:00Z,2,NSH,ANA,Honda Center,false,final,4,2,REG,0,2,true,false
+2026020298,2026-11-11,2026-11-12T03:00:00Z,2,PIT,SJS,SAP Center at San Jose,false,final,3,2,SO,2,1,false,false
+2026020309,2026-11-12,2026-11-12T17:00:00Z,2,CAR,SEA,Veikkaus Arena,true,final,4,1,REG,4,4,false,false
+2026020299,2026-11-12,2026-11-13T00:00:00Z,2,MTL,BOS,TD Garden,false,final,5,2,REG,1,3,false,false
+2026020300,2026-11-12,2026-11-13T00:00:00Z,2,MIN,TOR,Scotiabank Arena,false,final,5,2,REG,1,1,false,false
+2026020301,2026-11-12,2026-11-13T00:00:00Z,2,COL,OTT,Canadian Tire Centre,false,final,3,4,OT,1,1,false,false
+2026020303,2026-11-12,2026-11-13T00:00:00Z,2,WSH,NJD,Prudential Center,false,final,2,5,REG,1,1,false,false
+2026020304,2026-11-12,2026-11-13T00:00:00Z,2,TBL,CBJ,Nationwide Arena,false,final,3,1,REG,0,1,true,false
+2026020302,2026-11-12,2026-11-13T00:30:00Z,2,DET,FLA,Amerant Bank Arena,false,final,4,5,REG,1,1,false,false
+2026020305,2026-11-12,2026-11-13T01:00:00Z,2,BUF,CHI,United Center,false,final,2,3,OT,0,4,true,false
+2026020306,2026-11-12,2026-11-13T01:00:00Z,2,WPG,DAL,American Airlines Center,false,final,8,3,REG,1,4,false,false
+2026020307,2026-11-12,2026-11-13T02:00:00Z,2,STL,UTA,Delta Center,false,final,1,0,SO,1,0,false,true
+2026020308,2026-11-12,2026-11-13T03:00:00Z,2,NYI,LAK,Crypto.com Arena,false,final,5,2,REG,2,1,false,false
+2026020310,2026-11-13,2026-11-14T02:00:00Z,2,NYR,VAN,Rogers Arena,false,final,5,1,REG,1,3,false,false
+2026020311,2026-11-13,2026-11-14T03:00:00Z,2,NSH,VGK,T-Mobile Arena,false,final,3,2,SO,1,1,false,false
+2026020321,2026-11-14,2026-11-14T18:00:00Z,2,SEA,CAR,Veikkaus Arena,true,final,1,5,REG,1,1,false,false
+2026020312,2026-11-14,2026-11-14T20:30:00Z,2,WPG,CHI,United Center,false,final,5,4,SO,1,1,false,false
+2026020313,2026-11-14,2026-11-15T00:00:00Z,2,MIN,BOS,TD Garden,false,final,6,2,REG,1,1,false,false
+2026020314,2026-11-14,2026-11-15T00:00:00Z,2,EDM,TOR,Scotiabank Arena,false,final,1,0,REG,2,1,false,false
+2026020315,2026-11-14,2026-11-15T00:00:00Z,2,COL,MTL,Centre Bell,false,final,4,1,REG,1,1,false,false
+2026020316,2026-11-14,2026-11-15T00:00:00Z,2,DET,TBL,Benchmark International Arena,false,final,2,0,REG,1,1,false,false
+2026020317,2026-11-14,2026-11-15T00:00:00Z,2,OTT,PIT,PPG Paints Arena,false,final,4,1,REG,1,2,false,false
+2026020318,2026-11-14,2026-11-15T00:00:00Z,2,NJD,WSH,Capital One Arena,false,final,7,4,REG,1,1,false,false
+2026020319,2026-11-14,2026-11-15T00:00:00Z,2,PHI,CBJ,Nationwide Arena,false,final,4,3,REG,2,1,false,false
+2026020320,2026-11-14,2026-11-15T00:00:00Z,2,FLA,STL,Enterprise Center,false,final,4,1,REG,1,1,false,false
+2026020322,2026-11-14,2026-11-15T01:00:00Z,2,BUF,DAL,American Airlines Center,false,final,0,2,REG,1,1,false,false
+2026020323,2026-11-14,2026-11-15T02:00:00Z,2,SJS,UTA,Delta Center,false,final,6,5,SO,2,1,false,false
+2026020324,2026-11-14,2026-11-15T03:00:00Z,2,NYI,ANA,Honda Center,false,final,6,2,REG,1,2,false,false
+2026020325,2026-11-14,2026-11-15T03:00:00Z,2,CGY,LAK,Crypto.com Arena,false,final,3,2,REG,2,1,false,false
+2026020326,2026-11-15,2026-11-16T00:30:00Z,2,EDM,PHI,Xfinity Mobile Arena,false,final,5,2,REG,0,0,true,true
+2026020327,2026-11-15,2026-11-16T01:00:00Z,2,FLA,DAL,American Airlines Center,false,final,1,2,OT,0,0,true,true
+2026020328,2026-11-15,2026-11-16T01:00:00Z,2,CGY,ANA,Honda Center,false,final,1,6,REG,0,0,true,true
+2026020329,2026-11-15,2026-11-16T02:00:00Z,2,VAN,VGK,T-Mobile Arena,false,final,6,3,REG,1,1,false,false
+2026020330,2026-11-15,2026-11-16T02:00:00Z,2,NSH,SJS,SAP Center at San Jose,false,final,2,4,REG,1,0,false,true
+2026020331,2026-11-16,2026-11-17T00:30:00Z,2,MTL,NYR,Madison Square Garden,false,final,1,3,REG,1,2,false,false
+2026020332,2026-11-16,2026-11-17T02:30:00Z,2,VAN,UTA,Delta Center,false,final,3,2,REG,0,1,true,false
+2026020333,2026-11-17,2026-11-18T00:00:00Z,2,LAK,BOS,TD Garden,false,final,3,0,REG,2,2,false,false
+2026020335,2026-11-17,2026-11-18T00:00:00Z,2,EDM,FLA,Amerant Bank Arena,false,final,5,2,REG,1,1,false,false
+2026020336,2026-11-17,2026-11-18T00:00:00Z,2,CBJ,NYI,UBS Arena,false,final,1,5,REG,2,2,false,false
+2026020337,2026-11-17,2026-11-18T00:00:00Z,2,BUF,PHI,Xfinity Mobile Arena,false,final,3,4,REG,2,1,false,false
+2026020341,2026-11-17,2026-11-18T00:00:00Z,2,OTT,WPG,Canada Life Centre,false,final,2,1,REG,2,2,false,false
+2026020334,2026-11-17,2026-11-18T00:30:00Z,2,WSH,TBL,Benchmark International Arena,false,final,2,5,REG,2,2,false,false
+2026020338,2026-11-17,2026-11-18T00:30:00Z,2,TOR,CHI,United Center,false,final,3,6,REG,2,2,false,false
+2026020339,2026-11-17,2026-11-18T01:00:00Z,2,ANA,STL,Enterprise Center,false,final,6,8,REG,1,2,false,false
+2026020340,2026-11-17,2026-11-18T01:00:00Z,2,NSH,MIN,Grand Casino Arena,false,final,3,7,REG,1,2,false,false
+2026020342,2026-11-17,2026-11-18T03:00:00Z,2,DAL,VGK,T-Mobile Arena,false,final,4,3,OT,1,1,false,false
+2026020343,2026-11-17,2026-11-18T03:00:00Z,2,CGY,SJS,SAP Center at San Jose,false,final,5,2,REG,1,1,false,false
+2026020344,2026-11-18,2026-11-19T00:30:00Z,2,BOS,DET,Little Caesars Arena,false,final,4,1,REG,0,3,true,false
+2026020345,2026-11-18,2026-11-19T00:30:00Z,2,MTL,NJD,Prudential Center,false,final,3,2,REG,1,3,false,false
+2026020346,2026-11-18,2026-11-19T03:00:00Z,2,COL,UTA,Delta Center,false,final,1,4,REG,3,1,false,false
+2026020347,2026-11-19,2026-11-20T00:00:00Z,2,LAK,TOR,Scotiabank Arena,false,final,4,3,SO,1,1,false,false
+2026020348,2026-11-19,2026-11-20T00:00:00Z,2,PHI,OTT,Canadian Tire Centre,false,final,6,5,OT,1,1,false,false
+2026020350,2026-11-19,2026-11-20T00:00:00Z,2,STL,PIT,PPG Paints Arena,false,final,5,2,REG,1,4,false,false
+2026020351,2026-11-19,2026-11-20T00:00:00Z,2,BUF,WSH,Capital One Arena,false,final,6,3,REG,1,1,false,false
+2026020352,2026-11-19,2026-11-20T00:00:00Z,2,MTL,CAR,Lenovo Center,false,final,2,1,OT,0,4,true,false
+2026020354,2026-11-19,2026-11-20T00:00:00Z,2,NYI,WPG,Canada Life Centre,false,final,3,4,OT,1,1,false,false
+2026020349,2026-11-19,2026-11-20T00:30:00Z,2,EDM,TBL,Benchmark International Arena,false,final,1,3,REG,1,1,false,false
+2026020353,2026-11-19,2026-11-20T01:00:00Z,2,CBJ,CHI,United Center,false,final,4,2,REG,1,1,false,false
+2026020355,2026-11-19,2026-11-20T01:00:00Z,2,MIN,CGY,Scotiabank Saddledome,false,final,4,1,REG,1,1,false,false
+2026020356,2026-11-19,2026-11-20T02:00:00Z,2,ANA,COL,Ball Arena,false,final,0,4,REG,1,0,false,true
+2026020357,2026-11-19,2026-11-20T02:40:00Z,2,VAN,SEA,Climate Pledge Arena,false,final,1,5,REG,2,4,false,false
+2026020358,2026-11-19,2026-11-20T03:00:00Z,2,DAL,VGK,T-Mobile Arena,false,final,4,3,SO,1,1,false,false
+2026020359,2026-11-21,2026-11-21T18:00:00Z,2,EDM,CAR,Lenovo Center,false,final,4,7,REG,1,1,false,false
+2026020360,2026-11-21,2026-11-21T20:30:00Z,2,CHI,CGY,Scotiabank Saddledome,false,final,4,3,OT,1,1,false,false
+2026020361,2026-11-21,2026-11-21T23:00:00Z,2,BUF,FLA,Amerant Bank Arena,false,final,3,4,REG,1,3,false,false
+2026020362,2026-11-21,2026-11-21T23:00:00Z,2,PIT,NSH,Bridgestone Arena,false,final,3,4,REG,1,3,false,false
+2026020363,2026-11-21,2026-11-22T00:00:00Z,2,WSH,BOS,TD Garden,false,final,5,7,REG,1,2,false,false
+2026020364,2026-11-21,2026-11-22T00:00:00Z,2,CBJ,TOR,Scotiabank Arena,false,final,4,3,REG,1,1,false,false
+2026020365,2026-11-21,2026-11-22T00:00:00Z,2,PHI,MTL,Centre Bell,false,final,4,3,REG,1,1,false,false
+2026020366,2026-11-21,2026-11-22T00:00:00Z,2,LAK,OTT,Canadian Tire Centre,false,final,2,4,REG,1,1,false,false
+2026020367,2026-11-21,2026-11-22T00:00:00Z,2,NYI,DET,Little Caesars Arena,false,final,3,2,REG,1,2,false,false
+2026020368,2026-11-21,2026-11-22T00:00:00Z,2,NJD,STL,Enterprise Center,false,final,6,9,REG,2,1,false,false
+2026020369,2026-11-21,2026-11-22T00:00:00Z,2,VGK,WPG,Canada Life Centre,false,final,5,4,SO,1,1,false,false
+2026020370,2026-11-21,2026-11-22T02:00:00Z,2,ANA,UTA,Delta Center,false,final,2,3,REG,1,2,false,false
+2026020371,2026-11-21,2026-11-22T03:00:00Z,2,MIN,VAN,Rogers Arena,false,final,3,4,SO,1,1,false,false
+2026020372,2026-11-21,2026-11-22T03:00:00Z,2,SEA,SJS,SAP Center at San Jose,false,final,3,4,REG,1,3,false,false
+2026020373,2026-11-22,2026-11-22T17:30:00Z,2,CAR,NYR,Madison Square Garden,false,final,5,2,REG,0,5,true,false
+2026020374,2026-11-22,2026-11-22T22:00:00Z,2,BUF,TBL,Benchmark International Arena,false,final,6,2,REG,0,2,true,false
+2026020375,2026-11-22,2026-11-23T00:00:00Z,2,EDM,STL,Enterprise Center,false,final,4,5,SO,0,0,true,true
+2026020376,2026-11-22,2026-11-23T00:00:00Z,2,PIT,DAL,American Airlines Center,false,final,0,1,REG,0,2,true,false
+2026020377,2026-11-22,2026-11-23T01:00:00Z,2,CHI,VAN,Rogers Arena,false,final,6,3,REG,0,0,true,true
+2026020378,2026-11-23,2026-11-24T00:00:00Z,2,CBJ,NJD,Prudential Center,false,final,2,3,REG,1,1,false,false
+2026020379,2026-11-23,2026-11-24T00:30:00Z,2,LAK,MTL,Centre Bell,false,final,2,1,REG,1,1,false,false
+2026020380,2026-11-23,2026-11-24T00:30:00Z,2,CGY,OTT,Canadian Tire Centre,false,final,1,2,REG,1,1,false,false
+2026020381,2026-11-23,2026-11-24T00:30:00Z,2,TOR,NYI,UBS Arena,false,final,4,2,REG,1,1,false,false
+2026020382,2026-11-23,2026-11-24T00:30:00Z,2,UTA,WPG,Canada Life Centre,false,final,2,4,REG,1,1,false,false
+2026020383,2026-11-23,2026-11-24T02:40:00Z,2,ANA,SEA,Climate Pledge Arena,false,final,2,3,REG,1,1,false,false
+2026020384,2026-11-23,2026-11-24T03:00:00Z,2,MIN,SJS,SAP Center at San Jose,false,final,5,2,REG,1,1,false,false
+2026020385,2026-11-24,2026-11-25T01:00:00Z,2,VGK,EDM,Rogers Place,false,final,5,3,REG,2,1,false,false
+2026020386,2026-11-25,2026-11-26T00:00:00Z,2,WPG,BOS,TD Garden,false,final,4,2,REG,1,3,false,false
+2026020387,2026-11-25,2026-11-26T00:00:00Z,2,NYR,BUF,KeyBank Center,false,final,1,5,REG,2,2,false,false
+2026020388,2026-11-25,2026-11-26T00:00:00Z,2,CAR,TBL,Benchmark International Arena,false,final,3,1,REG,2,2,false,false
+2026020389,2026-11-25,2026-11-26T00:00:00Z,2,OTT,FLA,Amerant Bank Arena,false,final,3,5,REG,1,3,false,false
+2026020390,2026-11-25,2026-11-26T00:00:00Z,2,STL,NYI,UBS Arena,false,final,2,3,SO,2,1,false,false
+2026020391,2026-11-25,2026-11-26T00:00:00Z,2,CGY,PIT,PPG Paints Arena,false,final,6,3,REG,1,2,false,false
+2026020392,2026-11-25,2026-11-26T00:00:00Z,2,PHI,WSH,Capital One Arena,false,final,3,7,REG,3,3,false,false
+2026020393,2026-11-25,2026-11-26T00:00:00Z,2,NJD,CBJ,Nationwide Arena,false,final,3,2,SO,1,1,false,false
+2026020394,2026-11-25,2026-11-26T00:30:00Z,2,VAN,DET,Little Caesars Arena,false,final,1,5,REG,2,3,false,false
+2026020395,2026-11-25,2026-11-26T01:00:00Z,2,NSH,DAL,American Airlines Center,false,final,3,1,REG,3,2,false,false
+2026020396,2026-11-25,2026-11-26T01:00:00Z,2,UTA,MIN,Grand Casino Arena,false,final,4,3,REG,1,1,false,false
+2026020397,2026-11-25,2026-11-26T02:30:00Z,2,MTL,COL,Ball Arena,false,final,0,6,REG,1,5,false,false
+2026020399,2026-11-25,2026-11-26T02:40:00Z,2,CHI,SEA,Climate Pledge Arena,false,final,3,1,REG,2,1,false,false
+2026020398,2026-11-25,2026-11-26T03:00:00Z,2,SJS,ANA,Honda Center,false,final,0,7,REG,1,1,false,false
+2026020400,2026-11-27,2026-11-27T18:00:00Z,2,TOR,BOS,TD Garden,false,final,3,1,REG,3,1,false,false
+2026020401,2026-11-27,2026-11-27T18:00:00Z,2,CGY,NJD,Prudential Center,false,final,3,5,REG,1,1,false,false
+2026020402,2026-11-27,2026-11-27T18:00:00Z,2,UTA,NSH,Bridgestone Arena,false,final,6,5,SO,1,1,false,false
+2026020403,2026-11-27,2026-11-27T19:00:00Z,2,DAL,STL,Enterprise Center,false,final,3,5,REG,1,1,false,false
+2026020404,2026-11-27,2026-11-27T20:00:00Z,2,OTT,TBL,Benchmark International Arena,false,final,6,2,REG,1,1,false,false
+2026020405,2026-11-27,2026-11-27T20:00:00Z,2,VAN,PHI,Xfinity Mobile Arena,false,final,2,5,REG,1,1,false,false
+2026020406,2026-11-27,2026-11-27T20:00:00Z,2,FLA,WSH,Capital One Arena,false,final,3,2,REG,1,1,false,false
+2026020407,2026-11-27,2026-11-27T20:00:00Z,2,DET,CBJ,Nationwide Arena,false,final,2,0,REG,1,1,false,false
+2026020408,2026-11-27,2026-11-27T21:00:00Z,2,COL,MIN,Grand Casino Arena,false,final,4,3,SO,1,1,false,false
+2026020409,2026-11-27,2026-11-27T21:00:00Z,2,LAK,ANA,Honda Center,false,final,5,3,REG,3,1,false,false
+2026020410,2026-11-27,2026-11-27T21:00:00Z,2,VGK,SJS,SAP Center at San Jose,false,final,1,4,REG,2,1,false,false
+2026020411,2026-11-27,2026-11-27T22:30:00Z,2,NYR,CHI,United Center,false,final,1,2,REG,1,1,false,false
+2026020412,2026-11-27,2026-11-28T00:30:00Z,2,WPG,NYI,UBS Arena,false,final,3,1,REG,1,1,false,false
+2026020413,2026-11-27,2026-11-28T01:00:00Z,2,PIT,BUF,KeyBank Center,false,final,6,3,REG,1,1,false,false
+2026020414,2026-11-27,2026-11-28T01:00:00Z,2,SEA,EDM,Rogers Place,false,final,4,2,REG,1,2,false,false
+2026020415,2026-11-28,2026-11-28T21:00:00Z,2,MTL,VGK,T-Mobile Arena,false,final,2,6,REG,2,0,false,true
+2026020416,2026-11-28,2026-11-28T23:00:00Z,2,TBL,FLA,Amerant Bank Arena,false,final,2,1,REG,0,0,true,true
+2026020417,2026-11-28,2026-11-29T00:00:00Z,2,NSH,DET,Little Caesars Arena,false,final,3,2,REG,0,0,true,true
+2026020418,2026-11-28,2026-11-29T00:00:00Z,2,WPG,NJD,Prudential Center,false,final,1,2,REG,0,0,true,true
+2026020419,2026-11-28,2026-11-29T00:00:00Z,2,CGY,NYR,Madison Square Garden,false,final,0,1,REG,0,0,true,true
+2026020420,2026-11-28,2026-11-29T00:00:00Z,2,TOR,PIT,PPG Paints Arena,false,final,2,3,OT,0,0,true,true
+2026020421,2026-11-28,2026-11-29T00:00:00Z,2,OTT,CAR,Lenovo Center,false,final,2,3,REG,0,2,true,false
+2026020422,2026-11-28,2026-11-29T00:00:00Z,2,WSH,STL,Enterprise Center,false,final,4,1,REG,0,0,true,true
+2026020423,2026-11-28,2026-11-29T00:30:00Z,2,NYI,PHI,Xfinity Mobile Arena,false,final,2,1,REG,0,0,true,true
+2026020424,2026-11-28,2026-11-29T01:00:00Z,2,UTA,DAL,American Airlines Center,false,final,4,7,REG,0,0,true,true
+2026020425,2026-11-28,2026-11-29T02:00:00Z,2,SJS,COL,Ball Arena,false,final,3,6,REG,0,0,true,true
+2026020426,2026-11-28,2026-11-29T02:00:00Z,2,ANA,LAK,Crypto.com Arena,false,final,4,5,REG,0,0,true,true
+2026020427,2026-11-28,2026-11-29T03:00:00Z,2,EDM,SEA,Climate Pledge Arena,false,final,3,2,OT,0,0,true,true
+2026020428,2026-11-29,2026-11-29T19:00:00Z,2,MIN,CHI,United Center,false,final,2,3,REG,1,1,false,false
+2026020429,2026-11-29,2026-11-29T22:00:00Z,2,VAN,BOS,TD Garden,false,final,3,4,OT,1,1,false,false
+2026020430,2026-11-30,2026-11-30T18:00:00Z,2,OTT,NSH,Bridgestone Arena,false,final,3,2,REG,1,1,false,false
+2026020431,2026-11-30,2026-12-01T00:00:00Z,2,CAR,NYR,Madison Square Garden,false,final,5,0,REG,1,1,false,false
+2026020432,2026-11-30,2026-12-01T00:00:00Z,2,CBJ,PIT,PPG Paints Arena,false,final,5,3,REG,2,1,false,false
+2026020433,2026-11-30,2026-12-01T00:30:00Z,2,PHI,TOR,Scotiabank Arena,false,final,2,3,REG,1,1,false,false
+2026020434,2026-11-30,2026-12-01T00:30:00Z,2,CHI,WPG,Canada Life Centre,false,final,3,2,REG,0,1,true,false
+2026020435,2026-11-30,2026-12-01T02:30:00Z,2,MTL,UTA,Delta Center,false,final,0,1,OT,1,1,false,false
+2026020436,2026-12-01,2026-12-02T00:00:00Z,2,CGY,DET,Little Caesars Arena,false,final,3,1,REG,2,2,false,false
+2026020438,2026-12-01,2026-12-02T00:00:00Z,2,FLA,NYI,UBS Arena,false,final,6,3,REG,2,2,false,false
+2026020439,2026-12-01,2026-12-02T00:00:00Z,2,VAN,WSH,Capital One Arena,false,final,0,3,REG,1,2,false,false
+2026020437,2026-12-01,2026-12-02T00:30:00Z,2,SJS,NJD,Prudential Center,false,final,2,5,REG,2,2,false,false
+2026020440,2026-12-01,2026-12-02T01:00:00Z,2,COL,BOS,TD Garden,false,final,6,3,REG,2,1,false,false
+2026020441,2026-12-01,2026-12-02T01:00:00Z,2,BUF,EDM,Rogers Place,false,final,2,3,SO,3,2,false,false
+2026020442,2026-12-01,2026-12-02T02:40:00Z,2,DAL,SEA,Climate Pledge Arena,false,final,4,2,REG,2,2,false,false
+2026020443,2026-12-01,2026-12-02T03:00:00Z,2,MIN,ANA,Honda Center,false,final,5,4,OT,1,2,false,false
+2026020444,2026-12-01,2026-12-02T03:00:00Z,2,VGK,LAK,Crypto.com Arena,false,final,3,4,SO,2,2,false,false
+2026020445,2026-12-02,2026-12-03T00:30:00Z,2,TBL,MTL,Centre Bell,false,final,2,1,REG,3,1,false,false
+2026020446,2026-12-02,2026-12-03T01:00:00Z,2,PIT,STL,Enterprise Center,false,final,3,2,REG,1,3,false,false
+2026020447,2026-12-02,2026-12-03T02:30:00Z,2,WPG,UTA,Delta Center,false,final,5,6,SO,1,1,false,false
+2026020448,2026-12-03,2026-12-04T00:00:00Z,2,FLA,TOR,Scotiabank Arena,false,final,2,1,REG,1,2,false,false
+2026020449,2026-12-03,2026-12-04T00:00:00Z,2,NJD,OTT,Canadian Tire Centre,false,final,5,1,REG,1,2,false,false
+2026020450,2026-12-03,2026-12-04T00:00:00Z,2,COL,DET,Little Caesars Arena,false,final,4,0,REG,1,1,false,false
+2026020451,2026-12-03,2026-12-04T00:00:00Z,2,SJS,NYR,Madison Square Garden,false,final,3,10,REG,1,2,false,false
+2026020453,2026-12-03,2026-12-04T00:00:00Z,2,CBJ,CAR,Lenovo Center,false,final,3,2,REG,2,2,false,false
+2026020452,2026-12-03,2026-12-04T00:30:00Z,2,NYI,PHI,Xfinity Mobile Arena,false,final,3,2,REG,1,2,false,false
+2026020454,2026-12-03,2026-12-04T01:00:00Z,2,CHI,NSH,Bridgestone Arena,false,final,0,6,REG,2,2,false,false
+2026020455,2026-12-03,2026-12-04T01:00:00Z,2,BUF,CGY,Scotiabank Saddledome,false,final,4,0,REG,1,1,false,false
+2026020456,2026-12-03,2026-12-04T01:00:00Z,2,WSH,EDM,Rogers Place,false,final,2,4,REG,1,1,false,false
+2026020457,2026-12-03,2026-12-04T03:00:00Z,2,DAL,SEA,Climate Pledge Arena,false,final,3,4,REG,1,1,false,false
+2026020458,2026-12-03,2026-12-04T03:00:00Z,2,UTA,VGK,T-Mobile Arena,false,final,1,6,REG,0,1,true,false
+2026020459,2026-12-03,2026-12-04T03:00:00Z,2,MIN,LAK,Crypto.com Arena,false,final,5,3,REG,1,1,false,false
+2026020460,2026-12-04,2026-12-05T00:00:00Z,2,SJS,NYI,UBS Arena,false,final,3,2,REG,0,0,true,true
+2026020461,2026-12-04,2026-12-05T01:00:00Z,2,CHI,STL,Enterprise Center,false,final,0,3,REG,0,1,true,false
+2026020462,2026-12-04,2026-12-05T02:00:00Z,2,BUF,VAN,Rogers Arena,false,final,6,4,REG,0,2,true,false
+2026020463,2026-12-04,2026-12-05T03:00:00Z,2,SEA,ANA,Honda Center,false,final,4,7,REG,0,2,true,false
+2026020464,2026-12-05,2026-12-05T18:00:00Z,2,DET,BOS,TD Garden,false,final,3,6,REG,1,3,false,false
+2026020465,2026-12-05,2026-12-05T18:00:00Z,2,FLA,MTL,Centre Bell,false,final,2,4,REG,1,2,false,false
+2026020466,2026-12-05,2026-12-05T19:00:00Z,2,CBJ,NSH,Bridgestone Arena,false,final,2,1,REG,1,1,false,false
+2026020467,2026-12-05,2026-12-05T20:00:00Z,2,NJD,PIT,PPG Paints Arena,false,final,7,4,REG,1,2,false,false
+2026020468,2026-12-05,2026-12-05T20:30:00Z,2,WSH,CGY,Scotiabank Saddledome,false,final,10,3,REG,1,1,false,false
+2026020469,2026-12-05,2026-12-06T00:00:00Z,2,TBL,OTT,Canadian Tire Centre,false,final,0,4,REG,2,1,false,false
+2026020470,2026-12-05,2026-12-06T00:00:00Z,2,COL,NYR,Madison Square Garden,false,final,4,3,OT,1,1,false,false
+2026020471,2026-12-05,2026-12-06T00:00:00Z,2,TOR,CAR,Lenovo Center,false,final,3,4,OT,1,1,false,false
+2026020472,2026-12-05,2026-12-06T00:00:00Z,2,WPG,VGK,T-Mobile Arena,false,final,2,3,REG,2,1,false,false
+2026020473,2026-12-05,2026-12-06T01:00:00Z,2,PHI,MIN,Grand Casino Arena,false,final,1,2,REG,1,1,false,false
+2026020474,2026-12-05,2026-12-06T03:00:00Z,2,UTA,LAK,Crypto.com Arena,false,final,1,4,REG,1,1,false,false
+2026020475,2026-12-05,2026-12-06T03:00:00Z,2,DAL,VAN,Rogers Arena,false,final,5,2,REG,1,0,false,true
+2026020476,2026-12-06,2026-12-06T20:00:00Z,2,SJS,PIT,PPG Paints Arena,false,final,2,3,OT,1,0,false,true
+2026020477,2026-12-06,2026-12-06T22:00:00Z,2,NSH,STL,Enterprise Center,false,final,4,5,OT,0,1,true,false
+2026020478,2026-12-06,2026-12-07T00:00:00Z,2,OTT,MTL,Centre Bell,false,final,2,1,REG,0,0,true,true
+2026020479,2026-12-06,2026-12-07T00:00:00Z,2,EDM,CHI,United Center,false,final,4,2,REG,2,1,false,false
+2026020480,2026-12-06,2026-12-07T01:00:00Z,2,WPG,ANA,Honda Center,false,final,3,4,REG,0,1,true,false
+2026020481,2026-12-06,2026-12-07T01:00:00Z,2,BUF,SEA,Climate Pledge Arena,false,final,3,5,REG,1,1,false,false
+2026020482,2026-12-07,2026-12-07T18:00:00Z,2,COL,NYI,UBS Arena,false,final,2,1,SO,1,2,false,false
+2026020483,2026-12-07,2026-12-08T00:00:00Z,2,CBJ,TBL,Benchmark International Arena,false,final,3,2,SO,1,1,false,false
+2026020484,2026-12-07,2026-12-08T00:00:00Z,2,NJD,NYR,Madison Square Garden,false,final,9,2,REG,1,1,false,false
+2026020485,2026-12-07,2026-12-08T02:00:00Z,2,WSH,VAN,Rogers Arena,false,final,4,2,REG,1,1,false,false
+2026020486,2026-12-08,2026-12-09T00:00:00Z,2,VGK,MTL,Centre Bell,false,final,5,3,REG,2,1,false,false
+2026020487,2026-12-08,2026-12-09T00:00:00Z,2,ANA,OTT,Canadian Tire Centre,false,final,1,6,REG,1,1,false,false
+2026020488,2026-12-08,2026-12-09T00:00:00Z,2,BOS,FLA,Amerant Bank Arena,false,final,3,7,REG,2,2,false,false
+2026020490,2026-12-08,2026-12-09T00:00:00Z,2,NYR,CAR,Lenovo Center,false,final,0,6,REG,0,2,true,false
+2026020492,2026-12-08,2026-12-09T00:00:00Z,2,PHI,WPG,Canada Life Centre,false,final,3,4,REG,2,1,false,false
+2026020489,2026-12-08,2026-12-09T00:30:00Z,2,CHI,PIT,PPG Paints Arena,false,final,3,5,REG,1,1,false,false
+2026020491,2026-12-08,2026-12-09T01:00:00Z,2,COL,STL,Enterprise Center,false,final,2,5,REG,0,1,true,false
+2026020493,2026-12-08,2026-12-09T01:00:00Z,2,NSH,CGY,Scotiabank Saddledome,false,final,5,6,REG,1,2,false,false
+2026020494,2026-12-08,2026-12-09T01:00:00Z,2,EDM,MIN,Grand Casino Arena,false,final,5,1,REG,1,2,false,false
+2026020495,2026-12-08,2026-12-09T03:00:00Z,2,SEA,SJS,SAP Center at San Jose,false,final,4,5,OT,1,1,false,false
+2026020496,2026-12-09,2026-12-10T00:00:00Z,2,DET,NJD,Prudential Center,false,final,1,7,REG,3,1,false,false
+2026020497,2026-12-09,2026-12-10T00:30:00Z,2,TOR,DAL,American Airlines Center,false,final,0,3,REG,3,3,false,false
+2026020498,2026-12-09,2026-12-10T02:30:00Z,2,SJS,LAK,Crypto.com Arena,false,final,3,6,REG,0,3,true,false
+2026020499,2026-12-10,2026-12-11T00:00:00Z,2,EDM,BUF,KeyBank Center,false,final,3,1,REG,1,3,false,false
+2026020500,2026-12-10,2026-12-11T00:00:00Z,2,ANA,MTL,Centre Bell,false,final,4,3,OT,1,1,false,false
+2026020501,2026-12-10,2026-12-11T00:00:00Z,2,VGK,OTT,Canadian Tire Centre,false,final,2,5,REG,1,1,false,false
+2026020502,2026-12-10,2026-12-11T00:00:00Z,2,BOS,TBL,Benchmark International Arena,false,final,5,1,REG,1,2,false,false
+2026020503,2026-12-10,2026-12-11T00:00:00Z,2,PIT,FLA,Amerant Bank Arena,false,final,0,2,REG,1,1,false,false
+2026020504,2026-12-10,2026-12-11T00:00:00Z,2,CGY,NYI,UBS Arena,false,final,3,2,REG,1,2,false,false
+2026020505,2026-12-10,2026-12-11T00:00:00Z,2,MIN,CBJ,Nationwide Arena,false,final,4,7,REG,1,2,false,false
+2026020506,2026-12-10,2026-12-11T00:00:00Z,2,CHI,WPG,Canada Life Centre,false,final,2,5,REG,1,1,false,false
+2026020507,2026-12-10,2026-12-11T02:00:00Z,2,STL,UTA,Delta Center,false,final,1,3,REG,1,4,false,false
+2026020508,2026-12-10,2026-12-11T02:00:00Z,2,NSH,VAN,Rogers Arena,false,final,5,1,REG,1,2,false,false
+2026020509,2026-12-10,2026-12-11T02:30:00Z,2,WSH,SEA,Climate Pledge Arena,false,final,6,3,REG,2,1,false,false
+2026020510,2026-12-11,2026-12-12T00:00:00Z,2,NYR,DET,Little Caesars Arena,false,final,5,4,OT,2,1,false,false
+2026020511,2026-12-11,2026-12-12T00:00:00Z,2,CGY,PHI,Xfinity Mobile Arena,false,final,0,4,REG,0,2,true,false
+2026020512,2026-12-11,2026-12-12T00:00:00Z,2,NYI,CAR,Lenovo Center,false,final,2,3,OT,0,2,true,false
+2026020513,2026-12-11,2026-12-12T03:00:00Z,2,LAK,SJS,SAP Center at San Jose,false,final,2,5,REG,1,1,false,false
+2026020514,2026-12-12,2026-12-12T18:00:00Z,2,NJD,BOS,TD Garden,false,final,5,3,REG,2,1,false,false
+2026020515,2026-12-12,2026-12-12T18:00:00Z,2,MTL,CBJ,Nationwide Arena,false,final,5,2,REG,1,1,false,false
+2026020516,2026-12-12,2026-12-12T20:30:00Z,2,PIT,TBL,Benchmark International Arena,false,final,2,1,SO,1,1,false,false
+2026020517,2026-12-12,2026-12-12T20:30:00Z,2,WPG,MIN,Grand Casino Arena,false,final,1,3,REG,1,1,false,false
+2026020518,2026-12-12,2026-12-13T00:00:00Z,2,ANA,BUF,KeyBank Center,false,final,2,3,OT,1,1,false,false
+2026020519,2026-12-12,2026-12-13T00:00:00Z,2,VGK,TOR,Scotiabank Arena,false,final,3,4,OT,1,2,false,false
+2026020520,2026-12-12,2026-12-13T00:00:00Z,2,EDM,OTT,Canadian Tire Centre,false,final,1,0,OT,1,1,false,false
+2026020521,2026-12-12,2026-12-13T00:00:00Z,2,FLA,DET,Little Caesars Arena,false,final,5,4,SO,1,0,false,true
+2026020522,2026-12-12,2026-12-13T00:00:00Z,2,UTA,CHI,United Center,false,final,7,1,REG,1,1,false,false
+2026020523,2026-12-12,2026-12-13T01:00:00Z,2,STL,DAL,American Airlines Center,false,final,4,8,REG,1,2,false,false
+2026020524,2026-12-12,2026-12-13T02:00:00Z,2,WSH,COL,Ball Arena,false,final,2,0,REG,1,3,false,false
+2026020525,2026-12-12,2026-12-13T03:00:00Z,2,VAN,LAK,Crypto.com Arena,false,final,3,2,REG,1,0,false,true
+2026020526,2026-12-12,2026-12-13T03:00:00Z,2,NSH,SEA,Climate Pledge Arena,false,final,3,2,OT,1,1,false,false
+2026020527,2026-12-13,2026-12-13T18:00:00Z,2,BOS,CAR,Lenovo Center,false,final,1,4,REG,0,1,true,false
+2026020528,2026-12-13,2026-12-13T23:00:00Z,2,CBJ,NYR,Madison Square Garden,false,final,1,2,REG,0,1,true,false
+2026020529,2026-12-13,2026-12-14T00:00:00Z,2,ANA,TOR,Scotiabank Arena,false,final,4,3,REG,0,0,true,true
+2026020530,2026-12-13,2026-12-14T01:00:00Z,2,TBL,STL,Enterprise Center,false,final,7,2,REG,0,0,true,true
+2026020531,2026-12-14,2026-12-14T19:00:00Z,2,BUF,OTT,Canadian Tire Centre,false,final,4,3,OT,1,1,false,false
+2026020532,2026-12-14,2026-12-15T00:00:00Z,2,FLA,PHI,Xfinity Mobile Arena,false,final,3,4,SO,1,2,false,false
+2026020533,2026-12-14,2026-12-15T00:30:00Z,2,EDM,MTL,Centre Bell,false,final,1,4,REG,1,1,false,false
+2026020534,2026-12-14,2026-12-15T02:00:00Z,2,UTA,COL,Ball Arena,false,final,3,2,OT,1,1,false,false
+2026020535,2026-12-14,2026-12-15T03:00:00Z,2,VAN,SJS,SAP Center at San Jose,false,final,2,5,REG,1,2,false,false
+2026020536,2026-12-15,2026-12-16T00:00:00Z,2,FLA,BOS,TD Garden,false,scheduled,,,,0,1,true,false
+2026020537,2026-12-15,2026-12-16T00:00:00Z,2,CGY,BUF,KeyBank Center,false,scheduled,,,,3,0,false,true
+2026020539,2026-12-15,2026-12-16T00:00:00Z,2,NYR,NJD,Prudential Center,false,scheduled,,,,1,2,false,false
+2026020540,2026-12-15,2026-12-16T00:00:00Z,2,TBL,PIT,PPG Paints Arena,false,scheduled,,,,1,2,false,false
+2026020541,2026-12-15,2026-12-16T00:00:00Z,2,CAR,CBJ,Nationwide Arena,false,scheduled,,,,1,1,false,false
+2026020538,2026-12-15,2026-12-16T00:30:00Z,2,LAK,DET,Little Caesars Arena,false,scheduled,,,,2,2,false,false
+2026020542,2026-12-15,2026-12-16T01:00:00Z,2,WPG,STL,Enterprise Center,false,scheduled,,,,2,1,false,false
+2026020543,2026-12-15,2026-12-16T01:00:00Z,2,SEA,NSH,Bridgestone Arena,false,scheduled,,,,2,2,false,false
+2026020544,2026-12-15,2026-12-16T01:00:00Z,2,TOR,MIN,Grand Casino Arena,false,scheduled,,,,1,2,false,false
+2026020545,2026-12-15,2026-12-16T02:00:00Z,2,NYI,UTA,Delta Center,false,scheduled,,,,3,0,false,true
+2026020546,2026-12-15,2026-12-16T02:30:00Z,2,WSH,DAL,American Airlines Center,false,scheduled,,,,2,2,false,false
+2026020547,2026-12-16,2026-12-17T00:30:00Z,2,NYR,PHI,Xfinity Mobile Arena,false,scheduled,,,,0,1,true,false
+2026020548,2026-12-16,2026-12-17T02:00:00Z,2,NYI,COL,Ball Arena,false,scheduled,,,,0,1,true,false
+2026020549,2026-12-16,2026-12-17T02:00:00Z,2,VAN,ANA,Honda Center,false,scheduled,,,,1,2,false,false
+2026020550,2026-12-16,2026-12-17T03:00:00Z,2,SJS,VGK,T-Mobile Arena,false,scheduled,,,,1,3,false,false
+2026020551,2026-12-17,2026-12-18T00:00:00Z,2,STL,BOS,TD Garden,false,scheduled,,,,1,1,false,false
+2026020552,2026-12-17,2026-12-18T00:00:00Z,2,CGY,TBL,Benchmark International Arena,false,scheduled,,,,1,1,false,false
+2026020554,2026-12-17,2026-12-18T00:00:00Z,2,LAK,PIT,PPG Paints Arena,false,scheduled,,,,1,1,false,false
+2026020555,2026-12-17,2026-12-18T00:00:00Z,2,DET,WSH,Capital One Arena,false,scheduled,,,,1,1,false,false
+2026020556,2026-12-17,2026-12-18T00:00:00Z,2,SEA,CBJ,Nationwide Arena,false,scheduled,,,,1,1,false,false
+2026020553,2026-12-17,2026-12-18T00:30:00Z,2,TOR,NJD,Prudential Center,false,scheduled,,,,1,1,false,false
+2026020557,2026-12-17,2026-12-18T01:00:00Z,2,DAL,EDM,Rogers Place,false,scheduled,,,,1,2,false,false
+2026020558,2026-12-17,2026-12-18T02:00:00Z,2,CAR,UTA,Delta Center,false,scheduled,,,,1,1,false,false
+2026020560,2026-12-18,2026-12-18T18:00:00Z,2,CHI,OTT,PSD Bank Dome,true,scheduled,,,,5,3,false,false
+2026020561,2026-12-18,2026-12-19T00:00:00Z,2,NSH,NYR,Madison Square Garden,false,scheduled,,,,2,1,false,false
+2026020562,2026-12-18,2026-12-19T00:00:00Z,2,DET,PHI,Xfinity Mobile Arena,false,scheduled,,,,0,1,true,false
+2026020563,2026-12-18,2026-12-19T00:00:00Z,2,SEA,PIT,PPG Paints Arena,false,scheduled,,,,0,0,true,true
+2026020559,2026-12-18,2026-12-19T00:30:00Z,2,MTL,BUF,KeyBank Center,false,scheduled,,,,3,2,false,false
+2026020564,2026-12-18,2026-12-19T01:00:00Z,2,ANA,MIN,Grand Casino Arena,false,scheduled,,,,1,2,false,false
+2026020565,2026-12-18,2026-12-19T02:00:00Z,2,CAR,COL,Ball Arena,false,scheduled,,,,0,1,true,false
+2026020566,2026-12-18,2026-12-19T03:00:00Z,2,NYI,VGK,T-Mobile Arena,false,scheduled,,,,1,1,false,false
+2026020567,2026-12-19,2026-12-19T17:00:00Z,2,BOS,NJD,Prudential Center,false,scheduled,,,,1,1,false,false
+2026020568,2026-12-19,2026-12-19T18:00:00Z,2,CGY,FLA,Amerant Bank Arena,false,scheduled,,,,1,3,false,false
+2026020569,2026-12-19,2026-12-19T20:30:00Z,2,UTA,EDM,Rogers Place,false,scheduled,,,,1,1,false,false
+2026020570,2026-12-19,2026-12-20T00:00:00Z,2,TBL,TOR,Scotiabank Arena,false,scheduled,,,,1,1,false,false
+2026020571,2026-12-19,2026-12-20T00:00:00Z,2,STL,WSH,Capital One Arena,false,scheduled,,,,1,1,false,false
+2026020572,2026-12-19,2026-12-20T00:00:00Z,2,LAK,CBJ,Nationwide Arena,false,scheduled,,,,1,1,false,false
+2026020573,2026-12-19,2026-12-20T00:00:00Z,2,MTL,MIN,Grand Casino Arena,false,scheduled,,,,0,0,true,true
+2026020574,2026-12-19,2026-12-20T00:00:00Z,2,DAL,WPG,Canada Life Centre,false,scheduled,,,,1,3,false,false
+2026020575,2026-12-19,2026-12-20T03:00:00Z,2,SJS,VAN,Rogers Arena,false,scheduled,,,,2,2,false,false
+2026020577,2026-12-20,2026-12-20T13:00:00Z,2,OTT,CHI,PSD Bank Dome,true,scheduled,,,,1,1,false,false
+2026020576,2026-12-20,2026-12-20T18:00:00Z,2,PHI,BOS,TD Garden,false,scheduled,,,,1,0,false,true
+2026020578,2026-12-20,2026-12-20T22:00:00Z,2,TBL,DET,Little Caesars Arena,false,scheduled,,,,0,1,true,false
+2026020580,2026-12-20,2026-12-20T22:00:00Z,2,DAL,WPG,Canada Life Centre,false,scheduled,,,,0,0,true,true
+2026020579,2026-12-20,2026-12-20T23:00:00Z,2,LAK,BUF,KeyBank Center,false,scheduled,,,,0,1,true,false
+2026020581,2026-12-20,2026-12-21T00:00:00Z,2,NSH,NJD,Prudential Center,false,scheduled,,,,1,0,false,true
+2026020582,2026-12-20,2026-12-21T00:00:00Z,2,NYR,NYI,UBS Arena,false,scheduled,,,,1,1,false,false
+2026020583,2026-12-20,2026-12-21T00:00:00Z,2,ANA,EDM,Rogers Place,false,scheduled,,,,1,0,false,true
+2026020584,2026-12-20,2026-12-21T01:00:00Z,2,SEA,COL,Ball Arena,false,scheduled,,,,1,1,false,false
+2026020585,2026-12-21,2026-12-21T19:00:00Z,2,WSH,TOR,Scotiabank Arena,false,scheduled,,,,1,1,false,false
+2026020586,2026-12-21,2026-12-22T00:00:00Z,2,STL,FLA,Amerant Bank Arena,false,scheduled,,,,1,1,false,false
+2026020587,2026-12-21,2026-12-22T00:00:00Z,2,CBJ,PHI,Xfinity Mobile Arena,false,scheduled,,,,1,0,false,true
+2026020588,2026-12-21,2026-12-22T02:00:00Z,2,UTA,VAN,Rogers Arena,false,scheduled,,,,1,1,false,false
+2026020589,2026-12-21,2026-12-22T03:00:00Z,2,CAR,VGK,T-Mobile Arena,false,scheduled,,,,2,2,false,false
+2026020590,2026-12-22,2026-12-23T00:00:00Z,2,STL,TBL,Benchmark International Arena,false,scheduled,,,,0,1,true,false
+2026020591,2026-12-22,2026-12-23T00:00:00Z,2,BOS,NYI,UBS Arena,false,scheduled,,,,1,1,false,false
+2026020592,2026-12-22,2026-12-23T00:00:00Z,2,NJD,NYR,Madison Square Garden,false,scheduled,,,,1,1,false,false
+2026020593,2026-12-22,2026-12-23T00:00:00Z,2,BUF,PIT,PPG Paints Arena,false,scheduled,,,,1,3,false,false
+2026020594,2026-12-22,2026-12-23T00:00:00Z,2,MTL,CBJ,Nationwide Arena,false,scheduled,,,,2,0,false,true
+2026020595,2026-12-22,2026-12-23T00:00:00Z,2,TOR,DET,Little Caesars Arena,false,scheduled,,,,0,1,true,false
+2026020596,2026-12-22,2026-12-23T01:00:00Z,2,WPG,NSH,Bridgestone Arena,false,scheduled,,,,1,1,false,false
+2026020597,2026-12-22,2026-12-23T01:00:00Z,2,CGY,DAL,American Airlines Center,false,scheduled,,,,2,1,false,false
+2026020598,2026-12-22,2026-12-23T01:00:00Z,2,LAK,MIN,Grand Casino Arena,false,scheduled,,,,1,2,false,false
+2026020600,2026-12-22,2026-12-23T02:30:00Z,2,VGK,ANA,Honda Center,false,scheduled,,,,0,1,true,false
+2026020599,2026-12-22,2026-12-23T02:40:00Z,2,SJS,SEA,Climate Pledge Arena,false,scheduled,,,,2,1,false,false
+2026020601,2026-12-26,2026-12-26T23:00:00Z,2,TBL,FLA,Amerant Bank Arena,false,scheduled,,,,3,4,false,false
+2026020602,2026-12-26,2026-12-27T00:00:00Z,2,NYI,BOS,TD Garden,false,scheduled,,,,3,3,false,false
+2026020603,2026-12-26,2026-12-27T00:00:00Z,2,NJD,BUF,KeyBank Center,false,scheduled,,,,3,3,false,false
+2026020604,2026-12-26,2026-12-27T00:00:00Z,2,TOR,MTL,Centre Bell,false,scheduled,,,,3,3,false,false
+2026020606,2026-12-26,2026-12-27T00:00:00Z,2,PIT,CAR,Lenovo Center,false,scheduled,,,,3,4,false,false
+2026020607,2026-12-26,2026-12-27T00:00:00Z,2,DET,NSH,Bridgestone Arena,false,scheduled,,,,3,3,false,false
+2026020608,2026-12-26,2026-12-27T00:00:00Z,2,WPG,MIN,Grand Casino Arena,false,scheduled,,,,3,3,false,false
+2026020605,2026-12-26,2026-12-27T01:00:00Z,2,CBJ,WSH,Capital One Arena,false,scheduled,,,,3,4,false,false
+2026020609,2026-12-26,2026-12-27T03:00:00Z,2,VAN,CGY,Scotiabank Saddledome,false,scheduled,,,,4,3,false,false
+2026020610,2026-12-26,2026-12-27T03:00:00Z,2,UTA,LAK,Crypto.com Arena,false,scheduled,,,,4,3,false,false
+2026020611,2026-12-26,2026-12-27T03:00:00Z,2,VGK,SJS,SAP Center at San Jose,false,scheduled,,,,3,3,false,false
+2026020612,2026-12-27,2026-12-27T20:00:00Z,2,PHI,CHI,United Center,false,scheduled,,,,5,6,false,false
+2026020614,2026-12-27,2026-12-27T22:00:00Z,2,NYR,STL,Enterprise Center,false,scheduled,,,,4,4,false,false
+2026020613,2026-12-27,2026-12-27T23:00:00Z,2,EDM,CBJ,Nationwide Arena,false,scheduled,,,,6,0,false,true
+2026020615,2026-12-27,2026-12-28T00:00:00Z,2,DAL,MTL,Centre Bell,false,scheduled,,,,4,0,false,true
+2026020616,2026-12-27,2026-12-28T00:00:00Z,2,BOS,NJD,Prudential Center,false,scheduled,,,,0,0,true,true
+2026020617,2026-12-27,2026-12-28T00:00:00Z,2,OTT,NYI,UBS Arena,false,scheduled,,,,6,0,false,true
+2026020618,2026-12-27,2026-12-28T01:00:00Z,2,COL,ANA,Honda Center,false,scheduled,,,,6,4,false,false
+2026020619,2026-12-28,2026-12-28T19:00:00Z,2,VGK,MIN,Grand Casino Arena,false,scheduled,,,,1,1,false,false
+2026020620,2026-12-28,2026-12-29T00:00:00Z,2,DET,BUF,KeyBank Center,false,scheduled,,,,1,1,false,false
+2026020621,2026-12-28,2026-12-29T00:00:00Z,2,NSH,FLA,Amerant Bank Arena,false,scheduled,,,,1,1,false,false
+2026020622,2026-12-28,2026-12-29T00:00:00Z,2,EDM,WSH,Capital One Arena,false,scheduled,,,,0,1,true,false
+2026020623,2026-12-28,2026-12-29T00:00:00Z,2,TBL,CAR,Lenovo Center,false,scheduled,,,,1,1,false,false
+2026020624,2026-12-28,2026-12-29T00:00:00Z,2,SJS,WPG,Canada Life Centre,false,scheduled,,,,1,1,false,false
+2026020625,2026-12-28,2026-12-29T02:30:00Z,2,LAK,VAN,Rogers Arena,false,scheduled,,,,1,1,false,false
+2026020626,2026-12-29,2026-12-30T00:00:00Z,2,CBJ,MTL,Centre Bell,false,scheduled,,,,1,1,false,false
+2026020627,2026-12-29,2026-12-30T00:00:00Z,2,DAL,OTT,Canadian Tire Centre,false,scheduled,,,,1,1,false,false
+2026020628,2026-12-29,2026-12-30T00:00:00Z,2,NSH,TBL,Benchmark International Arena,false,scheduled,,,,0,0,true,true
+2026020629,2026-12-29,2026-12-30T00:00:00Z,2,DET,NYR,Madison Square Garden,false,scheduled,,,,0,1,true,false
+2026020630,2026-12-29,2026-12-30T00:00:00Z,2,CAR,PIT,PPG Paints Arena,false,scheduled,,,,0,2,true,false
+2026020631,2026-12-29,2026-12-30T01:00:00Z,2,VGK,CHI,United Center,false,scheduled,,,,0,1,true,false
+2026020632,2026-12-29,2026-12-30T01:00:00Z,2,SJS,CGY,Scotiabank Saddledome,false,scheduled,,,,0,2,true,false
+2026020633,2026-12-29,2026-12-30T02:00:00Z,2,STL,COL,Ball Arena,false,scheduled,,,,1,1,false,false
+2026020634,2026-12-29,2026-12-30T02:00:00Z,2,NJD,UTA,Delta Center,false,scheduled,,,,1,2,false,false
+2026020635,2026-12-29,2026-12-30T02:40:00Z,2,PHI,SEA,Climate Pledge Arena,false,scheduled,,,,1,6,false,false
+2026020636,2026-12-29,2026-12-30T03:00:00Z,2,TOR,ANA,Honda Center,false,scheduled,,,,2,1,false,false
+2026020637,2026-12-30,2026-12-30T21:00:00Z,2,WSH,NYI,UBS Arena,false,scheduled,,,,1,2,false,false
+2026020638,2026-12-30,2026-12-31T00:00:00Z,2,BUF,FLA,Amerant Bank Arena,false,scheduled,,,,1,1,false,false
+2026020639,2026-12-30,2026-12-31T00:30:00Z,2,EDM,BOS,TD Garden,false,scheduled,,,,1,2,false,false
+2026020640,2026-12-30,2026-12-31T02:30:00Z,2,SEA,VAN,Rogers Arena,false,scheduled,,,,0,1,true,false
+2026020641,2026-12-30,2026-12-31T03:00:00Z,2,TOR,LAK,Crypto.com Arena,false,scheduled,,,,0,1,true,false
+2026020642,2026-12-31,2026-12-31T19:00:00Z,2,PIT,OTT,Canadian Tire Centre,false,scheduled,,,,1,1,false,false
+2026020643,2026-12-31,2026-12-31T19:00:00Z,2,CAR,DET,Little Caesars Arena,false,scheduled,,,,1,1,false,false
+2026020644,2026-12-31,2026-12-31T19:00:00Z,2,MTL,TBL,Benchmark International Arena,false,scheduled,,,,1,1,false,false
+2026020645,2026-12-31,2026-12-31T19:00:00Z,2,WSH,CBJ,Nationwide Arena,false,scheduled,,,,0,1,true,false
+2026020646,2026-12-31,2026-12-31T20:00:00Z,2,STL,VGK,T-Mobile Arena,false,scheduled,,,,1,1,false,false
+2026020647,2026-12-31,2026-12-31T23:00:00Z,2,COL,UTA,Rice-Eccles Stadium,true,scheduled,,,,1,1,false,false
+2026020648,2026-12-31,2027-01-01T01:00:00Z,2,WPG,CGY,Scotiabank Saddledome,false,scheduled,,,,2,1,false,false
+2026020649,2026-12-31,2027-01-01T02:00:00Z,2,NYR,DAL,American Airlines Center,false,scheduled,,,,1,1,false,false
+2026020650,2027-01-01,2027-01-01T19:00:00Z,2,FLA,NSH,Bridgestone Arena,false,scheduled,,,,1,2,false,false
+2026020651,2027-01-01,2027-01-01T20:00:00Z,2,BOS,CHI,United Center,false,scheduled,,,,1,2,false,false
+2026020652,2027-01-01,2027-01-01T21:00:00Z,2,NJD,ANA,Honda Center,false,scheduled,,,,2,2,false,false
+2026020653,2027-01-01,2027-01-01T21:00:00Z,2,PHI,SJS,SAP Center at San Jose,false,scheduled,,,,2,2,false,false
+2026020654,2027-01-01,2027-01-01T23:00:00Z,2,MIN,PIT,PPG Paints Arena,false,scheduled,,,,3,0,false,true
+2026020656,2027-01-02,2027-01-02T18:00:00Z,2,MTL,FLA,Amerant Bank Arena,false,scheduled,,,,1,0,false,true
+2026020655,2027-01-02,2027-01-02T20:30:00Z,2,EDM,DET,Little Caesars Arena,false,scheduled,,,,2,1,false,false
+2026020657,2027-01-02,2027-01-03T00:00:00Z,2,BUF,TBL,Benchmark International Arena,false,scheduled,,,,2,1,false,false
+2026020658,2027-01-02,2027-01-03T00:00:00Z,2,OTT,WSH,Capital One Arena,false,scheduled,,,,1,1,false,false
+2026020659,2027-01-02,2027-01-03T00:00:00Z,2,NSH,CAR,Lenovo Center,false,scheduled,,,,0,1,true,false
+2026020660,2027-01-02,2027-01-03T00:00:00Z,2,BOS,CBJ,Nationwide Arena,false,scheduled,,,,0,1,true,false
+2026020661,2027-01-02,2027-01-03T00:00:00Z,2,STL,MIN,Grand Casino Arena,false,scheduled,,,,1,0,false,true
+2026020662,2027-01-02,2027-01-03T00:00:00Z,2,CGY,WPG,Canada Life Centre,false,scheduled,,,,1,1,false,false
+2026020663,2027-01-02,2027-01-03T00:00:00Z,2,TOR,SJS,SAP Center at San Jose,false,scheduled,,,,2,0,false,true
+2026020664,2027-01-02,2027-01-03T01:00:00Z,2,CHI,DAL,American Airlines Center,false,scheduled,,,,0,1,true,false
+2026020665,2027-01-02,2027-01-03T02:00:00Z,2,NJD,LAK,Crypto.com Arena,false,scheduled,,,,0,2,true,false
+2026020666,2027-01-02,2027-01-03T03:00:00Z,2,VAN,UTA,Delta Center,false,scheduled,,,,2,1,false,false
+2026020667,2027-01-02,2027-01-03T03:00:00Z,2,COL,VGK,T-Mobile Arena,false,scheduled,,,,1,1,false,false
+2026020668,2027-01-02,2027-01-03T03:00:00Z,2,NYI,SEA,Climate Pledge Arena,false,scheduled,,,,2,2,false,false
+2026020669,2027-01-03,2027-01-03T20:00:00Z,2,EDM,PIT,PPG Paints Arena,false,scheduled,,,,0,1,true,false
+2026020670,2027-01-03,2027-01-03T23:00:00Z,2,CBJ,NYR,Madison Square Garden,false,scheduled,,,,0,2,true,false
+2026020671,2027-01-03,2027-01-04T00:00:00Z,2,CGY,STL,Enterprise Center,false,scheduled,,,,0,0,true,true
+2026020672,2027-01-03,2027-01-04T01:00:00Z,2,PHI,ANA,Honda Center,false,scheduled,,,,1,1,false,false
+2026020673,2027-01-03,2027-01-04T01:00:00Z,2,VAN,SEA,Climate Pledge Arena,false,scheduled,,,,0,0,true,true
+2026020674,2027-01-04,2027-01-05T00:30:00Z,2,WPG,BUF,KeyBank Center,false,scheduled,,,,1,1,false,false
+2026020675,2027-01-04,2027-01-05T00:30:00Z,2,CHI,MTL,Centre Bell,false,scheduled,,,,1,1,false,false
+2026020676,2027-01-04,2027-01-05T00:30:00Z,2,TOR,WSH,Capital One Arena,false,scheduled,,,,1,1,false,false
+2026020677,2027-01-04,2027-01-05T01:00:00Z,2,DET,DAL,American Airlines Center,false,scheduled,,,,1,1,false,false
+2026020678,2027-01-04,2027-01-05T02:00:00Z,2,VGK,COL,Ball Arena,false,scheduled,,,,1,1,false,false
+2026020679,2027-01-04,2027-01-05T03:00:00Z,2,PHI,LAK,Crypto.com Arena,false,scheduled,,,,0,1,true,false
+2026020680,2027-01-04,2027-01-05T03:00:00Z,2,NJD,SJS,SAP Center at San Jose,false,scheduled,,,,1,1,false,false
+2026020681,2027-01-05,2027-01-06T00:00:00Z,2,STL,CAR,Lenovo Center,false,scheduled,,,,1,2,false,false
+2026020682,2027-01-05,2027-01-06T00:00:00Z,2,NYR,CBJ,Nationwide Arena,false,scheduled,,,,1,1,false,false
+2026020683,2027-01-05,2027-01-06T00:30:00Z,2,BUF,BOS,TD Garden,false,scheduled,,,,0,2,true,false
+2026020684,2027-01-05,2027-01-06T00:30:00Z,2,EDM,NSH,Bridgestone Arena,false,scheduled,,,,1,2,false,false
+2026020685,2027-01-05,2027-01-06T01:00:00Z,2,FLA,CGY,Scotiabank Saddledome,false,scheduled,,,,2,1,false,false
+2026020686,2027-01-05,2027-01-06T02:00:00Z,2,OTT,UTA,Delta Center,false,scheduled,,,,2,2,false,false
+2026020687,2027-01-05,2027-01-06T02:00:00Z,2,NYI,VAN,Rogers Arena,false,scheduled,,,,2,1,false,false
+2026020688,2027-01-05,2027-01-06T02:40:00Z,2,TBL,SEA,Climate Pledge Arena,false,scheduled,,,,2,1,false,false
+2026020689,2027-01-05,2027-01-06T03:00:00Z,2,MIN,ANA,Honda Center,false,scheduled,,,,2,1,false,false
+2026020690,2027-01-06,2027-01-07T00:30:00Z,2,BOS,MTL,Centre Bell,false,scheduled,,,,0,1,true,false
+2026020691,2027-01-06,2027-01-07T02:30:00Z,2,OTT,COL,Ball Arena,false,scheduled,,,,0,1,true,false
+2026020692,2027-01-06,2027-01-07T03:00:00Z,2,WSH,LAK,Crypto.com Arena,false,scheduled,,,,1,1,false,false
+2026020693,2027-01-06,2027-01-07T03:00:00Z,2,DAL,SJS,SAP Center at San Jose,false,scheduled,,,,1,1,false,false
+2026020694,2027-01-07,2027-01-08T00:00:00Z,2,UTA,DET,Little Caesars Arena,false,scheduled,,,,1,2,false,false
+2026020695,2027-01-07,2027-01-08T00:00:00Z,2,CBJ,NJD,Prudential Center,false,scheduled,,,,1,2,false,false
+2026020696,2027-01-07,2027-01-08T00:00:00Z,2,CHI,NYR,Madison Square Garden,false,scheduled,,,,2,1,false,false
+2026020697,2027-01-07,2027-01-08T00:00:00Z,2,TOR,PHI,Xfinity Mobile Arena,false,scheduled,,,,2,2,false,false
+2026020698,2027-01-07,2027-01-08T00:00:00Z,2,PIT,CAR,Lenovo Center,false,scheduled,,,,3,1,false,false
+2026020699,2027-01-07,2027-01-08T00:00:00Z,2,NSH,WPG,Canada Life Centre,false,scheduled,,,,1,2,false,false
+2026020700,2027-01-07,2027-01-08T01:00:00Z,2,NYI,CGY,Scotiabank Saddledome,false,scheduled,,,,1,1,false,false
+2026020701,2027-01-07,2027-01-08T01:00:00Z,2,FLA,EDM,Rogers Place,false,scheduled,,,,1,1,false,false
+2026020702,2027-01-07,2027-01-08T02:00:00Z,2,TBL,VAN,Rogers Arena,false,scheduled,,,,1,1,false,false
+2026020703,2027-01-07,2027-01-08T02:30:00Z,2,MIN,VGK,T-Mobile Arena,false,scheduled,,,,1,2,false,false
+2026020704,2027-01-08,2027-01-09T00:00:00Z,2,BUF,CBJ,Nationwide Arena,false,scheduled,,,,2,0,false,true
+2026020705,2027-01-08,2027-01-09T01:00:00Z,2,OTT,STL,Enterprise Center,false,scheduled,,,,1,2,false,false
+2026020706,2027-01-08,2027-01-09T02:00:00Z,2,SEA,COL,Ball Arena,false,scheduled,,,,2,1,false,false
+2026020707,2027-01-08,2027-01-09T03:00:00Z,2,DAL,ANA,Honda Center,false,scheduled,,,,1,2,false,false
+2026020708,2027-01-08,2027-01-09T03:00:00Z,2,WSH,SJS,SAP Center at San Jose,false,scheduled,,,,1,1,false,false
+2026020709,2027-01-09,2027-01-09T17:00:00Z,2,CHI,NJD,Prudential Center,false,scheduled,,,,1,1,false,false
+2026020710,2027-01-09,2027-01-09T20:30:00Z,2,TBL,CGY,Scotiabank Saddledome,false,scheduled,,,,1,1,false,false
+2026020711,2027-01-09,2027-01-09T20:30:00Z,2,NYI,EDM,Rogers Place,false,scheduled,,,,1,1,false,false
+2026020712,2027-01-09,2027-01-10T00:00:00Z,2,CAR,BUF,KeyBank Center,false,scheduled,,,,1,0,false,true
+2026020713,2027-01-09,2027-01-10T00:00:00Z,2,PHI,TOR,Scotiabank Arena,false,scheduled,,,,1,1,false,false
+2026020714,2027-01-09,2027-01-10T00:00:00Z,2,PIT,MTL,Centre Bell,false,scheduled,,,,1,2,false,false
+2026020715,2027-01-09,2027-01-10T00:00:00Z,2,BOS,DET,Little Caesars Arena,false,scheduled,,,,2,1,false,false
+2026020716,2027-01-09,2027-01-10T00:00:00Z,2,UTA,WPG,Canada Life Centre,false,scheduled,,,,1,1,false,false
+2026020717,2027-01-09,2027-01-10T01:00:00Z,2,NSH,MIN,Grand Casino Arena,false,scheduled,,,,1,1,false,false
+2026020718,2027-01-09,2027-01-10T02:00:00Z,2,DAL,LAK,Crypto.com Arena,false,scheduled,,,,0,2,true,false
+2026020719,2027-01-09,2027-01-10T03:00:00Z,2,FLA,VAN,Rogers Arena,false,scheduled,,,,1,1,false,false
+2026020720,2027-01-09,2027-01-10T03:00:00Z,2,SEA,VGK,T-Mobile Arena,false,scheduled,,,,0,1,true,false
+2026020721,2027-01-09,2027-01-10T03:00:00Z,2,NYR,SJS,SAP Center at San Jose,false,scheduled,,,,1,0,false,true
+2026020724,2027-01-10,2027-01-10T20:30:00Z,2,WSH,ANA,Honda Center,false,scheduled,,,,1,1,false,false
+2026020722,2027-01-10,2027-01-11T00:30:00Z,2,CHI,PHI,Xfinity Mobile Arena,false,scheduled,,,,0,0,true,true
+2026020723,2027-01-10,2027-01-11T01:00:00Z,2,NSH,COL,Ball Arena,false,scheduled,,,,0,1,true,false
+2026020725,2027-01-11,2027-01-12T00:30:00Z,2,WPG,TOR,Scotiabank Arena,false,scheduled,,,,1,1,false,false
+2026020726,2027-01-11,2027-01-12T01:30:00Z,2,TBL,EDM,Rogers Place,false,scheduled,,,,1,1,false,false
+2026020727,2027-01-11,2027-01-12T03:00:00Z,2,NYR,LAK,Crypto.com Arena,false,scheduled,,,,1,1,false,false
+2026020728,2027-01-12,2027-01-13T00:00:00Z,2,CAR,BOS,TD Garden,false,scheduled,,,,2,2,false,false
+2026020729,2027-01-12,2027-01-13T00:00:00Z,2,NJD,BUF,KeyBank Center,false,scheduled,,,,2,2,false,false
+2026020730,2027-01-12,2027-01-13T00:00:00Z,2,COL,PIT,PPG Paints Arena,false,scheduled,,,,1,2,false,false
+2026020731,2027-01-12,2027-01-13T00:00:00Z,2,VGK,WSH,Capital One Arena,false,scheduled,,,,2,1,false,false
+2026020732,2027-01-12,2027-01-13T01:00:00Z,2,UTA,CHI,United Center,false,scheduled,,,,2,1,false,false
+2026020733,2027-01-12,2027-01-13T01:00:00Z,2,PHI,NSH,Bridgestone Arena,false,scheduled,,,,1,1,false,false
+2026020734,2027-01-12,2027-01-13T01:00:00Z,2,OTT,DAL,American Airlines Center,false,scheduled,,,,3,2,false,false
+2026020735,2027-01-12,2027-01-13T01:00:00Z,2,CBJ,CGY,Scotiabank Saddledome,false,scheduled,,,,3,2,false,false
+2026020736,2027-01-12,2027-01-13T02:40:00Z,2,FLA,SEA,Climate Pledge Arena,false,scheduled,,,,2,2,false,false
+2026020737,2027-01-12,2027-01-13T03:00:00Z,2,NYR,ANA,Honda Center,false,scheduled,,,,0,1,true,false
+2026020738,2027-01-13,2027-01-14T00:00:00Z,2,NJD,MTL,Centre Bell,false,scheduled,,,,0,3,true,false
+2026020739,2027-01-13,2027-01-14T00:30:00Z,2,PIT,NYI,UBS Arena,false,scheduled,,,,0,3,true,false
+2026020740,2027-01-13,2027-01-14T02:00:00Z,2,DET,UTA,Delta Center,false,scheduled,,,,3,0,false,true
+2026020741,2027-01-13,2027-01-14T02:00:00Z,2,SJS,EDM,Rogers Place,false,scheduled,,,,3,1,false,false
+2026020742,2027-01-13,2027-01-14T03:00:00Z,2,STL,LAK,Crypto.com Arena,false,scheduled,,,,4,1,false,false
+2026020743,2027-01-14,2027-01-15T00:00:00Z,2,DAL,BOS,TD Garden,false,scheduled,,,,1,1,false,false
+2026020745,2027-01-14,2027-01-15T00:00:00Z,2,CHI,TOR,Scotiabank Arena,false,scheduled,,,,1,2,false,false
+2026020746,2027-01-14,2027-01-15T00:00:00Z,2,WPG,OTT,Canadian Tire Centre,false,scheduled,,,,2,1,false,false
+2026020747,2027-01-14,2027-01-15T00:00:00Z,2,VGK,TBL,Benchmark International Arena,false,scheduled,,,,1,2,false,false
+2026020748,2027-01-14,2027-01-15T00:00:00Z,2,CAR,WSH,Capital One Arena,false,scheduled,,,,1,1,false,false
+2026020744,2027-01-14,2027-01-15T00:30:00Z,2,COL,BUF,KeyBank Center,false,scheduled,,,,1,1,false,false
+2026020749,2027-01-14,2027-01-15T01:00:00Z,2,MTL,NSH,Bridgestone Arena,false,scheduled,,,,0,1,true,false
+2026020750,2027-01-14,2027-01-15T01:00:00Z,2,SJS,CGY,Scotiabank Saddledome,false,scheduled,,,,0,1,true,false
+2026020752,2027-01-14,2027-01-15T02:00:00Z,2,SEA,VAN,Rogers Arena,false,scheduled,,,,1,4,false,false
+2026020751,2027-01-14,2027-01-15T02:30:00Z,2,FLA,MIN,Grand Casino Arena,false,scheduled,,,,1,4,false,false
+2026020753,2027-01-14,2027-01-15T03:00:00Z,2,STL,ANA,Honda Center,false,scheduled,,,,0,1,true,false
+2026020754,2027-01-15,2027-01-16T00:00:00Z,2,DAL,NYI,UBS Arena,false,scheduled,,,,0,1,true,false
+2026020755,2027-01-15,2027-01-16T00:00:00Z,2,PHI,CAR,Lenovo Center,false,scheduled,,,,2,0,false,true
+2026020756,2027-01-15,2027-01-16T01:00:00Z,2,CBJ,EDM,Rogers Place,false,scheduled,,,,2,1,false,false
+2026020757,2027-01-15,2027-01-16T02:00:00Z,2,LAK,UTA,Delta Center,false,scheduled,,,,1,1,false,false
+2026020758,2027-01-16,2027-01-16T17:00:00Z,2,BOS,NYR,Madison Square Garden,false,scheduled,,,,1,3,false,false
+2026020759,2027-01-16,2027-01-16T20:30:00Z,2,OTT,TBL,Benchmark International Arena,false,scheduled,,,,1,1,false,false
+2026020760,2027-01-16,2027-01-16T23:00:00Z,2,VGK,FLA,Amerant Bank Arena,false,scheduled,,,,1,1,false,false
+2026020761,2027-01-16,2027-01-17T00:00:00Z,2,NSH,BUF,KeyBank Center,false,scheduled,,,,1,1,false,false
+2026020762,2027-01-16,2027-01-17T00:00:00Z,2,PIT,TOR,Scotiabank Arena,false,scheduled,,,,2,1,false,false
+2026020763,2027-01-16,2027-01-17T00:00:00Z,2,NYI,NJD,Prudential Center,false,scheduled,,,,0,2,true,false
+2026020764,2027-01-16,2027-01-17T00:00:00Z,2,MTL,PHI,Xfinity Mobile Arena,false,scheduled,,,,1,0,false,true
+2026020765,2027-01-16,2027-01-17T00:00:00Z,2,COL,WSH,Capital One Arena,false,scheduled,,,,1,1,false,false
+2026020766,2027-01-16,2027-01-17T00:00:00Z,2,DET,CHI,United Center,false,scheduled,,,,2,1,false,false
+2026020767,2027-01-16,2027-01-17T00:00:00Z,2,MIN,STL,Enterprise Center,false,scheduled,,,,1,1,false,false
+2026020768,2027-01-16,2027-01-17T00:00:00Z,2,ANA,WPG,Canada Life Centre,false,scheduled,,,,1,1,false,false
+2026020769,2027-01-16,2027-01-17T03:00:00Z,2,LAK,CGY,Scotiabank Saddledome,false,scheduled,,,,0,1,true,false
+2026020770,2027-01-16,2027-01-17T03:00:00Z,2,CBJ,VAN,Rogers Arena,false,scheduled,,,,0,1,true,false
+2026020771,2027-01-16,2027-01-17T03:00:00Z,2,SJS,SEA,Climate Pledge Arena,false,scheduled,,,,1,1,false,false
+2026020772,2027-01-17,2027-01-17T22:00:00Z,2,MIN,DET,Little Caesars Arena,false,scheduled,,,,0,0,true,true
+2026020773,2027-01-17,2027-01-17T23:00:00Z,2,DAL,NYR,Madison Square Garden,false,scheduled,,,,1,0,false,true
+2026020774,2027-01-17,2027-01-17T23:00:00Z,2,VGK,CAR,Lenovo Center,false,scheduled,,,,0,1,true,false
+2026020775,2027-01-17,2027-01-18T00:00:00Z,2,WPG,EDM,Rogers Place,false,scheduled,,,,0,1,true,false
+2026020777,2027-01-18,2027-01-18T18:30:00Z,2,TBL,BOS,TD Garden,false,scheduled,,,,1,1,false,false
+2026020776,2027-01-18,2027-01-18T19:00:00Z,2,MTL,BUF,KeyBank Center,false,scheduled,,,,1,1,false,false
+2026020778,2027-01-18,2027-01-18T20:00:00Z,2,NSH,NYI,UBS Arena,false,scheduled,,,,1,1,false,false
+2026020779,2027-01-18,2027-01-18T20:00:00Z,2,VAN,COL,Ball Arena,false,scheduled,,,,1,1,false,false
+2026020780,2027-01-18,2027-01-18T21:00:00Z,2,WSH,PIT,PPG Paints Arena,false,scheduled,,,,1,1,false,false
+2026020781,2027-01-18,2027-01-18T21:00:00Z,2,UTA,SJS,SAP Center at San Jose,false,scheduled,,,,2,1,false,false
+2026020782,2027-01-18,2027-01-18T21:00:00Z,2,CBJ,SEA,Climate Pledge Arena,false,scheduled,,,,1,1,false,false
+2026020783,2027-01-18,2027-01-19T00:30:00Z,2,STL,TOR,Scotiabank Arena,false,scheduled,,,,1,1,false,false
+2026020784,2027-01-18,2027-01-19T00:30:00Z,2,OTT,FLA,Amerant Bank Arena,false,scheduled,,,,1,1,false,false
+2026020785,2027-01-18,2027-01-19T01:30:00Z,2,CGY,CHI,United Center,false,scheduled,,,,1,1,false,false
+2026020786,2027-01-19,2027-01-20T00:00:00Z,2,ANA,DET,Little Caesars Arena,false,scheduled,,,,2,1,false,false
+2026020787,2027-01-19,2027-01-20T00:00:00Z,2,DAL,NJD,Prudential Center,false,scheduled,,,,1,2,false,false
+2026020788,2027-01-19,2027-01-20T00:00:00Z,2,PHI,NYR,Madison Square Garden,false,scheduled,,,,2,1,false,false
+2026020789,2027-01-19,2027-01-20T00:00:00Z,2,MTL,WSH,Capital One Arena,false,scheduled,,,,0,0,true,true
+2026020790,2027-01-19,2027-01-20T00:30:00Z,2,MIN,WPG,Canada Life Centre,false,scheduled,,,,1,1,false,false
+2026020791,2027-01-19,2027-01-20T03:00:00Z,2,SEA,LAK,Crypto.com Arena,false,scheduled,,,,0,2,true,false
+2026020792,2027-01-20,2027-01-20T19:00:00Z,2,VAN,NSH,Bridgestone Arena,false,scheduled,,,,1,1,false,false
+2026020793,2027-01-20,2027-01-21T00:00:00Z,2,BUF,NYI,UBS Arena,false,scheduled,,,,1,1,false,false
+2026020794,2027-01-20,2027-01-21T00:30:00Z,2,TOR,OTT,Canadian Tire Centre,false,scheduled,,,,1,1,false,false
+2026020796,2027-01-20,2027-01-21T00:30:00Z,2,DAL,CHI,United Center,false,scheduled,,,,0,1,true,false
+2026020795,2027-01-20,2027-01-21T02:00:00Z,2,BOS,COL,Ball Arena,false,scheduled,,,,1,1,false,false
+2026020797,2027-01-20,2027-01-21T03:00:00Z,2,EDM,VGK,T-Mobile Arena,false,scheduled,,,,2,2,false,false
+2026020798,2027-01-21,2027-01-22T00:00:00Z,2,SEA,BUF,KeyBank Center,false,scheduled,,,,1,0,false,true
+2026020799,2027-01-21,2027-01-22T00:00:00Z,2,STL,MTL,Centre Bell,false,scheduled,,,,2,1,false,false
+2026020800,2027-01-21,2027-01-22T00:00:00Z,2,CAR,FLA,Amerant Bank Arena,false,scheduled,,,,3,2,false,false
+2026020801,2027-01-21,2027-01-22T00:00:00Z,2,TBL,NJD,Prudential Center,false,scheduled,,,,2,1,false,false
+2026020802,2027-01-21,2027-01-22T00:00:00Z,2,NSH,PHI,Xfinity Mobile Arena,false,scheduled,,,,0,1,true,false
+2026020803,2027-01-21,2027-01-22T00:00:00Z,2,ANA,PIT,PPG Paints Arena,false,scheduled,,,,1,2,false,false
+2026020804,2027-01-21,2027-01-22T00:00:00Z,2,CGY,CBJ,Nationwide Arena,false,scheduled,,,,2,2,false,false
+2026020805,2027-01-21,2027-01-22T00:00:00Z,2,NYR,WPG,Canada Life Centre,false,scheduled,,,,1,1,false,false
+2026020806,2027-01-21,2027-01-22T02:00:00Z,2,DET,MIN,Grand Casino Arena,false,scheduled,,,,1,1,false,false
+2026020807,2027-01-21,2027-01-22T03:00:00Z,2,EDM,LAK,Crypto.com Arena,false,scheduled,,,,0,1,true,false
+2026020808,2027-01-22,2027-01-23T00:00:00Z,2,NYI,WSH,Capital One Arena,false,scheduled,,,,1,2,false,false
+2026020809,2027-01-22,2027-01-23T01:00:00Z,2,VAN,CHI,United Center,false,scheduled,,,,1,1,false,false
+2026020810,2027-01-22,2027-01-23T01:00:00Z,2,COL,DAL,American Airlines Center,false,scheduled,,,,1,1,false,false
+2026020811,2027-01-22,2027-01-23T03:00:00Z,2,BOS,VGK,T-Mobile Arena,false,scheduled,,,,1,1,false,false
+2026020812,2027-01-23,2027-01-23T17:30:00Z,2,TBL,DET,Little Caesars Arena,false,scheduled,,,,1,1,false,false
+2026020813,2027-01-23,2027-01-23T20:30:00Z,2,CBJ,OTT,Canadian Tire Centre,false,scheduled,,,,1,2,false,false
+2026020814,2027-01-23,2027-01-23T22:00:00Z,2,LAK,NSH,Bridgestone Arena,false,scheduled,,,,1,1,false,false
+2026020815,2027-01-23,2027-01-24T00:00:00Z,2,CGY,MTL,Centre Bell,false,scheduled,,,,1,1,false,false
+2026020816,2027-01-23,2027-01-24T00:00:00Z,2,VAN,PIT,PPG Paints Arena,false,scheduled,,,,0,1,true,false
+2026020817,2027-01-23,2027-01-24T00:00:00Z,2,ANA,CAR,Lenovo Center,false,scheduled,,,,1,1,false,false
+2026020818,2027-01-23,2027-01-24T00:00:00Z,2,TOR,STL,Enterprise Center,false,scheduled,,,,2,1,false,false
+2026020819,2027-01-23,2027-01-24T00:30:00Z,2,SEA,NYI,UBS Arena,false,scheduled,,,,1,0,false,true
+2026020820,2027-01-23,2027-01-24T00:30:00Z,2,NJD,PHI,Xfinity Mobile Arena,false,scheduled,,,,1,1,false,false
+2026020821,2027-01-23,2027-01-24T01:00:00Z,2,NYR,MIN,Grand Casino Arena,false,scheduled,,,,1,1,false,false
+2026020822,2027-01-23,2027-01-24T02:00:00Z,2,BOS,UTA,Delta Center,false,scheduled,,,,0,4,true,false
+2026020823,2027-01-23,2027-01-24T03:00:00Z,2,EDM,SJS,SAP Center at San Jose,false,scheduled,,,,1,4,false,false
+2026020824,2027-01-24,2027-01-24T20:00:00Z,2,BUF,WPG,Canada Life Centre,false,scheduled,,,,2,2,false,false
+2026020825,2027-01-24,2027-01-24T22:00:00Z,2,ANA,CBJ,Nationwide Arena,false,scheduled,,,,0,0,true,true
+2026020826,2027-01-24,2027-01-24T22:00:00Z,2,DAL,COL,Ball Arena,false,scheduled,,,,1,1,false,false
+2026020827,2027-01-24,2027-01-24T23:00:00Z,2,LAK,FLA,Amerant Bank Arena,false,scheduled,,,,0,2,true,false
+2026020828,2027-01-24,2027-01-25T00:00:00Z,2,WSH,NJD,Prudential Center,false,scheduled,,,,1,0,false,true
+2026020829,2027-01-24,2027-01-25T00:00:00Z,2,VGK,CHI,United Center,false,scheduled,,,,1,1,false,false
+2026020830,2027-01-25,2027-01-26T00:00:00Z,2,PIT,DET,Little Caesars Arena,false,scheduled,,,,1,1,false,false
+2026020831,2027-01-25,2027-01-26T00:00:00Z,2,SEA,NYR,Madison Square Garden,false,scheduled,,,,1,1,false,false
+2026020832,2027-01-25,2027-01-26T00:30:00Z,2,CAR,OTT,Canadian Tire Centre,false,scheduled,,,,1,1,false,false
+2026020833,2027-01-25,2027-01-26T02:00:00Z,2,MIN,UTA,Delta Center,false,scheduled,,,,1,1,false,false
+2026020834,2027-01-26,2027-01-27T00:00:00Z,2,CBJ,BOS,TD Garden,false,scheduled,,,,1,2,false,false
+2026020835,2027-01-26,2027-01-27T00:00:00Z,2,CGY,TOR,Scotiabank Arena,false,scheduled,,,,2,2,false,false
+2026020836,2027-01-26,2027-01-27T00:00:00Z,2,CAR,MTL,Centre Bell,false,scheduled,,,,0,2,true,false
+2026020837,2027-01-26,2027-01-27T00:00:00Z,2,LAK,TBL,Benchmark International Arena,false,scheduled,,,,1,2,false,false
+2026020838,2027-01-26,2027-01-27T00:00:00Z,2,SEA,NJD,Prudential Center,false,scheduled,,,,0,1,true,false
+2026020839,2027-01-26,2027-01-27T00:00:00Z,2,FLA,PHI,Xfinity Mobile Arena,false,scheduled,,,,1,2,false,false
+2026020840,2027-01-26,2027-01-27T00:00:00Z,2,NYI,PIT,PPG Paints Arena,false,scheduled,,,,2,0,false,true
+2026020841,2027-01-26,2027-01-27T01:00:00Z,2,CHI,STL,Enterprise Center,false,scheduled,,,,1,2,false,false
+2026020842,2027-01-26,2027-01-27T01:00:00Z,2,VGK,NSH,Bridgestone Arena,false,scheduled,,,,1,2,false,false
+2026020843,2027-01-26,2027-01-27T01:00:00Z,2,ANA,DAL,American Airlines Center,false,scheduled,,,,1,1,false,false
+2026020844,2027-01-26,2027-01-27T01:00:00Z,2,VAN,MIN,Grand Casino Arena,false,scheduled,,,,2,0,false,true
+2026020845,2027-01-26,2027-01-27T02:00:00Z,2,EDM,COL,Ball Arena,false,scheduled,,,,2,1,false,false
+2026020846,2027-01-27,2027-01-28T00:30:00Z,2,TOR,DET,Little Caesars Arena,false,scheduled,,,,0,1,true,false
+2026020847,2027-01-27,2027-01-28T00:30:00Z,2,FLA,NYR,Madison Square Garden,false,scheduled,,,,0,1,true,false
+2026020848,2027-01-27,2027-01-28T02:00:00Z,2,BUF,UTA,Delta Center,false,scheduled,,,,2,1,false,false
+2026020851,2027-01-28,2027-01-28T23:30:00Z,2,NYI,CAR,Lenovo Center,false,scheduled,,,,1,1,false,false
+2026020849,2027-01-28,2027-01-29T00:00:00Z,2,BOS,OTT,Canadian Tire Centre,false,scheduled,,,,1,2,false,false
+2026020852,2027-01-28,2027-01-29T00:00:00Z,2,WPG,CBJ,Nationwide Arena,false,scheduled,,,,3,1,false,false
+2026020850,2027-01-28,2027-01-29T00:30:00Z,2,LAK,PHI,Xfinity Mobile Arena,false,scheduled,,,,1,1,false,false
+2026020853,2027-01-28,2027-01-29T01:00:00Z,2,COL,STL,Enterprise Center,false,scheduled,,,,1,1,false,false
+2026020854,2027-01-28,2027-01-29T01:00:00Z,2,VAN,DAL,American Airlines Center,false,scheduled,,,,1,1,false,false
+2026020855,2027-01-28,2027-01-29T01:00:00Z,2,MTL,CGY,Scotiabank Saddledome,false,scheduled,,,,1,1,false,false
+2026020857,2027-01-28,2027-01-29T01:00:00Z,2,SEA,MIN,Grand Casino Arena,false,scheduled,,,,1,1,false,false
+2026020856,2027-01-28,2027-01-29T02:00:00Z,2,NJD,EDM,Rogers Place,false,scheduled,,,,1,1,false,false
+2026020858,2027-01-28,2027-01-29T03:00:00Z,2,BUF,VGK,T-Mobile Arena,false,scheduled,,,,0,1,true,false
+2026020859,2027-01-28,2027-01-29T03:00:00Z,2,CHI,ANA,Honda Center,false,scheduled,,,,1,1,false,false
+2026020860,2027-01-28,2027-01-29T03:00:00Z,2,NSH,SJS,SAP Center at San Jose,false,scheduled,,,,1,4,false,false
+2026020861,2027-01-29,2027-01-30T00:00:00Z,2,FLA,DET,Little Caesars Arena,false,scheduled,,,,1,1,false,false
+2026020862,2027-01-29,2027-01-30T00:00:00Z,2,NYR,PIT,PPG Paints Arena,false,scheduled,,,,1,2,false,false
+2026020863,2027-01-29,2027-01-30T02:00:00Z,2,WSH,UTA,Delta Center,false,scheduled,,,,4,1,false,false
+2026020864,2027-01-30,2027-01-30T18:00:00Z,2,WPG,PHI,Xfinity Mobile Arena,false,scheduled,,,,1,1,false,false
+2026020865,2027-01-30,2027-01-30T20:30:00Z,2,VAN,STL,Enterprise Center,false,scheduled,,,,1,1,false,false
+2026020866,2027-01-30,2027-01-30T20:30:00Z,2,NJD,CGY,Scotiabank Saddledome,false,scheduled,,,,1,1,false,false
+2026020867,2027-01-30,2027-01-30T21:00:00Z,2,CHI,SJS,SAP Center at San Jose,false,scheduled,,,,1,1,false,false
+2026020868,2027-01-30,2027-01-30T22:00:00Z,2,BUF,COL,Ball Arena,false,scheduled,,,,1,1,false,false
+2026020869,2027-01-30,2027-01-31T00:00:00Z,2,TOR,BOS,TD Garden,false,scheduled,,,,2,1,false,false
+2026020870,2027-01-30,2027-01-31T00:00:00Z,2,NYR,OTT,Canadian Tire Centre,false,scheduled,,,,0,1,true,false
+2026020871,2027-01-30,2027-01-31T00:00:00Z,2,NYI,TBL,Benchmark International Arena,false,scheduled,,,,1,3,false,false
+2026020872,2027-01-30,2027-01-31T00:00:00Z,2,LAK,CAR,Lenovo Center,false,scheduled,,,,1,1,false,false
+2026020873,2027-01-30,2027-01-31T00:00:00Z,2,DET,CBJ,Nationwide Arena,false,scheduled,,,,0,1,true,false
+2026020874,2027-01-30,2027-01-31T00:00:00Z,2,MTL,EDM,Rogers Place,false,scheduled,,,,1,1,false,false
+2026020875,2027-01-30,2027-01-31T02:00:00Z,2,DAL,MIN,Grand Casino Arena,false,scheduled,,,,1,1,false,false
+2026020876,2027-01-30,2027-01-31T03:00:00Z,2,WSH,VGK,T-Mobile Arena,false,scheduled,,,,0,1,true,false
+2026020877,2027-01-30,2027-01-31T03:00:00Z,2,NSH,ANA,Honda Center,false,scheduled,,,,1,1,false,false
+2026020878,2027-01-31,2027-01-31T17:00:00Z,2,PHI,PIT,PPG Paints Arena,false,scheduled,,,,0,1,true,false
+2026020879,2027-01-31,2027-01-31T21:00:00Z,2,NJD,SEA,Climate Pledge Arena,false,scheduled,,,,0,2,true,false
+2026020880,2027-01-31,2027-02-01T01:00:00Z,2,NSH,UTA,Delta Center,false,scheduled,,,,0,1,true,false
+2026020881,2027-02-01,2027-02-01T19:00:00Z,2,NYI,FLA,Amerant Bank Arena,false,scheduled,,,,1,2,false,false
+2026020882,2027-02-01,2027-02-02T00:30:00Z,2,VGK,CGY,Scotiabank Saddledome,false,scheduled,,,,1,1,false,false
+2026020883,2027-02-01,2027-02-02T01:30:00Z,2,MTL,VAN,Rogers Arena,false,scheduled,,,,1,1,false,false
+2026020884,2027-02-02,2027-02-02T23:00:00Z,2,WPG,WSH,Capital One Arena,false,scheduled,,,,2,2,false,false
+2026020885,2027-02-02,2027-02-03T00:00:00Z,2,TBL,PIT,PPG Paints Arena,false,scheduled,,,,2,1,false,false
+2026020886,2027-02-02,2027-02-03T02:00:00Z,2,NSH,UTA,Delta Center,false,scheduled,,,,1,1,false,false
+2026020887,2027-02-03,2027-02-04T00:00:00Z,2,NYI,BUF,KeyBank Center,false,scheduled,,,,1,3,false,false
+2026020888,2027-02-03,2027-02-04T00:00:00Z,2,WSH,FLA,Amerant Bank Arena,false,scheduled,,,,0,1,true,false
+2026020889,2027-02-03,2027-02-04T00:30:00Z,2,WPG,NYR,Madison Square Garden,false,scheduled,,,,0,3,true,false
+2026020890,2027-02-03,2027-02-04T00:30:00Z,2,TBL,PHI,Xfinity Mobile Arena,false,scheduled,,,,0,2,true,false
+2026020891,2027-02-03,2027-02-04T02:00:00Z,2,UTA,CGY,Scotiabank Saddledome,false,scheduled,,,,0,1,true,false
+2026020892,2027-02-03,2027-02-04T02:00:00Z,2,VGK,EDM,Rogers Place,false,scheduled,,,,1,3,false,false
+2026020893,2027-02-03,2027-02-04T02:00:00Z,2,NJD,VAN,Rogers Arena,false,scheduled,,,,2,1,false,false
+2026020894,2027-02-03,2027-02-04T02:40:00Z,2,MTL,SEA,Climate Pledge Arena,false,scheduled,,,,1,2,false,false
+2026020895,2027-02-08,2027-02-09T00:30:00Z,2,CBJ,TOR,Scotiabank Arena,false,scheduled,,,,8,8,false,false
+2026020896,2027-02-08,2027-02-09T01:00:00Z,2,LAK,DAL,American Airlines Center,false,scheduled,,,,8,8,false,false
+2026020897,2027-02-09,2027-02-10T00:00:00Z,2,CBJ,OTT,Canadian Tire Centre,false,scheduled,,,,0,9,true,false
+2026020898,2027-02-09,2027-02-10T00:30:00Z,2,COL,CAR,Lenovo Center,false,scheduled,,,,9,9,false,false
+2026020899,2027-02-09,2027-02-10T01:00:00Z,2,LAK,STL,Enterprise Center,false,scheduled,,,,0,9,true,false
+2026020900,2027-02-09,2027-02-10T03:00:00Z,2,DET,ANA,Honda Center,false,scheduled,,,,9,9,false,false
+2026020901,2027-02-10,2027-02-11T00:30:00Z,2,BOS,TOR,Scotiabank Arena,false,scheduled,,,,10,1,false,false
+2026020902,2027-02-10,2027-02-11T03:00:00Z,2,CHI,SJS,SAP Center at San Jose,false,scheduled,,,,10,10,false,false
+2026020903,2027-02-11,2027-02-12T00:00:00Z,2,OTT,CBJ,Nationwide Arena,false,scheduled,,,,1,1,false,false
+2026020904,2027-02-11,2027-02-12T00:30:00Z,2,MIN,CAR,Lenovo Center,false,scheduled,,,,11,1,false,false
+2026020905,2027-02-11,2027-02-12T03:00:00Z,2,CHI,ANA,Honda Center,false,scheduled,,,,0,1,true,false
+2026020906,2027-02-11,2027-02-12T03:00:00Z,2,DET,LAK,Crypto.com Arena,false,scheduled,,,,1,1,false,false
+2026020907,2027-02-12,2027-02-13T00:00:00Z,2,DAL,TBL,Benchmark International Arena,false,scheduled,,,,3,8,false,false
+2026020908,2027-02-12,2027-02-13T00:00:00Z,2,COL,FLA,Amerant Bank Arena,false,scheduled,,,,2,8,false,false
+2026020909,2027-02-12,2027-02-13T00:00:00Z,2,NYI,NYR,Madison Square Garden,false,scheduled,,,,8,8,false,false
+2026020910,2027-02-12,2027-02-13T01:00:00Z,2,STL,EDM,Rogers Place,false,scheduled,,,,2,8,false,false
+2026020911,2027-02-12,2027-02-13T02:00:00Z,2,CGY,UTA,Delta Center,false,scheduled,,,,8,8,false,false
+2026020912,2027-02-13,2027-02-13T18:00:00Z,2,WSH,MTL,Centre Bell,false,scheduled,,,,9,9,false,false
+2026020913,2027-02-13,2027-02-13T18:00:00Z,2,ANA,NSH,Bridgestone Arena,false,scheduled,,,,1,10,false,false
+2026020914,2027-02-13,2027-02-13T21:00:00Z,2,DET,SJS,SAP Center at San Jose,false,scheduled,,,,1,2,false,false
+2026020915,2027-02-13,2027-02-13T23:00:00Z,2,DAL,FLA,Amerant Bank Arena,false,scheduled,,,,0,0,true,true
+2026020916,2027-02-13,2027-02-13T23:00:00Z,2,CHI,LAK,Crypto.com Arena,false,scheduled,,,,1,1,false,false
+2026020917,2027-02-13,2027-02-14T00:00:00Z,2,CBJ,BOS,TD Garden,false,scheduled,,,,1,2,false,false
+2026020918,2027-02-13,2027-02-14T00:00:00Z,2,TOR,OTT,Canadian Tire Centre,false,scheduled,,,,2,1,false,false
+2026020919,2027-02-13,2027-02-14T00:00:00Z,2,COL,TBL,Benchmark International Arena,false,scheduled,,,,0,0,true,true
+2026020920,2027-02-13,2027-02-14T00:00:00Z,2,MIN,NYI,UBS Arena,false,scheduled,,,,1,0,false,true
+2026020921,2027-02-13,2027-02-14T00:00:00Z,2,BUF,CAR,Lenovo Center,false,scheduled,,,,9,1,false,false
+2026020922,2027-02-13,2027-02-14T00:00:00Z,2,PIT,EDM,Rogers Place,false,scheduled,,,,10,0,false,true
+2026020923,2027-02-13,2027-02-14T00:30:00Z,2,NJD,PHI,Xfinity Mobile Arena,false,scheduled,,,,9,9,false,false
+2026020924,2027-02-13,2027-02-14T03:00:00Z,2,WPG,VAN,Rogers Arena,false,scheduled,,,,9,9,false,false
+2026020925,2027-02-13,2027-02-14T03:00:00Z,2,CGY,VGK,T-Mobile Arena,false,scheduled,,,,0,9,true,false
+2026020926,2027-02-13,2027-02-14T03:00:00Z,2,STL,SEA,Climate Pledge Arena,false,scheduled,,,,0,9,true,false
+2026020927,2027-02-14,2027-02-14T18:00:00Z,2,NYR,MTL,Centre Bell,false,scheduled,,,,1,0,false,true
+2026020928,2027-02-14,2027-02-14T18:00:00Z,2,UTA,WSH,Capital One Arena,false,scheduled,,,,1,0,false,true
+2026020929,2027-02-15,2027-02-15T19:00:00Z,2,ANA,BOS,TD Garden,false,scheduled,,,,1,1,false,false
+2026020930,2027-02-15,2027-02-15T20:00:00Z,2,UTA,NYI,UBS Arena,false,scheduled,,,,0,1,true,false
+2026020932,2027-02-15,2027-02-15T20:00:00Z,2,CBJ,COL,Ball Arena,false,scheduled,,,,1,1,false,false
+2026020933,2027-02-15,2027-02-15T21:00:00Z,2,PIT,SEA,Climate Pledge Arena,false,scheduled,,,,1,1,false,false
+2026020931,2027-02-15,2027-02-15T23:00:00Z,2,BUF,NYR,Madison Square Garden,false,scheduled,,,,1,0,false,true
+2026020934,2027-02-15,2027-02-16T00:30:00Z,2,OTT,MIN,Grand Casino Arena,false,scheduled,,,,1,1,false,false
+2026020935,2027-02-15,2027-02-16T00:30:00Z,2,WPG,SJS,SAP Center at San Jose,false,scheduled,,,,1,1,false,false
+2026020936,2027-02-15,2027-02-16T01:00:00Z,2,PHI,STL,Enterprise Center,false,scheduled,,,,1,1,false,false
+2026020937,2027-02-15,2027-02-16T03:00:00Z,2,DET,VGK,T-Mobile Arena,false,scheduled,,,,1,1,false,false
+2026020938,2027-02-15,2027-02-16T03:00:00Z,2,CGY,LAK,Crypto.com Arena,false,scheduled,,,,1,1,false,false
+2026020939,2027-02-16,2027-02-17T00:00:00Z,2,CAR,TOR,Scotiabank Arena,false,scheduled,,,,2,2,false,false
+2026020941,2027-02-16,2027-02-17T00:00:00Z,2,ANA,WSH,Capital One Arena,false,scheduled,,,,0,1,true,false
+2026020940,2027-02-16,2027-02-17T00:30:00Z,2,FLA,TBL,Benchmark International Arena,false,scheduled,,,,2,2,false,false
+2026020942,2027-02-16,2027-02-17T01:00:00Z,2,NJD,NSH,Bridgestone Arena,false,scheduled,,,,2,2,false,false
+2026020943,2027-02-16,2027-02-17T01:00:00Z,2,MIN,DAL,American Airlines Center,false,scheduled,,,,0,2,true,false
+2026020944,2027-02-16,2027-02-17T02:00:00Z,2,PIT,VAN,Rogers Arena,false,scheduled,,,,0,2,true,false
+2026020945,2027-02-17,2027-02-18T00:30:00Z,2,STL,CHI,United Center,false,scheduled,,,,1,3,false,false
+2026020946,2027-02-17,2027-02-18T00:30:00Z,2,LAK,WPG,Canada Life Centre,false,scheduled,,,,1,1,false,false
+2026020947,2027-02-17,2027-02-18T02:00:00Z,2,CBJ,UTA,Delta Center,false,scheduled,,,,1,1,false,false
+2026020948,2027-02-17,2027-02-18T02:00:00Z,2,BOS,CGY,Scotiabank Saddledome,false,scheduled,,,,1,1,false,false
+2026020949,2027-02-17,2027-02-18T02:00:00Z,2,COL,EDM,Rogers Place,false,scheduled,,,,1,3,false,false
+2026020950,2027-02-17,2027-02-18T02:40:00Z,2,OTT,SEA,Climate Pledge Arena,false,scheduled,,,,1,1,false,false
+2026020951,2027-02-18,2027-02-19T00:00:00Z,2,CAR,BUF,KeyBank Center,false,scheduled,,,,1,2,false,false
+2026020952,2027-02-18,2027-02-19T00:00:00Z,2,MTL,DET,Little Caesars Arena,false,scheduled,,,,3,2,false,false
+2026020953,2027-02-18,2027-02-19T00:00:00Z,2,ANA,TBL,Benchmark International Arena,false,scheduled,,,,1,1,false,false
+2026020954,2027-02-18,2027-02-19T00:00:00Z,2,NJD,FLA,Amerant Bank Arena,false,scheduled,,,,1,1,false,false
+2026020955,2027-02-18,2027-02-19T00:00:00Z,2,NYR,NYI,UBS Arena,false,scheduled,,,,2,2,false,false
+2026020956,2027-02-18,2027-02-19T01:00:00Z,2,TOR,NSH,Bridgestone Arena,false,scheduled,,,,1,1,false,false
+2026020958,2027-02-18,2027-02-19T01:00:00Z,2,LAK,MIN,Grand Casino Arena,false,scheduled,,,,0,1,true,false
+2026020957,2027-02-18,2027-02-19T02:00:00Z,2,PHI,DAL,American Airlines Center,false,scheduled,,,,2,1,false,false
+2026020959,2027-02-18,2027-02-19T02:00:00Z,2,OTT,VAN,Rogers Arena,false,scheduled,,,,0,1,true,false
+2026020960,2027-02-18,2027-02-19T03:00:00Z,2,CBJ,VGK,T-Mobile Arena,false,scheduled,,,,0,2,true,false
+2026020961,2027-02-19,2027-02-20T00:00:00Z,2,SJS,WSH,Capital One Arena,false,scheduled,,,,3,2,false,false
+2026020962,2027-02-19,2027-02-20T00:00:00Z,2,DET,CAR,Lenovo Center,false,scheduled,,,,0,0,true,true
+2026020963,2027-02-19,2027-02-20T00:00:00Z,2,STL,WPG,Canada Life Centre,false,scheduled,,,,1,1,false,false
+2026020964,2027-02-19,2027-02-20T01:00:00Z,2,PIT,CGY,Scotiabank Saddledome,false,scheduled,,,,2,1,false,false
+2026020965,2027-02-19,2027-02-20T01:00:00Z,2,BOS,EDM,Rogers Place,false,scheduled,,,,1,1,false,false
+2026020966,2027-02-19,2027-02-20T02:00:00Z,2,SEA,UTA,Delta Center,false,scheduled,,,,1,1,false,false
+2026020967,2027-02-20,2027-02-20T17:30:00Z,2,NYR,PHI,Xfinity Mobile Arena,false,scheduled,,,,1,1,false,false
+2026020968,2027-02-20,2027-02-20T18:30:00Z,2,BUF,NJD,Prudential Center,false,scheduled,,,,1,1,false,false
+2026020969,2027-02-20,2027-02-20T20:00:00Z,2,MIN,CHI,United Center,false,scheduled,,,,1,2,false,false
+2026020970,2027-02-20,2027-02-20T22:00:00Z,2,ANA,FLA,Amerant Bank Arena,false,scheduled,,,,1,1,false,false
+2026020971,2027-02-20,2027-02-20T22:00:00Z,2,NSH,CBJ,Nationwide Arena,false,scheduled,,,,1,1,false,false
+2026020972,2027-02-20,2027-02-21T00:00:00Z,2,NYI,MTL,Centre Bell,false,scheduled,,,,1,1,false,false
+2026020973,2027-02-20,2027-02-21T00:00:00Z,2,TOR,TBL,Benchmark International Arena,false,scheduled,,,,1,1,false,false
+2026020974,2027-02-20,2027-02-21T01:00:00Z,2,VGK,DAL,AT&T Stadium,true,scheduled,,,,1,1,false,false
+2026020975,2027-02-20,2027-02-21T03:00:00Z,2,COL,VAN,Rogers Arena,false,scheduled,,,,2,1,false,false
+2026020976,2027-02-20,2027-02-21T03:30:00Z,2,SEA,LAK,Crypto.com Arena,false,scheduled,,,,0,1,true,false
+2026020977,2027-02-21,2027-02-21T18:00:00Z,2,NYR,CAR,Lenovo Center,false,scheduled,,,,0,1,true,false
+2026020978,2027-02-21,2027-02-21T20:30:00Z,2,BUF,DET,Little Caesars Arena,false,scheduled,,,,0,1,true,false
+2026020983,2027-02-21,2027-02-21T22:00:00Z,2,PIT,WPG,Canada Life Centre,false,scheduled,,,,1,1,false,false
+2026020979,2027-02-21,2027-02-21T23:00:00Z,2,NJD,CHI,United Center,false,scheduled,,,,0,0,true,true
+2026020980,2027-02-21,2027-02-21T23:00:00Z,2,SJS,FLA,Amerant Bank Arena,false,scheduled,,,,1,0,false,true
+2026020981,2027-02-21,2027-02-21T23:00:00Z,2,NSH,WSH,Capital One Arena,false,scheduled,,,,0,1,true,false
+2026020982,2027-02-21,2027-02-21T23:00:00Z,2,UTA,STL,Enterprise Center,false,scheduled,,,,1,1,false,false
+2026020984,2027-02-21,2027-02-22T00:00:00Z,2,OTT,CGY,Scotiabank Saddledome,false,scheduled,,,,2,1,false,false
+2026020985,2027-02-21,2027-02-22T01:00:00Z,2,BOS,VAN,Rogers Arena,false,scheduled,,,,1,0,false,true
+2026020986,2027-02-22,2027-02-22T19:00:00Z,2,MTL,PHI,Xfinity Mobile Arena,false,scheduled,,,,1,1,false,false
+2026020987,2027-02-22,2027-02-23T00:00:00Z,2,NYI,CBJ,Nationwide Arena,false,scheduled,,,,1,1,false,false
+2026020988,2027-02-22,2027-02-23T00:30:00Z,2,OTT,EDM,Rogers Place,false,scheduled,,,,0,2,true,false
+2026020989,2027-02-22,2027-02-23T02:00:00Z,2,VGK,COL,Ball Arena,false,scheduled,,,,1,1,false,false
+2026020990,2027-02-22,2027-02-23T02:40:00Z,2,BOS,SEA,Climate Pledge Arena,false,scheduled,,,,0,1,true,false
+2026020991,2027-02-23,2027-02-24T00:00:00Z,2,DET,TOR,Scotiabank Arena,false,scheduled,,,,1,2,false,false
+2026020992,2027-02-23,2027-02-24T00:00:00Z,2,SJS,TBL,Benchmark International Arena,false,scheduled,,,,1,2,false,false
+2026020994,2027-02-23,2027-02-24T00:00:00Z,2,NYR,WSH,Capital One Arena,false,scheduled,,,,1,1,false,false
+2026020993,2027-02-23,2027-02-24T00:30:00Z,2,CAR,NJD,Prudential Center,false,scheduled,,,,1,1,false,false
+2026020995,2027-02-23,2027-02-24T01:00:00Z,2,NYI,CHI,United Center,false,scheduled,,,,0,1,true,false
+2026020996,2027-02-23,2027-02-24T01:00:00Z,2,WPG,NSH,Bridgestone Arena,false,scheduled,,,,1,1,false,false
+2026020997,2027-02-23,2027-02-24T01:00:00Z,2,VAN,DAL,American Airlines Center,false,scheduled,,,,1,2,false,false
+2026020998,2027-02-23,2027-02-24T01:00:00Z,2,PIT,MIN,Grand Casino Arena,false,scheduled,,,,1,2,false,false
+2026020999,2027-02-24,2027-02-25T00:00:00Z,2,BUF,PHI,Xfinity Mobile Arena,false,scheduled,,,,2,1,false,false
+2026021000,2027-02-24,2027-02-25T01:00:00Z,2,CGY,UTA,Delta Center,false,scheduled,,,,2,2,false,false
+2026021001,2027-02-24,2027-02-25T02:30:00Z,2,FLA,VGK,T-Mobile Arena,false,scheduled,,,,2,1,false,false
+2026021002,2027-02-24,2027-02-25T03:00:00Z,2,SEA,ANA,Honda Center,false,scheduled,,,,1,3,false,false
+2026021003,2027-02-24,2027-02-25T03:00:00Z,2,MTL,LAK,Crypto.com Arena,false,scheduled,,,,1,3,false,false
+2026021004,2027-02-25,2027-02-26T00:00:00Z,2,DET,OTT,Canadian Tire Centre,false,scheduled,,,,1,2,false,false
+2026021005,2027-02-25,2027-02-26T00:00:00Z,2,TOR,PIT,PPG Paints Arena,false,scheduled,,,,1,1,false,false
+2026021006,2027-02-25,2027-02-26T00:00:00Z,2,SJS,CAR,Lenovo Center,false,scheduled,,,,1,1,false,false
+2026021007,2027-02-25,2027-02-26T01:00:00Z,2,WSH,BOS,TD Garden,false,scheduled,,,,1,2,false,false
+2026021008,2027-02-25,2027-02-26T01:00:00Z,2,VAN,STL,Enterprise Center,false,scheduled,,,,1,3,false,false
+2026021009,2027-02-25,2027-02-26T01:00:00Z,2,EDM,NSH,Bridgestone Arena,false,scheduled,,,,2,1,false,false
+2026021010,2027-02-25,2027-02-26T01:00:00Z,2,TBL,DAL,American Airlines Center,false,scheduled,,,,1,1,false,false
+2026021011,2027-02-25,2027-02-26T02:00:00Z,2,WPG,COL,Ball Arena,false,scheduled,,,,1,2,false,false
+2026021013,2027-02-26,2027-02-27T00:00:00Z,2,PHI,NYI,UBS Arena,false,scheduled,,,,1,2,false,false
+2026021014,2027-02-26,2027-02-27T00:00:00Z,2,WSH,NYR,Madison Square Garden,false,scheduled,,,,0,2,true,false
+2026021015,2027-02-26,2027-02-27T00:00:00Z,2,NJD,CBJ,Nationwide Arena,false,scheduled,,,,2,3,false,false
+2026021012,2027-02-26,2027-02-27T00:30:00Z,2,OTT,BUF,KeyBank Center,false,scheduled,,,,0,1,true,false
+2026021016,2027-02-26,2027-02-27T01:00:00Z,2,LAK,CHI,United Center,false,scheduled,,,,1,2,false,false
+2026021017,2027-02-26,2027-02-27T02:00:00Z,2,FLA,UTA,Delta Center,false,scheduled,,,,1,1,false,false
+2026021018,2027-02-26,2027-02-27T02:00:00Z,2,ANA,VGK,T-Mobile Arena,false,scheduled,,,,1,1,false,false
+2026021019,2027-02-27,2027-02-27T17:30:00Z,2,DET,BOS,TD Garden,false,scheduled,,,,1,1,false,false
+2026021020,2027-02-27,2027-02-27T20:00:00Z,2,EDM,DAL,American Airlines Center,false,scheduled,,,,1,1,false,false
+2026021021,2027-02-27,2027-02-27T21:00:00Z,2,MIN,STL,Enterprise Center,false,scheduled,,,,3,1,false,false
+2026021022,2027-02-27,2027-02-28T00:00:00Z,2,TOR,BUF,KeyBank Center,false,scheduled,,,,1,0,false,true
+2026021023,2027-02-27,2027-02-28T00:00:00Z,2,SJS,PHI,Xfinity Mobile Arena,false,scheduled,,,,1,0,false,true
+2026021024,2027-02-27,2027-02-28T00:00:00Z,2,TBL,CAR,Lenovo Center,false,scheduled,,,,1,1,false,false
+2026021025,2027-02-27,2027-02-28T00:00:00Z,2,NYI,CBJ,Nationwide Arena,false,scheduled,,,,0,0,true,true
+2026021026,2027-02-27,2027-02-28T00:00:00Z,2,FLA,COL,Ball Arena,false,scheduled,,,,0,1,true,false
+2026021027,2027-02-27,2027-02-28T00:00:00Z,2,MTL,ANA,Honda Center,false,scheduled,,,,2,0,false,true
+2026021028,2027-02-27,2027-02-28T00:00:00Z,2,WPG,SEA,Climate Pledge Arena,false,scheduled,,,,1,2,false,false
+2026021029,2027-02-27,2027-02-28T01:00:00Z,2,LAK,NSH,Bridgestone Arena,false,scheduled,,,,0,1,true,false
+2026021030,2027-02-27,2027-02-28T03:00:00Z,2,CGY,VAN,Rogers Arena,false,scheduled,,,,2,1,false,false
+2026021031,2027-02-28,2027-02-28T18:00:00Z,2,NYR,PIT,PPG Paints Arena,false,scheduled,,,,1,2,false,false
+2026021032,2027-02-28,2027-02-28T20:30:00Z,2,NJD,MIN,Grand Casino Arena,false,scheduled,,,,1,0,false,true
+2026021033,2027-02-28,2027-02-28T23:30:00Z,2,COL,CHI,United Center,false,scheduled,,,,0,1,true,false
+2026021034,2027-02-28,2027-03-01T00:00:00Z,2,UTA,TBL,Benchmark International Arena,false,scheduled,,,,1,0,false,true
+2026021035,2027-02-28,2027-03-01T02:00:00Z,2,DAL,STL,Enterprise Center,false,scheduled,,,,0,0,true,true
+2026021036,2027-03-01,2027-03-02T00:00:00Z,2,DET,TOR,Scotiabank Arena,false,scheduled,,,,1,1,false,false
+2026021037,2027-03-01,2027-03-02T00:00:00Z,2,WSH,NYI,UBS Arena,false,scheduled,,,,2,1,false,false
+2026021038,2027-03-01,2027-03-02T00:00:00Z,2,CAR,CBJ,Nationwide Arena,false,scheduled,,,,1,1,false,false
+2026021039,2027-03-01,2027-03-02T00:00:00Z,2,SEA,WPG,Canada Life Centre,false,scheduled,,,,1,1,false,false
+2026021040,2027-03-01,2027-03-02T01:30:00Z,2,EDM,CHI,United Center,false,scheduled,,,,1,0,false,true
+2026021041,2027-03-01,2027-03-02T03:00:00Z,2,ANA,LAK,Crypto.com Arena,false,scheduled,,,,1,1,false,false
+2026021042,2027-03-01,2027-03-02T03:00:00Z,2,MTL,SJS,SAP Center at San Jose,false,scheduled,,,,1,1,false,false
+2026021043,2027-03-02,2027-03-03T00:00:00Z,2,PIT,BUF,KeyBank Center,false,scheduled,,,,1,2,false,false
+2026021044,2027-03-02,2027-03-03T00:00:00Z,2,UTA,FLA,Amerant Bank Arena,false,scheduled,,,,1,2,false,false
+2026021045,2027-03-02,2027-03-03T00:00:00Z,2,OTT,NJD,Prudential Center,false,scheduled,,,,3,1,false,false
+2026021046,2027-03-02,2027-03-03T00:00:00Z,2,VGK,PHI,Xfinity Mobile Arena,false,scheduled,,,,3,2,false,false
+2026021047,2027-03-02,2027-03-03T01:00:00Z,2,COL,NSH,Bridgestone Arena,false,scheduled,,,,1,2,false,false
+2026021048,2027-03-03,2027-03-03T23:30:00Z,2,SEA,TOR,Scotiabank Arena,false,scheduled,,,,1,1,false,false
+2026021049,2027-03-03,2027-03-04T00:00:00Z,2,BOS,NYR,Madison Square Garden,false,scheduled,,,,3,2,false,false
+2026021050,2027-03-03,2027-03-04T00:00:00Z,2,CAR,WSH,Capital One Arena,false,scheduled,,,,1,1,false,false
+2026021051,2027-03-03,2027-03-04T01:00:00Z,2,MIN,DAL,American Airlines Center,false,scheduled,,,,2,2,false,false
+2026021052,2027-03-03,2027-03-04T01:30:00Z,2,EDM,CGY,Scotiabank Saddledome,false,scheduled,,,,1,3,false,false
+2026021053,2027-03-03,2027-03-04T03:00:00Z,2,CHI,VAN,Rogers Arena,false,scheduled,,,,1,3,false,false
+2026021054,2027-03-03,2027-03-04T03:00:00Z,2,TBL,LAK,Crypto.com Arena,false,scheduled,,,,2,1,false,false
+2026021055,2027-03-03,2027-03-04T03:00:00Z,2,CBJ,SJS,SAP Center at San Jose,false,scheduled,,,,1,1,false,false
+2026021059,2027-03-04,2027-03-04T23:00:00Z,2,NJD,DET,Little Caesars Arena,false,scheduled,,,,1,2,false,false
+2026021056,2027-03-04,2027-03-05T00:00:00Z,2,STL,BUF,KeyBank Center,false,scheduled,,,,3,1,false,false
+2026021057,2027-03-04,2027-03-05T00:00:00Z,2,SEA,MTL,Centre Bell,false,scheduled,,,,0,2,true,false
+2026021058,2027-03-04,2027-03-05T00:00:00Z,2,BOS,OTT,Canadian Tire Centre,false,scheduled,,,,0,1,true,false
+2026021061,2027-03-04,2027-03-05T00:00:00Z,2,VGK,NYI,UBS Arena,false,scheduled,,,,1,2,false,false
+2026021062,2027-03-04,2027-03-05T01:00:00Z,2,UTA,NSH,Bridgestone Arena,false,scheduled,,,,1,1,false,false
+2026021060,2027-03-04,2027-03-05T01:30:00Z,2,PIT,FLA,Amerant Bank Arena,false,scheduled,,,,1,1,false,false
+2026021063,2027-03-05,2027-03-06T00:00:00Z,2,VGK,NJD,Prudential Center,false,scheduled,,,,0,0,true,true
+2026021064,2027-03-05,2027-03-06T00:00:00Z,2,DAL,PHI,Xfinity Mobile Arena,false,scheduled,,,,1,2,false,false
+2026021065,2027-03-05,2027-03-06T00:00:00Z,2,TOR,CAR,Lenovo Center,false,scheduled,,,,1,1,false,false
+2026021066,2027-03-05,2027-03-06T00:00:00Z,2,WSH,WPG,Canada Life Centre,false,scheduled,,,,1,3,false,false
+2026021067,2027-03-05,2027-03-06T01:00:00Z,2,CHI,CGY,Scotiabank Saddledome,false,scheduled,,,,1,1,false,false
+2026021068,2027-03-05,2027-03-06T03:00:00Z,2,TBL,ANA,Honda Center,false,scheduled,,,,1,3,false,false
+2026021069,2027-03-05,2027-03-06T03:00:00Z,2,CBJ,LAK,Crypto.com Arena,false,scheduled,,,,1,1,false,false
+2026021070,2027-03-05,2027-03-06T03:00:00Z,2,COL,SJS,SAP Center at San Jose,false,scheduled,,,,2,1,false,false
+2026021071,2027-03-06,2027-03-06T17:30:00Z,2,PIT,BOS,TD Garden,false,scheduled,,,,1,1,false,false
+2026021072,2027-03-06,2027-03-06T20:00:00Z,2,NYR,BUF,KeyBank Center,false,scheduled,,,,2,1,false,false
+2026021073,2027-03-06,2027-03-06T20:00:00Z,2,SEA,OTT,Canadian Tire Centre,false,scheduled,,,,1,1,false,false
+2026021074,2027-03-06,2027-03-07T00:00:00Z,2,VAN,MTL,Centre Bell,false,scheduled,,,,2,1,false,false
+2026021075,2027-03-06,2027-03-07T00:00:00Z,2,DAL,DET,Little Caesars Arena,false,scheduled,,,,0,1,true,false
+2026021076,2027-03-06,2027-03-07T00:00:00Z,2,TOR,FLA,Amerant Bank Arena,false,scheduled,,,,0,1,true,false
+2026021077,2027-03-06,2027-03-07T01:00:00Z,2,MIN,NSH,Bridgestone Arena,false,scheduled,,,,2,1,false,false
+2026021078,2027-03-06,2027-03-07T03:00:00Z,2,CHI,EDM,Rogers Place,false,scheduled,,,,0,2,true,false
+2026021079,2027-03-06,2027-03-07T03:00:00Z,2,TBL,SJS,SAP Center at San Jose,false,scheduled,,,,0,0,true,true
+2026021080,2027-03-07,2027-03-07T18:00:00Z,2,PIT,NYI,UBS Arena,false,scheduled,,,,0,2,true,false
+2026021082,2027-03-07,2027-03-07T18:00:00Z,2,UTA,CAR,Lenovo Center,false,scheduled,,,,2,1,false,false
+2026021083,2027-03-07,2027-03-07T19:00:00Z,2,CGY,WPG,Canada Life Centre,false,scheduled,,,,1,1,false,false
+2026021085,2027-03-07,2027-03-07T20:00:00Z,2,BUF,OTT,Canadian Tire Centre,false,scheduled,,,,0,0,true,true
+2026021081,2027-03-07,2027-03-07T20:30:00Z,2,STL,PHI,Xfinity Mobile Arena,false,scheduled,,,,2,1,false,false
+2026021084,2027-03-07,2027-03-07T21:00:00Z,2,COL,LAK,Crypto.com Arena,false,scheduled,,,,1,1,false,false
+2026021086,2027-03-07,2027-03-08T00:00:00Z,2,VGK,NYR,Madison Square Garden,false,scheduled,,,,1,0,false,true
+2026021087,2027-03-07,2027-03-08T01:00:00Z,2,CBJ,ANA,Honda Center,false,scheduled,,,,1,1,false,false
+2026021088,2027-03-07,2027-03-08T02:30:00Z,2,WSH,MIN,Grand Casino Arena,false,scheduled,,,,1,0,false,true
+2026021089,2027-03-08,2027-03-09T00:00:00Z,2,SEA,BOS,TD Garden,false,scheduled,,,,1,1,false,false
+2026021090,2027-03-08,2027-03-09T00:30:00Z,2,DAL,TOR,Scotiabank Arena,false,scheduled,,,,1,1,false,false
+2026021091,2027-03-08,2027-03-09T01:00:00Z,2,TBL,CHI,United Center,false,scheduled,,,,1,1,false,false
+2026021092,2027-03-09,2027-03-10T00:00:00Z,2,VAN,BUF,KeyBank Center,false,scheduled,,,,2,1,false,false
+2026021093,2027-03-09,2027-03-10T00:00:00Z,2,NJD,FLA,Amerant Bank Arena,false,scheduled,,,,3,2,false,false
+2026021094,2027-03-09,2027-03-10T00:00:00Z,2,MTL,NYI,UBS Arena,false,scheduled,,,,2,1,false,false
+2026021095,2027-03-09,2027-03-10T00:00:00Z,2,OTT,PIT,PPG Paints Arena,false,scheduled,,,,1,1,false,false
+2026021096,2027-03-09,2027-03-10T00:00:00Z,2,CGY,WSH,Capital One Arena,false,scheduled,,,,1,1,false,false
+2026021099,2027-03-09,2027-03-10T00:00:00Z,2,DET,WPG,Canada Life Centre,false,scheduled,,,,2,1,false,false
+2026021097,2027-03-09,2027-03-10T01:00:00Z,2,NSH,STL,Enterprise Center,false,scheduled,,,,2,1,false,false
+2026021098,2027-03-09,2027-03-10T01:00:00Z,2,CAR,MIN,Grand Casino Arena,false,scheduled,,,,1,1,false,false
+2026021100,2027-03-09,2027-03-10T01:00:00Z,2,LAK,EDM,Rogers Place,false,scheduled,,,,1,2,false,false
+2026021101,2027-03-09,2027-03-10T02:00:00Z,2,PHI,COL,Ball Arena,false,scheduled,,,,1,1,false,false
+2026021102,2027-03-09,2027-03-10T02:00:00Z,2,NYR,UTA,Delta Center,false,scheduled,,,,1,1,false,false
+2026021103,2027-03-09,2027-03-10T03:30:00Z,2,SJS,VGK,T-Mobile Arena,false,scheduled,,,,2,1,false,false
+2026021104,2027-03-10,2027-03-11T00:30:00Z,2,BOS,MTL,Centre Bell,false,scheduled,,,,1,0,false,true
+2026021105,2027-03-10,2027-03-11T01:00:00Z,2,WSH,CHI,United Center,false,scheduled,,,,0,1,true,false
+2026021106,2027-03-10,2027-03-11T01:00:00Z,2,ANA,DAL,American Airlines Center,false,scheduled,,,,2,1,false,false
+2026021107,2027-03-11,2027-03-12T00:00:00Z,2,MIN,OTT,Canadian Tire Centre,false,scheduled,,,,1,1,false,false
+2026021108,2027-03-11,2027-03-12T00:00:00Z,2,NJD,TBL,Benchmark International Arena,false,scheduled,,,,1,2,false,false
+2026021110,2027-03-11,2027-03-12T00:00:00Z,2,VAN,CBJ,Nationwide Arena,false,scheduled,,,,1,3,false,false
+2026021112,2027-03-11,2027-03-12T00:00:00Z,2,TOR,WPG,Canada Life Centre,false,scheduled,,,,2,1,false,false
+2026021109,2027-03-11,2027-03-12T00:30:00Z,2,BOS,PIT,PPG Paints Arena,false,scheduled,,,,0,1,true,false
+2026021111,2027-03-11,2027-03-12T01:00:00Z,2,SJS,STL,Enterprise Center,false,scheduled,,,,1,1,false,false
+2026021113,2027-03-11,2027-03-12T01:00:00Z,2,NSH,EDM,Rogers Place,false,scheduled,,,,1,1,false,false
+2026021114,2027-03-11,2027-03-12T02:00:00Z,2,NYR,COL,Ball Arena,false,scheduled,,,,1,1,false,false
+2026021115,2027-03-11,2027-03-12T02:30:00Z,2,LAK,SEA,Climate Pledge Arena,false,scheduled,,,,1,2,false,false
+2026021116,2027-03-11,2027-03-12T03:00:00Z,2,PHI,VGK,T-Mobile Arena,false,scheduled,,,,1,1,false,false
+2026021117,2027-03-12,2027-03-13T00:00:00Z,2,BUF,DET,Little Caesars Arena,false,scheduled,,,,2,2,false,false
+2026021118,2027-03-12,2027-03-13T00:00:00Z,2,NYI,FLA,Amerant Bank Arena,false,scheduled,,,,2,2,false,false
+2026021119,2027-03-12,2027-03-13T00:00:00Z,2,CGY,CAR,Lenovo Center,false,scheduled,,,,2,2,false,false
+2026021120,2027-03-13,2027-03-13T20:00:00Z,2,WSH,PIT,PPG Paints Arena,false,scheduled,,,,2,1,false,false
+2026021121,2027-03-13,2027-03-13T20:30:00Z,2,NSH,WPG,Canada Life Centre,false,scheduled,,,,1,1,false,false
+2026021130,2027-03-13,2027-03-13T22:00:00Z,2,PHI,UTA,Delta Center,false,scheduled,,,,1,3,false,false
+2026021122,2027-03-13,2027-03-13T23:00:00Z,2,CHI,COL,Ball Arena,false,scheduled,,,,2,1,false,false
+2026021123,2027-03-13,2027-03-13T23:30:00Z,2,ANA,STL,Enterprise Center,false,scheduled,,,,2,1,false,false
+2026021124,2027-03-13,2027-03-14T00:00:00Z,2,CGY,BOS,TD Garden,false,scheduled,,,,0,1,true,false
+2026021125,2027-03-13,2027-03-14T00:00:00Z,2,VAN,TOR,Scotiabank Arena,false,scheduled,,,,1,1,false,false
+2026021126,2027-03-13,2027-03-14T00:00:00Z,2,MTL,OTT,Canadian Tire Centre,false,scheduled,,,,2,1,false,false
+2026021127,2027-03-13,2027-03-14T00:00:00Z,2,NYI,TBL,Benchmark International Arena,false,scheduled,,,,0,1,true,false
+2026021128,2027-03-13,2027-03-14T00:00:00Z,2,NJD,CAR,Lenovo Center,false,scheduled,,,,1,0,false,true
+2026021129,2027-03-13,2027-03-14T00:00:00Z,2,SJS,CBJ,Nationwide Arena,false,scheduled,,,,1,1,false,false
+2026021131,2027-03-13,2027-03-14T02:00:00Z,2,DAL,LAK,Crypto.com Arena,false,scheduled,,,,2,1,false,false
+2026021132,2027-03-13,2027-03-14T03:00:00Z,2,NYR,VGK,T-Mobile Arena,false,scheduled,,,,1,1,false,false
+2026021133,2027-03-13,2027-03-14T03:00:00Z,2,EDM,SEA,Climate Pledge Arena,false,scheduled,,,,1,1,false,false
+2026021134,2027-03-14,2027-03-14T18:00:00Z,2,DET,PIT,PPG Paints Arena,false,scheduled,,,,1,0,false,true
+2026021135,2027-03-14,2027-03-14T20:30:00Z,2,ANA,CHI,United Center,false,scheduled,,,,0,0,true,true
+2026021136,2027-03-14,2027-03-14T21:00:00Z,2,VAN,OTT,Canadian Tire Centre,false,scheduled,,,,0,0,true,true
+2026021137,2027-03-14,2027-03-14T23:00:00Z,2,BUF,MIN,Grand Casino Arena,false,scheduled,,,,1,2,false,false
+2026021138,2027-03-15,2027-03-15T19:00:00Z,2,TBL,WSH,Capital One Arena,false,scheduled,,,,1,1,false,false
+2026021139,2027-03-15,2027-03-15T23:00:00Z,2,NYI,BOS,TD Garden,false,scheduled,,,,1,1,false,false
+2026021140,2027-03-15,2027-03-15T23:00:00Z,2,SJS,BUF,KeyBank Center,false,scheduled,,,,1,0,false,true
+2026021141,2027-03-15,2027-03-15T23:30:00Z,2,FLA,TOR,Scotiabank Arena,false,scheduled,,,,2,1,false,false
+2026021142,2027-03-15,2027-03-16T01:00:00Z,2,DAL,UTA,Delta Center,false,scheduled,,,,1,1,false,false
+2026021143,2027-03-15,2027-03-16T01:30:00Z,2,EDM,COL,Ball Arena,false,scheduled,,,,1,1,false,false
+2026021144,2027-03-15,2027-03-16T01:30:00Z,2,NSH,CGY,Scotiabank Saddledome,false,scheduled,,,,1,1,false,false
+2026021145,2027-03-15,2027-03-16T01:40:00Z,2,STL,SEA,Climate Pledge Arena,false,scheduled,,,,1,1,false,false
+2026021146,2027-03-15,2027-03-16T02:00:00Z,2,WPG,VGK,T-Mobile Arena,false,scheduled,,,,1,1,false,false
+2026021147,2027-03-16,2027-03-16T23:00:00Z,2,FLA,MTL,Centre Bell,false,scheduled,,,,0,2,true,false
+2026021148,2027-03-16,2027-03-16T23:00:00Z,2,OTT,NYR,Madison Square Garden,false,scheduled,,,,1,2,false,false
+2026021149,2027-03-16,2027-03-16T23:00:00Z,2,DET,PHI,Xfinity Mobile Arena,false,scheduled,,,,1,2,false,false
+2026021150,2027-03-16,2027-03-16T23:00:00Z,2,PIT,CBJ,Nationwide Arena,false,scheduled,,,,1,2,false,false
+2026021151,2027-03-16,2027-03-17T00:00:00Z,2,SJS,CHI,United Center,false,scheduled,,,,0,1,true,false
+2026021153,2027-03-16,2027-03-17T02:00:00Z,2,WPG,LAK,Crypto.com Arena,false,scheduled,,,,0,2,true,false
+2026021152,2027-03-16,2027-03-17T02:30:00Z,2,CAR,ANA,Honda Center,false,scheduled,,,,2,1,false,false
+2026021154,2027-03-17,2027-03-17T23:00:00Z,2,NYI,WSH,Capital One Arena,false,scheduled,,,,1,1,false,false
+2026021155,2027-03-17,2027-03-17T23:30:00Z,2,TBL,TOR,Scotiabank Arena,false,scheduled,,,,1,1,false,false
+2026021156,2027-03-17,2027-03-18T00:30:00Z,2,MIN,COL,Ball Arena,false,scheduled,,,,2,1,false,false
+2026021157,2027-03-17,2027-03-18T01:30:00Z,2,DAL,CGY,Scotiabank Saddledome,false,scheduled,,,,1,1,false,false
+2026021158,2027-03-17,2027-03-18T02:00:00Z,2,NSH,VAN,Rogers Arena,false,scheduled,,,,1,2,false,false
+2026021159,2027-03-17,2027-03-18T02:00:00Z,2,SEA,VGK,T-Mobile Arena,false,scheduled,,,,1,1,false,false
+2026021161,2027-03-18,2027-03-18T23:00:00Z,2,TBL,MTL,Centre Bell,false,scheduled,,,,0,1,true,false
+2026021162,2027-03-18,2027-03-18T23:00:00Z,2,FLA,OTT,Canadian Tire Centre,false,scheduled,,,,1,1,false,false
+2026021163,2027-03-18,2027-03-18T23:00:00Z,2,CBJ,DET,Little Caesars Arena,false,scheduled,,,,1,1,false,false
+2026021164,2027-03-18,2027-03-18T23:00:00Z,2,PIT,NJD,Prudential Center,false,scheduled,,,,1,4,false,false
+2026021165,2027-03-18,2027-03-18T23:00:00Z,2,TOR,NYR,Madison Square Garden,false,scheduled,,,,0,1,true,false
+2026021166,2027-03-18,2027-03-18T23:00:00Z,2,BOS,PHI,Xfinity Mobile Arena,false,scheduled,,,,2,1,false,false
+2026021160,2027-03-18,2027-03-18T23:30:00Z,2,WSH,BUF,KeyBank Center,false,scheduled,,,,0,2,true,false
+2026021167,2027-03-18,2027-03-19T00:00:00Z,2,SJS,WPG,Canada Life Centre,false,scheduled,,,,1,1,false,false
+2026021168,2027-03-18,2027-03-19T01:00:00Z,2,STL,EDM,Rogers Place,false,scheduled,,,,2,2,false,false
+2026021169,2027-03-18,2027-03-19T02:00:00Z,2,UTA,ANA,Honda Center,false,scheduled,,,,2,1,false,false
+2026021170,2027-03-18,2027-03-19T02:00:00Z,2,CAR,LAK,Crypto.com Arena,false,scheduled,,,,1,1,false,false
+2026021171,2027-03-19,2027-03-20T00:00:00Z,2,CGY,MIN,Grand Casino Arena,false,scheduled,,,,1,1,false,false
+2026021172,2027-03-19,2027-03-20T02:00:00Z,2,CHI,UTA,Delta Center,false,scheduled,,,,2,0,false,true
+2026021173,2027-03-19,2027-03-20T02:00:00Z,2,COL,SEA,Climate Pledge Arena,false,scheduled,,,,1,1,false,false
+2026021175,2027-03-20,2027-03-20T16:30:00Z,2,MTL,DET,Little Caesars Arena,false,scheduled,,,,1,1,false,false
+2026021174,2027-03-20,2027-03-20T17:00:00Z,2,FLA,BUF,KeyBank Center,false,scheduled,,,,1,1,false,false
+2026021176,2027-03-20,2027-03-20T19:00:00Z,2,PHI,NYI,UBS Arena,false,scheduled,,,,1,2,false,false
+2026021177,2027-03-20,2027-03-20T19:30:00Z,2,DAL,EDM,Rogers Place,false,scheduled,,,,2,1,false,false
+2026021178,2027-03-20,2027-03-20T21:00:00Z,2,BOS,NSH,Bridgestone Arena,false,scheduled,,,,1,2,false,false
+2026021179,2027-03-20,2027-03-20T23:00:00Z,2,TBL,OTT,Canadian Tire Centre,false,scheduled,,,,1,1,false,false
+2026021180,2027-03-20,2027-03-20T23:00:00Z,2,TOR,NJD,Prudential Center,false,scheduled,,,,1,1,false,false
+2026021181,2027-03-20,2027-03-20T23:00:00Z,2,CBJ,WPG,Canada Life Centre,false,scheduled,,,,1,1,false,false
+2026021182,2027-03-20,2027-03-21T00:00:00Z,2,PIT,NYR,Madison Square Garden,false,scheduled,,,,1,1,false,false
+2026021183,2027-03-20,2027-03-21T02:00:00Z,2,STL,VAN,Rogers Arena,false,scheduled,,,,1,2,false,false
+2026021184,2027-03-20,2027-03-21T02:30:00Z,2,VGK,ANA,Honda Center,false,scheduled,,,,2,1,false,false
+2026021185,2027-03-20,2027-03-21T02:30:00Z,2,CAR,SJS,SAP Center at San Jose,false,scheduled,,,,1,1,false,false
+2026021186,2027-03-21,2027-03-21T18:00:00Z,2,UTA,MIN,Grand Casino Arena,false,scheduled,,,,1,1,false,false
+2026021187,2027-03-21,2027-03-21T19:00:00Z,2,BUF,NYI,UBS Arena,false,scheduled,,,,0,0,true,true
+2026021188,2027-03-21,2027-03-21T21:00:00Z,2,CHI,COL,Ball Arena,false,scheduled,,,,1,1,false,false
+2026021189,2027-03-21,2027-03-22T00:00:00Z,2,WSH,NYR,Madison Square Garden,false,scheduled,,,,2,0,false,true
+2026021190,2027-03-21,2027-03-22T00:00:00Z,2,STL,CGY,Scotiabank Saddledome,false,scheduled,,,,0,1,true,false
+2026021191,2027-03-21,2027-03-22T00:00:00Z,2,LAK,SEA,Climate Pledge Arena,false,scheduled,,,,2,1,false,false
+2026021192,2027-03-21,2027-03-22T01:00:00Z,2,EDM,VAN,Rogers Arena,false,scheduled,,,,0,0,true,true
+2026021193,2027-03-22,2027-03-22T23:00:00Z,2,CBJ,PIT,PPG Paints Arena,false,scheduled,,,,1,1,false,false
+2026021194,2027-03-22,2027-03-22T23:30:00Z,2,TOR,MTL,Centre Bell,false,scheduled,,,,1,1,false,false
+2026021195,2027-03-22,2027-03-23T02:00:00Z,2,SJS,ANA,Honda Center,false,scheduled,,,,1,1,false,false
+2026021196,2027-03-23,2027-03-23T23:00:00Z,2,BUF,BOS,TD Garden,false,scheduled,,,,1,2,false,false
+2026021197,2027-03-23,2027-03-23T23:00:00Z,2,FLA,TBL,Benchmark International Arena,false,scheduled,,,,2,2,false,false
+2026021198,2027-03-23,2027-03-23T23:00:00Z,2,PHI,NJD,Prudential Center,false,scheduled,,,,2,2,false,false
+2026021199,2027-03-23,2027-03-23T23:00:00Z,2,DET,WSH,Capital One Arena,false,scheduled,,,,2,1,false,false
+2026021200,2027-03-23,2027-03-24T00:00:00Z,2,NYR,NSH,Bridgestone Arena,false,scheduled,,,,1,2,false,false
+2026021201,2027-03-23,2027-03-24T00:00:00Z,2,CAR,DAL,American Airlines Center,false,scheduled,,,,2,2,false,false
+2026021202,2027-03-23,2027-03-24T00:00:00Z,2,CHI,MIN,Grand Casino Arena,false,scheduled,,,,1,1,false,false
+2026021203,2027-03-23,2027-03-24T00:00:00Z,2,STL,WPG,Canada Life Centre,false,scheduled,,,,1,2,false,false
+2026021205,2027-03-23,2027-03-24T01:00:00Z,2,EDM,CGY,Scotiabank Saddledome,false,scheduled,,,,1,1,false,false
+2026021204,2027-03-23,2027-03-24T01:30:00Z,2,UTA,COL,Ball Arena,false,scheduled,,,,1,1,false,false
+2026021206,2027-03-23,2027-03-24T01:40:00Z,2,VGK,SEA,Climate Pledge Arena,false,scheduled,,,,2,1,false,false
+2026021207,2027-03-23,2027-03-24T02:00:00Z,2,LAK,VAN,Rogers Arena,false,scheduled,,,,1,1,false,false
+2026021208,2027-03-24,2027-03-24T23:30:00Z,2,OTT,MTL,Centre Bell,false,scheduled,,,,3,1,false,false
+2026021209,2027-03-24,2027-03-24T23:30:00Z,2,WSH,DET,Little Caesars Arena,false,scheduled,,,,0,0,true,true
+2026021210,2027-03-24,2027-03-25T02:00:00Z,2,ANA,SJS,SAP Center at San Jose,false,scheduled,,,,1,1,false,false
+2026021213,2027-03-25,2027-03-25T22:30:00Z,2,PHI,TBL,Benchmark International Arena,false,scheduled,,,,1,1,false,false
+2026021211,2027-03-25,2027-03-25T23:00:00Z,2,OTT,BOS,TD Garden,false,scheduled,,,,0,1,true,false
+2026021212,2027-03-25,2027-03-25T23:00:00Z,2,TOR,BUF,KeyBank Center,false,scheduled,,,,2,1,false,false
+2026021214,2027-03-25,2027-03-25T23:00:00Z,2,NYR,FLA,Amerant Bank Arena,false,scheduled,,,,1,1,false,false
+2026021215,2027-03-25,2027-03-25T23:00:00Z,2,NJD,PIT,PPG Paints Arena,false,scheduled,,,,1,2,false,false
+2026021216,2027-03-25,2027-03-25T23:00:00Z,2,DAL,CAR,Lenovo Center,false,scheduled,,,,1,1,false,false
+2026021217,2027-03-25,2027-03-25T23:00:00Z,2,CHI,CBJ,Nationwide Arena,false,scheduled,,,,1,2,false,false
+2026021218,2027-03-25,2027-03-26T00:00:00Z,2,NYI,STL,Enterprise Center,false,scheduled,,,,3,1,false,false
+2026021219,2027-03-25,2027-03-26T00:00:00Z,2,COL,WPG,Canada Life Centre,false,scheduled,,,,1,1,false,false
+2026021220,2027-03-25,2027-03-26T01:00:00Z,2,EDM,MIN,Grand Casino Arena,false,scheduled,,,,1,1,false,false
+2026021221,2027-03-25,2027-03-26T01:00:00Z,2,LAK,CGY,Scotiabank Saddledome,false,scheduled,,,,1,1,false,false
+2026021222,2027-03-25,2027-03-26T01:40:00Z,2,ANA,SEA,Climate Pledge Arena,false,scheduled,,,,0,1,true,false
+2026021223,2027-03-25,2027-03-26T02:00:00Z,2,VGK,VAN,Rogers Arena,false,scheduled,,,,1,1,false,false
+2026021224,2027-03-26,2027-03-26T23:00:00Z,2,BOS,WSH,Capital One Arena,false,scheduled,,,,0,1,true,false
+2026021225,2027-03-26,2027-03-27T00:00:00Z,2,NSH,CHI,United Center,false,scheduled,,,,2,0,false,true
+2026021226,2027-03-26,2027-03-27T01:00:00Z,2,SJS,UTA,Delta Center,false,scheduled,,,,1,2,false,false
+2026021228,2027-03-27,2027-03-27T18:00:00Z,2,SEA,MIN,Grand Casino Arena,false,scheduled,,,,1,1,false,false
+2026021227,2027-03-27,2027-03-27T19:30:00Z,2,LAK,EDM,Rogers Place,false,scheduled,,,,1,1,false,false
+2026021229,2027-03-27,2027-03-27T20:00:00Z,2,ANA,VAN,Rogers Arena,false,scheduled,,,,1,1,false,false
+2026021230,2027-03-27,2027-03-27T22:00:00Z,2,PHI,FLA,Amerant Bank Arena,false,scheduled,,,,1,1,false,false
+2026021231,2027-03-27,2027-03-27T23:00:00Z,2,OTT,TOR,Scotiabank Arena,false,scheduled,,,,1,1,false,false
+2026021232,2027-03-27,2027-03-27T23:00:00Z,2,NJD,MTL,Centre Bell,false,scheduled,,,,1,2,false,false
+2026021233,2027-03-27,2027-03-27T23:00:00Z,2,NYR,TBL,Benchmark International Arena,false,scheduled,,,,1,1,false,false
+2026021234,2027-03-27,2027-03-27T23:00:00Z,2,CAR,PIT,PPG Paints Arena,false,scheduled,,,,1,1,false,false
+2026021235,2027-03-27,2027-03-27T23:00:00Z,2,STL,CBJ,Nationwide Arena,false,scheduled,,,,1,1,false,false
+2026021236,2027-03-27,2027-03-27T23:00:00Z,2,WPG,COL,Ball Arena,false,scheduled,,,,1,1,false,false
+2026021237,2027-03-27,2027-03-27T23:30:00Z,2,DET,NYI,UBS Arena,false,scheduled,,,,2,1,false,false
+2026021238,2027-03-27,2027-03-28T00:00:00Z,2,NSH,DAL,American Airlines Center,false,scheduled,,,,0,1,true,false
+2026021239,2027-03-27,2027-03-28T02:00:00Z,2,VGK,CGY,Scotiabank Saddledome,false,scheduled,,,,1,1,false,false
+2026021240,2027-03-28,2027-03-28T18:00:00Z,2,SEA,CHI,United Center,false,scheduled,,,,0,1,true,false
+2026021242,2027-03-28,2027-03-28T22:00:00Z,2,DET,MTL,Centre Bell,false,scheduled,,,,0,0,true,true
+2026021241,2027-03-28,2027-03-28T23:00:00Z,2,WSH,TOR,Scotiabank Arena,false,scheduled,,,,1,0,false,true
+2026021243,2027-03-28,2027-03-29T00:30:00Z,2,BUF,STL,Enterprise Center,false,scheduled,,,,2,0,false,true
+2026021244,2027-03-29,2027-03-29T23:00:00Z,2,CAR,NJD,Prudential Center,false,scheduled,,,,1,1,false,false
+2026021245,2027-03-29,2027-03-29T23:00:00Z,2,MIN,NYR,Madison Square Garden,false,scheduled,,,,1,1,false,false
+2026021246,2027-03-29,2027-03-30T01:30:00Z,2,VAN,LAK,Crypto.com Arena,false,scheduled,,,,1,1,false,false
+2026021247,2027-03-29,2027-03-30T02:00:00Z,2,COL,SJS,SAP Center at San Jose,false,scheduled,,,,1,2,false,false
+2026021248,2027-03-30,2027-03-30T23:00:00Z,2,MTL,BOS,TD Garden,false,scheduled,,,,1,3,false,false
+2026021249,2027-03-30,2027-03-30T23:00:00Z,2,OTT,DET,Little Caesars Arena,false,scheduled,,,,2,1,false,false
+2026021250,2027-03-30,2027-03-30T23:00:00Z,2,TOR,TBL,Benchmark International Arena,false,scheduled,,,,1,2,false,false
+2026021251,2027-03-30,2027-03-30T23:00:00Z,2,CBJ,FLA,Amerant Bank Arena,false,scheduled,,,,2,2,false,false
+2026021253,2027-03-30,2027-03-30T23:00:00Z,2,PIT,PHI,Xfinity Mobile Arena,false,scheduled,,,,2,2,false,false
+2026021254,2027-03-30,2027-03-30T23:00:00Z,2,CHI,WSH,Capital One Arena,false,scheduled,,,,1,1,false,false
+2026021252,2027-03-30,2027-03-30T23:30:00Z,2,CAR,NYI,UBS Arena,false,scheduled,,,,0,2,true,false
+2026021255,2027-03-30,2027-03-31T00:00:00Z,2,BUF,NSH,Bridgestone Arena,false,scheduled,,,,1,2,false,false
+2026021256,2027-03-30,2027-03-31T00:00:00Z,2,CGY,DAL,American Airlines Center,false,scheduled,,,,2,2,false,false
+2026021257,2027-03-30,2027-03-31T01:40:00Z,2,UTA,SEA,Climate Pledge Arena,false,scheduled,,,,3,1,false,false
+2026021258,2027-03-30,2027-03-31T02:00:00Z,2,COL,ANA,Honda Center,false,scheduled,,,,0,2,true,false
+2026021259,2027-03-31,2027-03-31T23:30:00Z,2,MIN,NJD,Prudential Center,false,scheduled,,,,1,1,false,false
+2026021260,2027-03-31,2027-04-01T00:30:00Z,2,SJS,EDM,Rogers Place,false,scheduled,,,,1,3,false,false
+2026021261,2027-03-31,2027-04-01T02:00:00Z,2,WPG,LAK,Crypto.com Arena,false,scheduled,,,,3,1,false,false
+2026021262,2027-03-31,2027-04-01T02:30:00Z,2,VAN,VGK,T-Mobile Arena,false,scheduled,,,,1,3,false,false
+2026021263,2027-04-01,2027-04-01T23:00:00Z,2,NYR,MTL,Centre Bell,false,scheduled,,,,2,1,false,false
+2026021264,2027-04-01,2027-04-01T23:00:00Z,2,CBJ,TBL,Benchmark International Arena,false,scheduled,,,,1,1,false,false
+2026021265,2027-04-01,2027-04-01T23:00:00Z,2,TOR,FLA,Amerant Bank Arena,false,scheduled,,,,1,1,false,false
+2026021267,2027-04-01,2027-04-01T23:00:00Z,2,NYI,PIT,PPG Paints Arena,false,scheduled,,,,1,1,false,false
+2026021268,2027-04-01,2027-04-01T23:00:00Z,2,BOS,BUF,KeyBank Center,false,scheduled,,,,1,1,false,false
+2026021266,2027-04-01,2027-04-01T23:30:00Z,2,WSH,PHI,Xfinity Mobile Arena,false,scheduled,,,,1,1,false,false
+2026021269,2027-04-01,2027-04-02T00:00:00Z,2,CGY,STL,Enterprise Center,false,scheduled,,,,1,3,false,false
+2026021270,2027-04-01,2027-04-02T00:00:00Z,2,CHI,NSH,Bridgestone Arena,false,scheduled,,,,1,1,false,false
+2026021271,2027-04-01,2027-04-02T01:00:00Z,2,ANA,UTA,Delta Center,false,scheduled,,,,1,1,false,false
+2026021272,2027-04-02,2027-04-02T23:00:00Z,2,CAR,DET,Little Caesars Arena,false,scheduled,,,,2,2,false,false
+2026021273,2027-04-02,2027-04-02T23:00:00Z,2,OTT,NYI,UBS Arena,false,scheduled,,,,2,0,false,true
+2026021274,2027-04-02,2027-04-03T00:00:00Z,2,DAL,MIN,Grand Casino Arena,false,scheduled,,,,2,1,false,false
+2026021275,2027-04-02,2027-04-03T01:00:00Z,2,LAK,COL,Ball Arena,false,scheduled,,,,1,2,false,false
+2026021276,2027-04-02,2027-04-03T02:00:00Z,2,EDM,VGK,T-Mobile Arena,false,scheduled,,,,1,1,false,false
+2026021277,2027-04-03,2027-04-03T16:30:00Z,2,FLA,NYR,Madison Square Garden,false,scheduled,,,,1,1,false,false
+2026021278,2027-04-03,2027-04-03T19:00:00Z,2,TBL,BOS,TD Garden,false,scheduled,,,,1,1,false,false
+2026021279,2027-04-03,2027-04-03T19:30:00Z,2,CGY,NSH,Bridgestone Arena,false,scheduled,,,,1,1,false,false
+2026021280,2027-04-03,2027-04-03T21:00:00Z,2,CBJ,WSH,Capital One Arena,false,scheduled,,,,1,1,false,false
+2026021281,2027-04-03,2027-04-03T21:00:00Z,2,NJD,CAR,Lenovo Center,false,scheduled,,,,2,0,false,true
+2026021282,2027-04-03,2027-04-03T22:00:00Z,2,CHI,DAL,American Airlines Center,false,scheduled,,,,1,0,false,true
+2026021283,2027-04-03,2027-04-03T23:00:00Z,2,BUF,TOR,Scotiabank Arena,false,scheduled,,,,1,1,false,false
+2026021284,2027-04-03,2027-04-03T23:00:00Z,2,WPG,SEA,Climate Pledge Arena,false,scheduled,,,,2,3,false,false
+2026021285,2027-04-03,2027-04-04T00:00:00Z,2,PHI,PIT,PPG Paints Arena,false,scheduled,,,,1,1,false,false
+2026021286,2027-04-03,2027-04-04T02:00:00Z,2,VGK,UTA,Delta Center,false,scheduled,,,,0,1,true,false
+2026021287,2027-04-03,2027-04-04T02:00:00Z,2,SJS,VAN,Rogers Arena,false,scheduled,,,,2,2,false,false
+2026021288,2027-04-03,2027-04-04T02:00:00Z,2,EDM,ANA,Honda Center,false,scheduled,,,,0,1,true,false
+2026021289,2027-04-03,2027-04-04T02:30:00Z,2,STL,LAK,Crypto.com Arena,false,scheduled,,,,1,0,false,true
+2026021290,2027-04-04,2027-04-04T18:00:00Z,2,COL,MIN,Grand Casino Arena,false,scheduled,,,,1,1,false,false
+2026021292,2027-04-04,2027-04-04T19:00:00Z,2,DET,OTT,Canadian Tire Centre,false,scheduled,,,,1,1,false,false
+2026021291,2027-04-04,2027-04-04T20:30:00Z,2,FLA,NJD,Prudential Center,false,scheduled,,,,0,0,true,true
+2026021293,2027-04-04,2027-04-04T23:00:00Z,2,PIT,WSH,Capital One Arena,false,scheduled,,,,0,0,true,true
+2026021294,2027-04-04,2027-04-04T23:30:00Z,2,MTL,NYI,UBS Arena,false,scheduled,,,,2,1,false,false
+2026021295,2027-04-04,2027-04-05T01:30:00Z,2,STL,SJS,SAP Center at San Jose,false,scheduled,,,,0,0,true,true
+2026021296,2027-04-05,2027-04-05T18:00:00Z,2,PHI,CAR,Lenovo Center,false,scheduled,,,,1,1,false,false
+2026021297,2027-04-05,2027-04-05T23:00:00Z,2,TBL,BUF,KeyBank Center,false,scheduled,,,,1,1,false,false
+2026021298,2027-04-05,2027-04-05T23:00:00Z,2,BOS,TOR,Scotiabank Arena,false,scheduled,,,,1,1,false,false
+2026021299,2027-04-05,2027-04-06T00:00:00Z,2,SEA,DAL,American Airlines Center,false,scheduled,,,,1,1,false,false
+2026021300,2027-04-05,2027-04-06T01:30:00Z,2,WPG,UTA,Delta Center,false,scheduled,,,,1,1,false,false
+2026021301,2027-04-05,2027-04-06T01:30:00Z,2,CGY,EDM,Rogers Place,false,scheduled,,,,1,1,false,false
+2026021306,2027-04-06,2027-04-06T23:00:00Z,2,PIT,NYR,Madison Square Garden,false,scheduled,,,,1,2,false,false
+2026021302,2027-04-06,2027-04-06T23:15:00Z,2,MTL,FLA,Amerant Bank Arena,false,scheduled,,,,1,1,false,false
+2026021303,2027-04-06,2027-04-06T23:30:00Z,2,TBL,NJD,Prudential Center,false,scheduled,,,,0,1,true,false
+2026021305,2027-04-06,2027-04-06T23:30:00Z,2,DET,NYI,UBS Arena,false,scheduled,,,,1,1,false,false
+2026021304,2027-04-06,2027-04-06T23:45:00Z,2,WSH,CBJ,Nationwide Arena,false,scheduled,,,,1,2,false,false
+2026021307,2027-04-06,2027-04-07T00:00:00Z,2,SEA,NSH,Bridgestone Arena,false,scheduled,,,,0,2,true,false
+2026021308,2027-04-06,2027-04-07T00:00:00Z,2,CHI,MIN,Grand Casino Arena,false,scheduled,,,,2,1,false,false
+2026021309,2027-04-06,2027-04-07T02:00:00Z,2,COL,VAN,Rogers Arena,false,scheduled,,,,1,2,false,false
+2026021311,2027-04-06,2027-04-07T02:15:00Z,2,LAK,ANA,Honda Center,false,scheduled,,,,2,2,false,false
+2026021310,2027-04-06,2027-04-07T02:30:00Z,2,STL,VGK,T-Mobile Arena,false,scheduled,,,,1,2,false,false
+2026021313,2027-04-07,2027-04-07T23:00:00Z,2,OTT,CAR,Lenovo Center,false,scheduled,,,,2,1,false,false
+2026021312,2027-04-07,2027-04-07T23:30:00Z,2,BOS,BUF,KeyBank Center,false,scheduled,,,,1,1,false,false
+2026021314,2027-04-07,2027-04-08T00:00:00Z,2,EDM,WPG,Canada Life Centre,false,scheduled,,,,1,1,false,false
+2026021315,2027-04-07,2027-04-08T01:00:00Z,2,DAL,UTA,Delta Center,false,scheduled,,,,1,1,false,false
+2026021316,2027-04-08,2027-04-08T23:00:00Z,2,WSH,OTT,Canadian Tire Centre,false,scheduled,,,,1,0,false,true
+2026021317,2027-04-08,2027-04-08T23:00:00Z,2,MTL,TBL,Benchmark International Arena,false,scheduled,,,,1,1,false,false
+2026021318,2027-04-08,2027-04-08T23:00:00Z,2,NYI,NJD,Prudential Center,false,scheduled,,,,1,1,false,false
+2026021319,2027-04-08,2027-04-08T23:30:00Z,2,PHI,CBJ,Nationwide Arena,false,scheduled,,,,2,1,false,false
+2026021320,2027-04-08,2027-04-09T00:00:00Z,2,NSH,CHI,United Center,false,scheduled,,,,1,1,false,false
+2026021321,2027-04-08,2027-04-09T00:00:00Z,2,SEA,STL,Enterprise Center,false,scheduled,,,,1,1,false,false
+2026021322,2027-04-08,2027-04-09T01:00:00Z,2,COL,CGY,Scotiabank Saddledome,false,scheduled,,,,1,2,false,false
+2026021323,2027-04-08,2027-04-09T02:00:00Z,2,MIN,SJS,SAP Center at San Jose,false,scheduled,,,,1,3,false,false
+2026021324,2027-04-08,2027-04-09T02:00:00Z,2,VGK,LAK,Crypto.com Arena,false,scheduled,,,,1,1,false,false
+2026021325,2027-04-09,2027-04-09T23:00:00Z,2,PIT,DET,Little Caesars Arena,false,scheduled,,,,2,2,false,false
+2026021326,2027-04-09,2027-04-09T23:00:00Z,2,BOS,FLA,Amerant Bank Arena,false,scheduled,,,,1,2,false,false
+2026021327,2027-04-09,2027-04-09T23:00:00Z,2,VAN,WPG,Canada Life Centre,false,scheduled,,,,2,1,false,false
+2026021328,2027-04-09,2027-04-10T00:00:00Z,2,UTA,DAL,American Airlines Center,false,scheduled,,,,1,1,false,false
+2026021329,2027-04-10,2027-04-10T16:30:00Z,2,WSH,PHI,Xfinity Mobile Arena,false,scheduled,,,,1,1,false,false
+2026021330,2027-04-10,2027-04-10T19:00:00Z,2,MIN,COL,Ball Arena,false,scheduled,,,,1,1,false,false
+2026021331,2027-04-10,2027-04-10T20:00:00Z,2,ANA,SJS,SAP Center at San Jose,false,scheduled,,,,3,1,false,false
+2026021332,2027-04-10,2027-04-10T21:00:00Z,2,CBJ,NYI,UBS Arena,false,scheduled,,,,1,1,false,false
+2026021333,2027-04-10,2027-04-10T22:00:00Z,2,DET,BUF,KeyBank Center,false,scheduled,,,,0,2,true,false
+2026021334,2027-04-10,2027-04-10T22:00:00Z,2,CAR,FLA,Amerant Bank Arena,false,scheduled,,,,2,0,false,true
+2026021335,2027-04-10,2027-04-10T22:00:00Z,2,PIT,NJD,Prudential Center,false,scheduled,,,,0,1,true,false
+2026021336,2027-04-10,2027-04-10T22:00:00Z,2,SEA,CHI,United Center,false,scheduled,,,,1,1,false,false
+2026021337,2027-04-10,2027-04-10T23:00:00Z,2,DAL,NSH,Bridgestone Arena,false,scheduled,,,,0,1,true,false
+2026021338,2027-04-10,2027-04-10T23:00:00Z,2,MTL,OTT,Canadian Tire Centre,false,scheduled,,,,1,1,false,false
+2026021339,2027-04-10,2027-04-10T23:00:00Z,2,TOR,NYR,Madison Square Garden,false,scheduled,,,,4,3,false,false
+2026021340,2027-04-10,2027-04-10T23:00:00Z,2,UTA,STL,Enterprise Center,false,scheduled,,,,0,1,true,false
+2026021341,2027-04-10,2027-04-11T00:00:00Z,2,BOS,TBL,Benchmark International Arena,false,scheduled,,,,0,1,true,false
+2026021342,2027-04-10,2027-04-11T02:00:00Z,2,VAN,CGY,Scotiabank Saddledome,false,scheduled,,,,0,1,true,false
+2026021343,2027-04-10,2027-04-11T02:00:00Z,2,WPG,EDM,Rogers Place,false,scheduled,,,,0,2,true,false
+2026021344,2027-04-10,2027-04-11T02:30:00Z,2,LAK,VGK,T-Mobile Arena,false,scheduled,,,,1,1,false,false
